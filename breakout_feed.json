@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-29 11:45 UTC",
-  "next_event_id": 212,
+  "updated_at": "2026-11-29 12:00 UTC",
+  "next_event_id": 214,
   "events": [
     {
       "ts": 1794542400,
@@ -4549,6 +4549,50 @@
       "pnl_usd": -41.87,
       "pnl_pct": -4.19,
       "event_id": 211
+    },
+    {
+      "ts": 1795953600,
+      "time": "2026-11-29 12:00 UTC",
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 39,
+      "pos_id": "AMD-039",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 547.39,
+      "sl": 539.99795,
+      "tp": 679.76,
+      "notional_usd": 2962.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-039:open",
+      "tp1": 554.78205,
+      "tp2": 623.92,
+      "tp3": 679.76,
+      "stop_after_tp1": 545.91159,
+      "event_id": 212
+    },
+    {
+      "ts": 1795953600,
+      "time": "2026-11-29 12:00 UTC",
+      "strategy": "AMD",
+      "symbol": "HYPEUSDT",
+      "signal_no": 40,
+      "pos_id": "AMD-040",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 62.75,
+      "sl": 60.873732,
+      "tp": 89.297,
+      "notional_usd": 1338.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-040:open",
+      "tp1": 64.626268,
+      "tp2": 77.935,
+      "tp3": 89.297,
+      "stop_after_tp1": 62.374746,
+      "event_id": 213
     }
   ],
   "open_positions": [
@@ -4566,6 +4610,18 @@
     },
     {
       "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 39,
+      "pos_id": "AMD-039",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 547.39,
+      "sl": 539.9979519999999,
+      "tp": null,
+      "notional_usd": 2962.0
+    },
+    {
+      "strategy": "AMD",
       "symbol": "XRPUSDT",
       "signal_no": 32,
       "pos_id": "AMD-032",
@@ -4575,6 +4631,18 @@
       "sl": 1.02600771,
       "tp": null,
       "notional_usd": 456.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "HYPEUSDT",
+      "signal_no": 40,
+      "pos_id": "AMD-040",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 62.75,
+      "sl": 60.8737324,
+      "tp": null,
+      "notional_usd": 1338.0
     }
   ]
 }
