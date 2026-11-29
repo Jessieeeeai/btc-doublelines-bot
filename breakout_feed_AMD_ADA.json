@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-29 06:45 UTC",
-  "next_event_id": 25,
+  "updated_at": "2026-11-29 07:00 UTC",
+  "next_event_id": 26,
   "events": [
     {
       "ts": 1794542400,
@@ -646,22 +646,58 @@
       "stop_after_tp1": 0.14531137,
       "event_id": 24,
       "master_event_id": 206
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1795934700,
+      "time": "2026-11-29 07:00 UTC",
       "strategy": "AMD",
       "symbol": "ADAUSDT",
       "signal_no": 38,
       "pos_id": "AMD-038",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 0.1457,
-      "sl": 0.14375686000000001,
+      "sl": 0.14375686,
       "tp": null,
-      "notional_usd": 2999.0
+      "notional_usd": 2999.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-038:close",
+      "reason": "sl",
+      "exit_price": 0.14375686,
+      "pnl_usd": -41.45,
+      "pnl_pct": -4.15,
+      "close_fraction": 1.0,
+      "close_fraction_text": "3/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 0.14375686,
+          "reason": "sl",
+          "ts": 1795934700,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 0.14375686,
+          "reason": "sl",
+          "ts": 1795934700,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 0.14375686,
+          "reason": "sl",
+          "ts": 1795934700,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 25,
+      "master_event_id": 207
     }
   ],
+  "open_positions": [],
   "strategy": "AMD",
   "symbol": "ADAUSDT"
 }
