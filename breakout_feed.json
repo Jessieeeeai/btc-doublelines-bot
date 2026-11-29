@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-29 19:45 UTC",
-  "next_event_id": 221,
+  "updated_at": "2026-11-29 20:00 UTC",
+  "next_event_id": 222,
   "events": [
     {
       "ts": 1794542400,
@@ -4741,9 +4741,43 @@
       "tp3": 0.2106,
       "stop_after_tp1": 0.14383162,
       "event_id": 220
+    },
+    {
+      "ts": 1795982400,
+      "time": "2026-11-29 20:00 UTC",
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 43,
+      "pos_id": "AMD-043",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 60435.3,
+      "sl": 61005.496,
+      "tp": 46994.7,
+      "notional_usd": 4240.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-043:open",
+      "tp1": 59865.104,
+      "tp2": 52591.7,
+      "tp3": 46994.7,
+      "stop_after_tp1": 60549.339,
+      "event_id": 221
     }
   ],
   "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 43,
+      "pos_id": "AMD-043",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 60435.3,
+      "sl": 61005.496159999995,
+      "tp": null,
+      "notional_usd": 4240.0
+    },
     {
       "strategy": "AMD",
       "symbol": "SOLUSDT",
