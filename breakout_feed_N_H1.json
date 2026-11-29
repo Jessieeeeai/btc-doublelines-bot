@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-29 14:45 UTC",
-  "next_event_id": 47,
+  "updated_at": "2026-11-29 15:00 UTC",
+  "next_event_id": 48,
   "events": [
     {
       "ts": 1794542400,
@@ -969,8 +969,40 @@
       "pnl_pct": -4.19,
       "event_id": 46,
       "master_event_id": 210
+    },
+    {
+      "ts": 1795964400,
+      "time": "2026-11-29 15:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 24,
+      "pos_id": "N-H1-024",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 0.05779,
+      "sl": 0.056203134,
+      "tp": 0.060963732,
+      "notional_usd": 1457.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-024:open",
+      "event_id": 47,
+      "master_event_id": 216
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "N-H1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 24,
+      "pos_id": "N-H1-024",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.05779,
+      "sl": 0.056203134,
+      "tp": 0.060963732,
+      "notional_usd": 1457.0
+    }
+  ],
   "strategy": "N-H1"
 }

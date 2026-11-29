@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-29 14:45 UTC",
-  "next_event_id": 216,
+  "updated_at": "2026-11-29 15:00 UTC",
+  "next_event_id": 217,
   "events": [
     {
       "ts": 1794542400,
@@ -4636,6 +4636,24 @@
       "risk_usd": 40.0,
       "dedup": "AMD-039:stop:545.91159",
       "event_id": 215
+    },
+    {
+      "ts": 1795964400,
+      "time": "2026-11-29 15:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 24,
+      "pos_id": "N-H1-024",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 0.05779,
+      "sl": 0.056203134,
+      "tp": 0.060963732,
+      "notional_usd": 1457.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-024:open",
+      "event_id": 216
     }
   ],
   "open_positions": [
@@ -4674,6 +4692,18 @@
       "sl": 1.02600771,
       "tp": null,
       "notional_usd": 456.0
+    },
+    {
+      "strategy": "N-H1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 24,
+      "pos_id": "N-H1-024",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.05779,
+      "sl": 0.056203134,
+      "tp": 0.060963732,
+      "notional_usd": 1457.0
     },
     {
       "strategy": "AMD",
