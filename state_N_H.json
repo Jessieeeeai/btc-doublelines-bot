@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1795938000,
-   "hour_done_ts": 1795932000,
+   "last_5m_ts": 1795938900,
+   "hour_done_ts": 1795935600,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -13,8 +13,8 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1795938000,
-   "hour_done_ts": 1795932000,
+   "last_5m_ts": 1795938900,
+   "hour_done_ts": 1795935600,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -24,8 +24,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1795938000,
-   "hour_done_ts": 1795932000,
+   "last_5m_ts": 1795938900,
+   "hour_done_ts": 1795935600,
    "pend": null,
    "pos": {
     "AMD": {
@@ -68,8 +68,8 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1795938000,
-   "hour_done_ts": 1795932000,
+   "last_5m_ts": 1795938900,
+   "hour_done_ts": 1795935600,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -79,8 +79,8 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1795938000,
-   "hour_done_ts": 1795932000,
+   "last_5m_ts": 1795938900,
+   "hour_done_ts": 1795935600,
    "pend": null,
    "pos": {
     "AMD": {
@@ -118,13 +118,13 @@
    },
    "pend5": null,
    "amd": {
-    "next_ts": 1795464000,
+    "next_ts": 1795939200,
     "setup": null
    }
   },
   "DOGE": {
-   "last_5m_ts": 1795938000,
-   "hour_done_ts": 1795932000,
+   "last_5m_ts": 1795938900,
+   "hour_done_ts": 1795935600,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -134,19 +134,25 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1795938000,
-   "hour_done_ts": 1795932000,
+   "last_5m_ts": 1795938900,
+   "hour_done_ts": 1795935600,
    "pend": null,
    "pos": {},
    "pend5": null,
    "amd": {
     "next_ts": 1795910400,
-    "setup": null
+    "setup": {
+     "side": 1,
+     "lo": 0.1438,
+     "hi": 0.1538,
+     "ext": 0.1428,
+     "i_ts": 1795924800
+    }
    }
   },
   "HYPE": {
-   "last_5m_ts": 1795938000,
-   "hour_done_ts": 1795932000,
+   "last_5m_ts": 1795938900,
+   "hour_done_ts": 1795935600,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -3277,7 +3283,7 @@
   "AMD": 38
  },
  "n_sig": 27,
- "n_amd": 44,
+ "n_amd": 45,
  "lineup_v2": true,
  "lineup_v3": true,
  "lineup_v4": true,
