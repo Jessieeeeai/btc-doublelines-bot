@@ -1053,9 +1053,53 @@
       "notional_usd": 961.0,
       "risk_usd": 40.0,
       "dedup": "JN3-006:stop:0.14664614"
+    },
+    {
+      "event_id": 55,
+      "ts": 1795966500,
+      "time": "2026-11-29 15:35 UTC",
+      "strategy": "JN1",
+      "symbol": "ADAUSDT",
+      "signal_no": 6,
+      "pos_id": "JN1-006",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 0.1477,
+      "sl": 0.14574614,
+      "tp": null,
+      "notional_usd": 961.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-006:close",
+      "reason": "trail",
+      "exit_price": 0.14574614,
+      "pnl_usd": 11.89,
+      "pnl_pct": 1.19
+    },
+    {
+      "event_id": 56,
+      "ts": 1795966500,
+      "time": "2026-11-29 15:35 UTC",
+      "strategy": "JN3",
+      "symbol": "ADAUSDT",
+      "signal_no": 6,
+      "pos_id": "JN3-006",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 0.1477,
+      "sl": 0.14574614,
+      "tp": null,
+      "notional_usd": 961.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-006:close",
+      "reason": "trail",
+      "exit_price": 0.14574614,
+      "pnl_usd": 11.89,
+      "pnl_pct": 1.19
     }
   ],
-  "next_event_id": 55,
+  "next_event_id": 57,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -1082,18 +1126,6 @@
       "notional_usd": 713.0
     },
     {
-      "strategy": "JN1",
-      "symbol": "ADAUSDT",
-      "signal_no": 6,
-      "pos_id": "JN1-006",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 0.1477,
-      "sl": 0.14574614,
-      "tp": null,
-      "notional_usd": 961.0
-    },
-    {
       "strategy": "JN2",
       "symbol": "ADAUSDT",
       "signal_no": 6,
@@ -1103,18 +1135,6 @@
       "entry_price": 0.1477,
       "sl": 0.15384614,
       "tp": 0.12926158000000001,
-      "notional_usd": 961.0
-    },
-    {
-      "strategy": "JN3",
-      "symbol": "ADAUSDT",
-      "signal_no": 6,
-      "pos_id": "JN3-006",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 0.1477,
-      "sl": 0.14574614,
-      "tp": null,
       "notional_usd": 961.0
     },
     {
@@ -1130,5 +1150,5 @@
       "notional_usd": 961.0
     }
   ],
-  "updated_at": "2026-11-29 15:30 UTC"
+  "updated_at": "2026-11-29 15:45 UTC"
 }

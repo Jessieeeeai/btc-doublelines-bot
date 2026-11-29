@@ -41,22 +41,32 @@
       "risk_usd": 40.0,
       "dedup": "JN3-006:stop:0.14664614",
       "master_event_id": 54
-    }
-  ],
-  "next_event_id": 3,
-  "open_positions": [
+    },
     {
+      "event_id": 3,
+      "ts": 1795966500,
+      "time": "2026-11-29 15:35 UTC",
       "strategy": "JN3",
       "symbol": "ADAUSDT",
       "signal_no": 6,
       "pos_id": "JN3-006",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.1477,
       "sl": 0.14574614,
       "tp": null,
-      "notional_usd": 961.0
+      "notional_usd": 961.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-006:close",
+      "reason": "trail",
+      "exit_price": 0.14574614,
+      "pnl_usd": 11.89,
+      "pnl_pct": 1.19,
+      "master_event_id": 56
     }
   ],
-  "updated_at": "2026-11-29 15:30 UTC"
+  "next_event_id": 4,
+  "open_positions": [],
+  "updated_at": "2026-11-29 15:45 UTC"
 }
