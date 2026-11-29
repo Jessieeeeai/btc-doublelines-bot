@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-29 15:45 UTC",
-  "next_event_id": 219,
+  "updated_at": "2026-11-29 16:00 UTC",
+  "next_event_id": 221,
   "events": [
     {
       "ts": 1794542400,
@@ -4697,6 +4697,50 @@
       "risk_usd": 40.0,
       "dedup": "AMD-040:stop:62.374746",
       "event_id": 218
+    },
+    {
+      "ts": 1795968000,
+      "time": "2026-11-29 16:00 UTC",
+      "strategy": "AMD",
+      "symbol": "DOGEUSDT",
+      "signal_no": 41,
+      "pos_id": "AMD-041",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 0.0579,
+      "sl": 0.055263416,
+      "tp": 0.07418,
+      "notional_usd": 878.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-041:open",
+      "tp1": 0.060536584,
+      "tp2": 0.06662,
+      "tp3": 0.07418,
+      "stop_after_tp1": 0.057372683,
+      "event_id": 219
+    },
+    {
+      "ts": 1795968000,
+      "time": "2026-11-29 16:00 UTC",
+      "strategy": "AMD",
+      "symbol": "ADAUSDT",
+      "signal_no": 42,
+      "pos_id": "AMD-042",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 0.1449,
+      "sl": 0.13955812,
+      "tp": 0.2106,
+      "notional_usd": 1085.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-042:open",
+      "tp1": 0.15024188,
+      "tp2": 0.1822,
+      "tp3": 0.2106,
+      "stop_after_tp1": 0.14383162,
+      "event_id": 220
     }
   ],
   "open_positions": [
@@ -4747,6 +4791,30 @@
       "sl": 0.056203134,
       "tp": 0.060963732,
       "notional_usd": 1457.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "DOGEUSDT",
+      "signal_no": 41,
+      "pos_id": "AMD-041",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.0579,
+      "sl": 0.055263416,
+      "tp": null,
+      "notional_usd": 878.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "ADAUSDT",
+      "signal_no": 42,
+      "pos_id": "AMD-042",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.1449,
+      "sl": 0.13955812,
+      "tp": null,
+      "notional_usd": 1085.0
     },
     {
       "strategy": "AMD",
