@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-29 21:00 UTC",
-  "next_event_id": 222,
+  "updated_at": "2026-11-29 21:15 UTC",
+  "next_event_id": 224,
   "events": [
     {
       "ts": 1794542400,
@@ -4763,6 +4763,49 @@
       "tp3": 46994.7,
       "stop_after_tp1": 60549.339,
       "event_id": 221
+    },
+    {
+      "ts": 1795986000,
+      "time": "2026-11-29 21:15 UTC",
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 43,
+      "pos_id": "AMD-043",
+      "paper": true,
+      "action": "partial_close",
+      "direction": "short",
+      "entry_price": 60435.3,
+      "sl": 60549.339,
+      "tp": null,
+      "notional_usd": 4240.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-043:partial:1",
+      "reason": "tp",
+      "leg": 1,
+      "exit_price": 59865.104,
+      "close_fraction": 0.3333,
+      "close_fraction_text": "1/3",
+      "remaining_fraction": 0.6667,
+      "pnl_usd_gross": 13.33,
+      "event_id": 222
+    },
+    {
+      "ts": 1795986000,
+      "time": "2026-11-29 21:15 UTC",
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 43,
+      "pos_id": "AMD-043",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 60435.3,
+      "sl": 60549.339,
+      "tp": null,
+      "notional_usd": 4240.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-043:stop:60549.339",
+      "event_id": 223
     }
   ],
   "open_positions": [
@@ -4774,7 +4817,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 60435.3,
-      "sl": 61005.496159999995,
+      "sl": 60549.339232,
       "tp": null,
       "notional_usd": 4240.0
     },
