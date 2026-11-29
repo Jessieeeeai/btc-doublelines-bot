@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29 08:15 UTC",
-  "next_event_id": 341,
+  "updated_at": "2026-11-29 08:30 UTC",
+  "next_event_id": 342,
   "events": [
     {
       "ts": 1782982800,
@@ -6432,6 +6432,25 @@
       "notional_usd": 10000,
       "dedup": "C-077:open",
       "event_id": 340
+    },
+    {
+      "ts": 1795834800,
+      "time": "2026-11-29 08:30 UTC",
+      "strategy": "C",
+      "signal_no": 76,
+      "pos_id": "C-076",
+      "action": "pyramid_add",
+      "direction": "short",
+      "entry_price": 59940.1,
+      "sl": 61447.96,
+      "tp": 47877.2,
+      "size_mult": 2.0,
+      "r_dollar": 1507.86,
+      "notional_usd": 10000,
+      "add_price": 58432.24,
+      "add_size": 0.5,
+      "dedup": "C-076:pyramid",
+      "event_id": 341
     }
   ],
   "open_positions": [
@@ -6544,7 +6563,7 @@
       "size_mult": 2.0,
       "r_dollar": 1507.86,
       "stair_2r_locked": false,
-      "pyramid_entered": false,
+      "pyramid_entered": true,
       "notional_usd": 10000
     },
     {

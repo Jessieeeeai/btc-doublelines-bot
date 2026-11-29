@@ -2205,8 +2205,8 @@
       "size_multiplier": 2.0,
       "stair_2r_locked": false,
       "stair_4r_locked": false,
-      "pyramid_entered": false,
-      "pyramid_entry_price": null,
+      "pyramid_entered": true,
+      "pyramid_entry_price": 58432.24,
       "last_checked_ts": 1795935600,
       "close_notified": false
     },
