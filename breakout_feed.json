@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-30 19:00 UTC",
-  "next_event_id": 233,
+  "updated_at": "2026-11-30 19:15 UTC",
+  "next_event_id": 235,
   "events": [
     {
       "ts": 1794542400,
@@ -5081,6 +5081,49 @@
       "risk_usd": 40.0,
       "dedup": "AMD-046:stop:1668.9614",
       "event_id": 232
+    },
+    {
+      "ts": 1796065200,
+      "time": "2026-11-30 19:15 UTC",
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 44,
+      "pos_id": "AMD-044",
+      "paper": true,
+      "action": "partial_close",
+      "direction": "short",
+      "entry_price": 554.82,
+      "sl": 556.34774,
+      "tp": null,
+      "notional_usd": 2905.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-044:partial:1",
+      "reason": "tp",
+      "leg": 1,
+      "exit_price": 547.18131,
+      "close_fraction": 0.3333,
+      "close_fraction_text": "1/3",
+      "remaining_fraction": 0.6667,
+      "pnl_usd_gross": 13.33,
+      "event_id": 233
+    },
+    {
+      "ts": 1796065200,
+      "time": "2026-11-30 19:15 UTC",
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 44,
+      "pos_id": "AMD-044",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 554.82,
+      "sl": 556.34774,
+      "tp": null,
+      "notional_usd": 2905.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-044:stop:556.34774",
+      "event_id": 234
     }
   ],
   "open_positions": [
@@ -5116,7 +5159,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 554.82,
-      "sl": 562.4586869999999,
+      "sl": 556.3477374,
       "tp": null,
       "notional_usd": 2905.0
     },
