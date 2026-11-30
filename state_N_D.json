@@ -1,7 +1,7 @@
 {
   "started": true,
   "anchor_ts": 1787022000,
-  "last_bar_ts": 1796061600,
+  "last_bar_ts": 1796065200,
   "active": [],
   "forming": null,
   "position": {
@@ -14,11 +14,12 @@
     "L": 33.1,
     "neck_lo": 58890.6,
     "neck_hi": 58923.7,
-    "sl": 58931.97,
+    "sl": 58069.75,
     "tp": null,
-    "peak": 58882.32,
-    "trailed": false,
-    "notional": 47438.0
+    "peak": 58020.1,
+    "trailed": true,
+    "notional": 47438.0,
+    "be_notified": true
   },
   "trades": [
     {
