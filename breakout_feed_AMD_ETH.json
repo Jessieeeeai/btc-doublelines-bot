@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-11-30 22:15 UTC",
-  "next_event_id": 20,
+  "updated_at": "2026-11-30 22:30 UTC",
+  "next_event_id": 21,
   "events": [
     {
       "ts": 1794931200,
@@ -482,22 +482,58 @@
       "dedup": "AMD-046:stop:1668.9614",
       "event_id": 19,
       "master_event_id": 232
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796076900,
+      "time": "2026-11-30 22:30 UTC",
       "strategy": "AMD",
       "symbol": "ETHUSDT",
       "signal_no": 46,
       "pos_id": "AMD-046",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 1663.39,
-      "sl": 1668.9614444000001,
+      "sl": 1668.9614,
       "tp": null,
-      "notional_usd": 2388.0
+      "notional_usd": 2388.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-046:close",
+      "reason": "trail",
+      "exit_price": 1668.9614,
+      "pnl_usd": 6.7,
+      "pnl_pct": 0.67,
+      "close_fraction": 0.6667,
+      "close_fraction_text": "2/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 1635.5328,
+          "reason": "tp",
+          "ts": 1796046900,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 1668.9614,
+          "reason": "sl",
+          "ts": 1796076900,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 1668.9614,
+          "reason": "sl",
+          "ts": 1796076900,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 20,
+      "master_event_id": 235
     }
   ],
+  "open_positions": [],
   "strategy": "AMD",
   "symbol": "ETHUSDT"
 }
