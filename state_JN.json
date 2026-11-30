@@ -2,45 +2,87 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796006400,
-   "hour_done_ts": 1796000400,
+   "last_5m_ts": 1796007300,
+   "hour_done_ts": 1796004000,
    "pend": null,
    "pos": {}
   },
   "ETH": {
-   "last_5m_ts": 1796006400,
-   "hour_done_ts": 1796000400,
+   "last_5m_ts": 1796007300,
+   "hour_done_ts": 1796004000,
    "pend": null,
    "pos": {}
   },
   "SOL": {
-   "last_5m_ts": 1796006400,
-   "hour_done_ts": 1796000400,
+   "last_5m_ts": 1796007300,
+   "hour_done_ts": 1796004000,
    "pend": null,
    "pos": {}
   },
   "BNB": {
-   "last_5m_ts": 1796006400,
-   "hour_done_ts": 1796000400,
+   "last_5m_ts": 1796007300,
+   "hour_done_ts": 1796004000,
    "pend": null,
    "pos": {}
   },
   "XRP": {
-   "last_5m_ts": 1796006400,
-   "hour_done_ts": 1796000400,
-   "pend": null,
+   "last_5m_ts": 1796007300,
+   "hour_done_ts": 1796004000,
+   "pend": {
+    "side": 1,
+    "sl": 0.9132259500000001,
+    "x_ts": 1796169300,
+    "sma": 0.96265,
+    "k1": 0.9323,
+    "k2": 0.9135,
+    "eq": 0.93435,
+    "k3ext": 0.9296,
+    "lvl": 0.9405,
+    "run_ts": 1796000400,
+    "from_ts": 1796007600,
+    "btc": -1,
+    "horses": [],
+    "seqs": {},
+    "skipped0": {
+     "JN1": "逆日线20均",
+     "JN2": "逆日线20均",
+     "JN3": "逆日线20均",
+     "JN4": "逆日线20均"
+    }
+   },
    "pos": {}
   },
   "DOGE": {
-   "last_5m_ts": 1796006400,
-   "hour_done_ts": 1796000400,
+   "last_5m_ts": 1796007300,
+   "hour_done_ts": 1796004000,
    "pend": null,
    "pos": {}
   },
   "ADA": {
-   "last_5m_ts": 1796006400,
-   "hour_done_ts": 1796000400,
-   "pend": null,
+   "last_5m_ts": 1796007300,
+   "hour_done_ts": 1796004000,
+   "pend": {
+    "side": 1,
+    "sl": 0.13955812,
+    "x_ts": 1796169300,
+    "sma": 0.15309500000000004,
+    "k1": 0.1438,
+    "k2": 0.1396,
+    "eq": 0.14355,
+    "k3ext": 0.1427,
+    "lvl": 0.1442,
+    "run_ts": 1795996800,
+    "from_ts": 1796007600,
+    "btc": -1,
+    "horses": [],
+    "seqs": {},
+    "skipped0": {
+     "JN1": "逆日线20均",
+     "JN2": "逆日线20均",
+     "JN3": "逆日线20均",
+     "JN4": "逆日线20均"
+    }
+   },
    "pos": {}
   }
  },
@@ -632,5 +674,5 @@
   "JN3": 6,
   "JN4": 6
  },
- "n_sig": 28
+ "n_sig": 30
 }
