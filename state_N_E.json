@@ -1,19 +1,25 @@
 {
   "started": true,
   "anchor_ts": 1787083200,
-  "last_bar_ts": 1796083200,
+  "last_bar_ts": 1796086800,
   "active": [],
-  "forming": {
-    "signal_ts": 1796083200,
-    "signal_time": "2026-12-01 00:00 UTC",
-    "overlap_lo": 59500.3,
-    "overlap_hi": 59586.7,
+  "forming": null,
+  "position": {
+    "seq": 51,
+    "direction": "short",
+    "entry": 59478.7,
+    "entry_ts": 1796086800,
+    "entry_time": "2026-12-01 01:00 UTC",
+    "level": 59478.7,
     "L": 86.4,
-    "trigger_up": 59608.3,
-    "trigger_dn": 59478.7,
-    "expire_ts": 1796094000
+    "neck_lo": 59500.3,
+    "neck_hi": 59586.7,
+    "sl": 59608.3,
+    "tp": null,
+    "peak": 59478.7,
+    "trailed": false,
+    "notional": 18358.0
   },
-  "position": null,
   "trades": [
     {
       "seq": 1,
@@ -966,7 +972,7 @@
       "bars_held": 3
     }
   ],
-  "seq": 50,
+  "seq": 51,
   "n_skipped": 9,
   "n_expired": 0,
   "n_ambiguous": 36
