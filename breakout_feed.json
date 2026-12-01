@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-01 20:00 UTC",
-  "next_event_id": 254,
+  "updated_at": "2026-12-01 20:15 UTC",
+  "next_event_id": 255,
   "events": [
     {
       "ts": 1794542400,
@@ -5552,6 +5552,54 @@
       "pnl_usd": -40.84,
       "pnl_pct": -4.08,
       "event_id": 253
+    },
+    {
+      "ts": 1796155200,
+      "time": "2026-12-01 20:15 UTC",
+      "strategy": "AMD",
+      "symbol": "XRPUSDT",
+      "signal_no": 32,
+      "pos_id": "AMD-032",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 0.9433,
+      "sl": 1.0260077,
+      "tp": null,
+      "notional_usd": 456.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-032:close",
+      "reason": "time",
+      "exit_price": 0.9562,
+      "pnl_usd": -7.52,
+      "pnl_pct": -0.75,
+      "close_fraction": 1.0,
+      "close_fraction_text": "3/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 0.9562,
+          "reason": "time",
+          "ts": 1796155200,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 0.9562,
+          "reason": "time",
+          "ts": 1796155200,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 0.9562,
+          "reason": "time",
+          "ts": 1796155200,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 254
     }
   ],
   "open_positions": [
@@ -5626,18 +5674,6 @@
       "sl": 552.8341,
       "tp": null,
       "notional_usd": 1767.0
-    },
-    {
-      "strategy": "AMD",
-      "symbol": "XRPUSDT",
-      "signal_no": 32,
-      "pos_id": "AMD-032",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 0.9433,
-      "sl": 1.02600771,
-      "tp": null,
-      "notional_usd": 456.0
     },
     {
       "strategy": "N-H1",
