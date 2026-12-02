@@ -1479,6 +1479,54 @@
   "open_positions": [
     {
       "strategy": "JN1",
+      "symbol": "BTCUSDT",
+      "signal_no": 11,
+      "pos_id": "JN1-011",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 59686.0,
+      "sl": 61503.445499999994,
+      "tp": null,
+      "notional_usd": 1314.0
+    },
+    {
+      "strategy": "JN2",
+      "symbol": "BTCUSDT",
+      "signal_no": 11,
+      "pos_id": "JN2-011",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 59686.0,
+      "sl": 61503.445499999994,
+      "tp": 54233.66350000002,
+      "notional_usd": 1314.0
+    },
+    {
+      "strategy": "JN3",
+      "symbol": "BTCUSDT",
+      "signal_no": 10,
+      "pos_id": "JN3-010",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 59686.0,
+      "sl": 61503.445499999994,
+      "tp": null,
+      "notional_usd": 1314.0
+    },
+    {
+      "strategy": "JN4",
+      "symbol": "BTCUSDT",
+      "signal_no": 10,
+      "pos_id": "JN4-010",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 59686.0,
+      "sl": 61503.445499999994,
+      "tp": 54233.66350000002,
+      "notional_usd": 1314.0
+    },
+    {
+      "strategy": "JN1",
       "symbol": "ETHUSDT",
       "signal_no": 8,
       "pos_id": "JN1-008",
@@ -1622,5 +1670,5 @@
       "notional_usd": 1771.0
     }
   ],
-  "updated_at": "2026-12-02 10:00 UTC"
+  "updated_at": "2026-12-02 10:15 UTC"
 }
