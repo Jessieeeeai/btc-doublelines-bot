@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-02 05:45 UTC",
-  "next_event_id": 354,
+  "updated_at": "2026-12-02 06:00 UTC",
+  "next_event_id": 355,
   "events": [
     {
       "ts": 1782982800,
@@ -6691,6 +6691,23 @@
       "dollar_pl": -1006.24,
       "dedup": "C-076:close",
       "event_id": 353
+    },
+    {
+      "ts": 1796191200,
+      "time": "2026-12-02 06:00 UTC",
+      "strategy": "A",
+      "signal_no": 82,
+      "pos_id": "A-082",
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 59890.1,
+      "sl": 61470.1,
+      "tp": 56730.11,
+      "size_mult": 1.0,
+      "r_dollar": 1580.0,
+      "notional_usd": 10000,
+      "dedup": "A-082:open",
+      "event_id": 354
     }
   ],
   "open_positions": [
@@ -6704,6 +6721,20 @@
       "tp": 57669.13,
       "size_mult": 1.0,
       "r_dollar": 1558.33,
+      "stair_2r_locked": false,
+      "pyramid_entered": false,
+      "notional_usd": 10000
+    },
+    {
+      "strategy": "A",
+      "signal_no": 82,
+      "pos_id": "A-082",
+      "direction": "short",
+      "entry_price": 59890.1,
+      "sl": 61470.1,
+      "tp": 56730.11,
+      "size_mult": 1.0,
+      "r_dollar": 1580.0,
       "stair_2r_locked": false,
       "pyramid_entered": false,
       "notional_usd": 10000
