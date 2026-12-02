@@ -25,6 +25,19 @@
     }
   ],
   "next_event_id": 2,
-  "open_positions": [],
-  "updated_at": "2026-12-02 02:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN4",
+      "symbol": "XRPUSDT",
+      "signal_no": 9,
+      "pos_id": "JN4-009",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.9426,
+      "sl": 0.96388908,
+      "tp": 0.8787327600000001,
+      "notional_usd": 1771.0
+    }
+  ],
+  "updated_at": "2026-12-02 02:15 UTC"
 }

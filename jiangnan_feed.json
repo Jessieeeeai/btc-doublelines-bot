@@ -1404,6 +1404,151 @@
     }
   ],
   "next_event_id": 73,
-  "open_positions": [],
-  "updated_at": "2026-12-02 02:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN1",
+      "symbol": "ETHUSDT",
+      "signal_no": 8,
+      "pos_id": "JN1-008",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1660.44,
+      "sl": 1726.907917,
+      "tp": null,
+      "notional_usd": 999.0
+    },
+    {
+      "strategy": "JN2",
+      "symbol": "ETHUSDT",
+      "signal_no": 8,
+      "pos_id": "JN2-008",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1660.44,
+      "sl": 1726.907917,
+      "tp": 1461.0362490000002,
+      "notional_usd": 999.0
+    },
+    {
+      "strategy": "JN3",
+      "symbol": "ETHUSDT",
+      "signal_no": 7,
+      "pos_id": "JN3-007",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1660.44,
+      "sl": 1726.907917,
+      "tp": null,
+      "notional_usd": 999.0
+    },
+    {
+      "strategy": "JN4",
+      "symbol": "ETHUSDT",
+      "signal_no": 7,
+      "pos_id": "JN4-007",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1660.44,
+      "sl": 1726.907917,
+      "tp": 1461.0362490000002,
+      "notional_usd": 999.0
+    },
+    {
+      "strategy": "JN1",
+      "symbol": "SOLUSDT",
+      "signal_no": 9,
+      "pos_id": "JN1-009",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 72.18,
+      "sl": 74.242266,
+      "tp": null,
+      "notional_usd": 1400.0
+    },
+    {
+      "strategy": "JN2",
+      "symbol": "SOLUSDT",
+      "signal_no": 9,
+      "pos_id": "JN2-009",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 72.18,
+      "sl": 74.242266,
+      "tp": 65.99320200000003,
+      "notional_usd": 1400.0
+    },
+    {
+      "strategy": "JN3",
+      "symbol": "SOLUSDT",
+      "signal_no": 8,
+      "pos_id": "JN3-008",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 72.18,
+      "sl": 74.242266,
+      "tp": null,
+      "notional_usd": 1400.0
+    },
+    {
+      "strategy": "JN4",
+      "symbol": "SOLUSDT",
+      "signal_no": 8,
+      "pos_id": "JN4-008",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 72.18,
+      "sl": 74.242266,
+      "tp": 65.99320200000003,
+      "notional_usd": 1400.0
+    },
+    {
+      "strategy": "JN1",
+      "symbol": "XRPUSDT",
+      "signal_no": 10,
+      "pos_id": "JN1-010",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.9426,
+      "sl": 0.96388908,
+      "tp": null,
+      "notional_usd": 1771.0
+    },
+    {
+      "strategy": "JN2",
+      "symbol": "XRPUSDT",
+      "signal_no": 10,
+      "pos_id": "JN2-010",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.9426,
+      "sl": 0.96388908,
+      "tp": 0.8787327600000001,
+      "notional_usd": 1771.0
+    },
+    {
+      "strategy": "JN3",
+      "symbol": "XRPUSDT",
+      "signal_no": 9,
+      "pos_id": "JN3-009",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.9426,
+      "sl": 0.96388908,
+      "tp": null,
+      "notional_usd": 1771.0
+    },
+    {
+      "strategy": "JN4",
+      "symbol": "XRPUSDT",
+      "signal_no": 9,
+      "pos_id": "JN4-009",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.9426,
+      "sl": 0.96388908,
+      "tp": 0.8787327600000001,
+      "notional_usd": 1771.0
+    }
+  ],
+  "updated_at": "2026-12-02 02:15 UTC"
 }
