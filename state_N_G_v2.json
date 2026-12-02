@@ -3,7 +3,7 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796223300,
+   "last_5m_ts": 1796224200,
    "slots": {
     "N-G1": {
      "active": [],
@@ -20,7 +20,7 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1796223300,
+   "last_5m_ts": 1796224200,
    "slots": {
     "N-G1": {
      "active": [],
@@ -37,7 +37,7 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1796223300,
+   "last_5m_ts": 1796224200,
    "slots": {
     "N-G1": {
      "active": [],
@@ -54,22 +54,10 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1796223300,
+   "last_5m_ts": 1796224200,
    "slots": {
     "N-G1": {
-     "active": [
-      {
-       "side": 1,
-       "L": 1.5,
-       "hi": 565.79,
-       "lo": 562.4,
-       "neck": 565.1,
-       "ext": 562.67,
-       "sig_ts": 1796209200,
-       "h_from": 1796212800,
-       "h_until": 1796223600
-      }
-     ],
+     "active": [],
      "pend": null,
      "pos": null,
      "block": 1796119200
@@ -83,7 +71,7 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1796223300,
+   "last_5m_ts": 1796224200,
    "slots": {
     "N-G1": {
      "active": [],
@@ -100,7 +88,7 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1796223300,
+   "last_5m_ts": 1796224200,
    "slots": {
     "N-G1": {
      "active": [],
@@ -132,7 +120,7 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1796223300,
+   "last_5m_ts": 1796224200,
    "slots": {
     "N-G1": {
      "active": [],
