@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-02 00:00 UTC",
-  "next_event_id": 124,
+  "updated_at": "2026-12-02 00:15 UTC",
+  "next_event_id": 125,
   "events": [
     {
       "ts": 1794542400,
@@ -3133,21 +3133,58 @@
       ],
       "event_id": 123,
       "master_event_id": 254
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796169600,
+      "time": "2026-12-02 00:15 UTC",
       "strategy": "AMD",
       "symbol": "SOLUSDT",
       "signal_no": 33,
       "pos_id": "AMD-033",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 71.97,
       "sl": 78.483538,
       "tp": null,
-      "notional_usd": 442.0
-    },
+      "notional_usd": 442.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-033:close",
+      "reason": "time",
+      "exit_price": 72.6,
+      "pnl_usd": -5.11,
+      "pnl_pct": -0.51,
+      "close_fraction": 1.0,
+      "close_fraction_text": "3/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 72.6,
+          "reason": "time",
+          "ts": 1796169600,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 72.6,
+          "reason": "time",
+          "ts": 1796169600,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 72.6,
+          "reason": "time",
+          "ts": 1796169600,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 124,
+      "master_event_id": 255
+    }
+  ],
+  "open_positions": [
     {
       "strategy": "AMD",
       "symbol": "DOGEUSDT",
