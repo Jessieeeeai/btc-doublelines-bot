@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-02 01:45 UTC",
-  "next_event_id": 54,
+  "updated_at": "2026-12-02 02:00 UTC",
+  "next_event_id": 55,
   "events": [
     {
       "ts": 1794542400,
@@ -1110,21 +1110,32 @@
       "pnl_pct": -4.08,
       "event_id": 53,
       "master_event_id": 251
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796176500,
+      "time": "2026-12-02 02:00 UTC",
       "strategy": "N-H1",
       "symbol": "SOLUSDT",
       "signal_no": 25,
       "pos_id": "N-H1-025",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 73.89,
       "sl": 72.038382,
       "tp": 77.593236,
-      "notional_usd": 1596.0
-    },
+      "notional_usd": 1596.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-025:close",
+      "reason": "sl",
+      "exit_price": 72.038382,
+      "pnl_usd": -41.07,
+      "pnl_pct": -4.11,
+      "event_id": 54,
+      "master_event_id": 256
+    }
+  ],
+  "open_positions": [
     {
       "strategy": "N-H1",
       "symbol": "BNBUSDT",
