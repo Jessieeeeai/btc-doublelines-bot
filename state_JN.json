@@ -2,14 +2,40 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796204400,
-   "hour_done_ts": 1796198400,
-   "pend": null,
+   "last_5m_ts": 1796205300,
+   "hour_done_ts": 1796202000,
+   "pend": {
+    "side": -1,
+    "sl": 61503.445499999994,
+    "x_ts": 1796342100,
+    "sma": 62236.52,
+    "k1": 60630.0,
+    "k2": 61485.0,
+    "eq": 60359.15,
+    "k3ext": 60728.6,
+    "lvl": 59862.8,
+    "run_ts": 1796194800,
+    "from_ts": 1796205600,
+    "btc": -1,
+    "horses": [
+     "JN1",
+     "JN2",
+     "JN3",
+     "JN4"
+    ],
+    "seqs": {
+     "JN1": 11,
+     "JN2": 11,
+     "JN3": 10,
+     "JN4": 10
+    },
+    "skipped0": {}
+   },
    "pos": {}
   },
   "ETH": {
-   "last_5m_ts": 1796204400,
-   "hour_done_ts": 1796198400,
+   "last_5m_ts": 1796205300,
+   "hour_done_ts": 1796202000,
    "pend": null,
    "pos": {
     "JN1": {
@@ -75,8 +101,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1796204400,
-   "hour_done_ts": 1796198400,
+   "last_5m_ts": 1796205300,
+   "hour_done_ts": 1796202000,
    "pend": null,
    "pos": {
     "JN1": {
@@ -142,14 +168,14 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1796204400,
-   "hour_done_ts": 1796198400,
+   "last_5m_ts": 1796205300,
+   "hour_done_ts": 1796202000,
    "pend": null,
    "pos": {}
   },
   "XRP": {
-   "last_5m_ts": 1796204400,
-   "hour_done_ts": 1796198400,
+   "last_5m_ts": 1796205300,
+   "hour_done_ts": 1796202000,
    "pend": null,
    "pos": {
     "JN1": {
@@ -215,14 +241,14 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1796204400,
-   "hour_done_ts": 1796198400,
+   "last_5m_ts": 1796205300,
+   "hour_done_ts": 1796202000,
    "pend": null,
    "pos": {}
   },
   "ADA": {
-   "last_5m_ts": 1796204400,
-   "hour_done_ts": 1796198400,
+   "last_5m_ts": 1796205300,
+   "hour_done_ts": 1796202000,
    "pend": null,
    "pos": {}
   }
@@ -810,10 +836,10 @@
   ]
  },
  "seq": {
-  "JN1": 10,
-  "JN2": 10,
-  "JN3": 9,
-  "JN4": 9
+  "JN1": 11,
+  "JN2": 11,
+  "JN3": 10,
+  "JN4": 10
  },
- "n_sig": 35
+ "n_sig": 36
 }

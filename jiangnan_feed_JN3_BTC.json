@@ -64,9 +64,28 @@
       "pnl_usd": 6.47,
       "pnl_pct": 0.65,
       "master_event_id": 37
+    },
+    {
+      "event_id": 4,
+      "ts": 1796205600,
+      "time": "2026-12-02 10:00 UTC",
+      "strategy": "JN3",
+      "symbol": "BTCUSDT",
+      "signal_no": 10,
+      "pos_id": "JN3-010",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 59686.0,
+      "sl": 61503.445,
+      "tp": null,
+      "notional_usd": 1314.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-010:open",
+      "master_event_id": 75
     }
   ],
-  "next_event_id": 4,
+  "next_event_id": 5,
   "open_positions": [],
-  "updated_at": "2026-12-02 09:45 UTC"
+  "updated_at": "2026-12-02 10:00 UTC"
 }
