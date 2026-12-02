@@ -3,8 +3,28 @@
   "paper": true,
   "strategy": "JN2",
   "symbol": "SOLUSDT",
-  "events": [],
-  "next_event_id": 1,
+  "events": [
+    {
+      "event_id": 1,
+      "ts": 1796176800,
+      "time": "2026-12-02 02:00 UTC",
+      "strategy": "JN2",
+      "symbol": "SOLUSDT",
+      "signal_no": 9,
+      "pos_id": "JN2-009",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 72.17,
+      "sl": 74.242266,
+      "tp": 65.953202,
+      "notional_usd": 1393.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-009:open",
+      "master_event_id": 66
+    }
+  ],
+  "next_event_id": 2,
   "open_positions": [],
-  "updated_at": "2026-12-02 01:45 UTC"
+  "updated_at": "2026-12-02 02:00 UTC"
 }
