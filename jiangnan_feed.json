@@ -2001,7 +2001,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1557.767917,
+      "sl": 1544.467917,
       "tp": null,
       "notional_usd": 999.0
     },
@@ -2025,7 +2025,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1557.767917,
+      "sl": 1544.467917,
       "tp": null,
       "notional_usd": 999.0
     },
@@ -2049,7 +2049,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 64.802266,
+      "sl": 64.332266,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -2061,7 +2061,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 64.802266,
+      "sl": 64.332266,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -2073,7 +2073,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 557.55,
-      "sl": 520.28226,
+      "sl": 516.69226,
       "tp": null,
       "notional_usd": 1326.0
     },
@@ -2085,10 +2085,10 @@
       "paper": true,
       "direction": "short",
       "entry_price": 557.55,
-      "sl": 520.28226,
+      "sl": 516.69226,
       "tp": null,
       "notional_usd": 1326.0
     }
   ],
-  "updated_at": "2026-12-03 12:15 UTC"
+  "updated_at": "2026-12-03 12:30 UTC"
 }
