@@ -22,9 +22,28 @@
       "risk_usd": 40.0,
       "dedup": "JN3-008:open",
       "master_event_id": 67
+    },
+    {
+      "event_id": 2,
+      "ts": 1796275200,
+      "time": "2026-12-03 05:20 UTC",
+      "strategy": "JN3",
+      "symbol": "SOLUSDT",
+      "signal_no": 8,
+      "pos_id": "JN3-008",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 72.18,
+      "sl": 71.862266,
+      "tp": null,
+      "notional_usd": 1400.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-008:stop:71.862266",
+      "master_event_id": 84
     }
   ],
-  "next_event_id": 2,
+  "next_event_id": 3,
   "open_positions": [
     {
       "strategy": "JN3",
@@ -34,10 +53,10 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 74.242266,
+      "sl": 71.39226599999999,
       "tp": null,
       "notional_usd": 1400.0
     }
   ],
-  "updated_at": "2026-12-03 05:15 UTC"
+  "updated_at": "2026-12-03 05:30 UTC"
 }
