@@ -1653,9 +1653,45 @@
       "notional_usd": 1314.0,
       "risk_usd": 40.0,
       "dedup": "JN3-010:stop:59172.745"
+    },
+    {
+      "event_id": 87,
+      "ts": 1796277300,
+      "time": "2026-12-03 05:55 UTC",
+      "strategy": "JN1",
+      "symbol": "ETHUSDT",
+      "signal_no": 8,
+      "pos_id": "JN1-008",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 1660.44,
+      "sl": 1648.5779,
+      "tp": null,
+      "notional_usd": 999.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-008:stop:1648.5779"
+    },
+    {
+      "event_id": 88,
+      "ts": 1796277300,
+      "time": "2026-12-03 05:55 UTC",
+      "strategy": "JN3",
+      "symbol": "ETHUSDT",
+      "signal_no": 7,
+      "pos_id": "JN3-007",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 1660.44,
+      "sl": 1648.5779,
+      "tp": null,
+      "notional_usd": 999.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-007:stop:1648.5779"
     }
   ],
-  "next_event_id": 87,
+  "next_event_id": 89,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -1665,7 +1701,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 59686.0,
-      "sl": 59172.7455,
+      "sl": 58779.345499999996,
       "tp": null,
       "notional_usd": 1314.0
     },
@@ -1689,7 +1725,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 59686.0,
-      "sl": 59172.7455,
+      "sl": 58779.345499999996,
       "tp": null,
       "notional_usd": 1314.0
     },
@@ -1713,7 +1749,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1726.907917,
+      "sl": 1648.5779169999998,
       "tp": null,
       "notional_usd": 999.0
     },
@@ -1737,7 +1773,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1726.907917,
+      "sl": 1648.5779169999998,
       "tp": null,
       "notional_usd": 999.0
     },
@@ -1761,7 +1797,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 70.672266,
+      "sl": 69.952266,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -1785,7 +1821,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 70.672266,
+      "sl": 69.952266,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -1857,7 +1893,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.9426,
-      "sl": 0.92418908,
+      "sl": 0.9208890799999999,
       "tp": null,
       "notional_usd": 1771.0
     },
@@ -1881,7 +1917,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.9426,
-      "sl": 0.92418908,
+      "sl": 0.9208890799999999,
       "tp": null,
       "notional_usd": 1771.0
     },
@@ -1898,5 +1934,5 @@
       "notional_usd": 1771.0
     }
   ],
-  "updated_at": "2026-12-03 05:45 UTC"
+  "updated_at": "2026-12-03 06:00 UTC"
 }
