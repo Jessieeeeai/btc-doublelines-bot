@@ -2178,7 +2178,7 @@
       "stair_4r_locked": true,
       "pyramid_entered": true,
       "pyramid_entry_price": 59227.47,
-      "last_checked_ts": 1796284800,
+      "last_checked_ts": 1796288400,
       "close_notified": false,
       "touched_2r": true
     },
@@ -2305,7 +2305,7 @@
       "direction": "short",
       "trigger_price": 59291.2,
       "sl0": 60810.46,
-      "current_sl": 57771.94,
+      "current_sl": 56252.68,
       "tp": 47137.1,
       "r_dollar": 1519.26,
       "expires_at": "2026-12-03 06:00 UTC",
@@ -2322,10 +2322,10 @@
       "result_r_raw": null,
       "size_multiplier": 0.7,
       "stair_2r_locked": true,
-      "stair_4r_locked": false,
+      "stair_4r_locked": true,
       "pyramid_entered": true,
       "pyramid_entry_price": 57771.94,
-      "last_checked_ts": 1796284800,
+      "last_checked_ts": 1796288400,
       "close_notified": false,
       "touched_2r": true
     }
