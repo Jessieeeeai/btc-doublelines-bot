@@ -1989,22 +1989,98 @@
       "exit_price": 507.08322,
       "pnl_usd": 119.37,
       "pnl_pct": 11.94
-    }
-  ],
-  "next_event_id": 103,
-  "open_positions": [
+    },
     {
+      "event_id": 103,
+      "ts": 1796305200,
+      "time": "2026-12-03 13:40 UTC",
       "strategy": "JN1",
       "symbol": "ETHUSDT",
       "signal_no": 8,
       "pos_id": "JN1-008",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1544.467917,
+      "sl": 1544.4679,
       "tp": null,
-      "notional_usd": 999.0
+      "notional_usd": 999.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-008:close",
+      "reason": "trail",
+      "exit_price": 1544.4679,
+      "pnl_usd": 68.93,
+      "pnl_pct": 6.89
     },
+    {
+      "event_id": 104,
+      "ts": 1796305200,
+      "time": "2026-12-03 13:40 UTC",
+      "strategy": "JN3",
+      "symbol": "ETHUSDT",
+      "signal_no": 7,
+      "pos_id": "JN3-007",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 1660.44,
+      "sl": 1544.4679,
+      "tp": null,
+      "notional_usd": 999.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-007:close",
+      "reason": "trail",
+      "exit_price": 1544.4679,
+      "pnl_usd": 68.93,
+      "pnl_pct": 6.89
+    },
+    {
+      "event_id": 105,
+      "ts": 1796305200,
+      "time": "2026-12-03 13:40 UTC",
+      "strategy": "JN1",
+      "symbol": "SOLUSDT",
+      "signal_no": 9,
+      "pos_id": "JN1-009",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 72.18,
+      "sl": 64.332266,
+      "tp": null,
+      "notional_usd": 1400.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-009:close",
+      "reason": "trail",
+      "exit_price": 64.332266,
+      "pnl_usd": 151.03,
+      "pnl_pct": 15.1
+    },
+    {
+      "event_id": 106,
+      "ts": 1796305200,
+      "time": "2026-12-03 13:40 UTC",
+      "strategy": "JN3",
+      "symbol": "SOLUSDT",
+      "signal_no": 8,
+      "pos_id": "JN3-008",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 72.18,
+      "sl": 64.332266,
+      "tp": null,
+      "notional_usd": 1400.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-008:close",
+      "reason": "trail",
+      "exit_price": 64.332266,
+      "pnl_usd": 151.03,
+      "pnl_pct": 15.1
+    }
+  ],
+  "next_event_id": 107,
+  "open_positions": [
     {
       "strategy": "JN2",
       "symbol": "ETHUSDT",
@@ -2018,18 +2094,6 @@
       "notional_usd": 999.0
     },
     {
-      "strategy": "JN3",
-      "symbol": "ETHUSDT",
-      "signal_no": 7,
-      "pos_id": "JN3-007",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 1660.44,
-      "sl": 1544.467917,
-      "tp": null,
-      "notional_usd": 999.0
-    },
-    {
       "strategy": "JN4",
       "symbol": "ETHUSDT",
       "signal_no": 7,
@@ -2040,30 +2104,6 @@
       "sl": 1726.907917,
       "tp": 1461.0362490000002,
       "notional_usd": 999.0
-    },
-    {
-      "strategy": "JN1",
-      "symbol": "SOLUSDT",
-      "signal_no": 9,
-      "pos_id": "JN1-009",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 72.18,
-      "sl": 64.332266,
-      "tp": null,
-      "notional_usd": 1400.0
-    },
-    {
-      "strategy": "JN3",
-      "symbol": "SOLUSDT",
-      "signal_no": 8,
-      "pos_id": "JN3-008",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 72.18,
-      "sl": 64.332266,
-      "tp": null,
-      "notional_usd": 1400.0
     },
     {
       "strategy": "JN1",
@@ -2090,5 +2130,5 @@
       "notional_usd": 1326.0
     }
   ],
-  "updated_at": "2026-12-03 13:30 UTC"
+  "updated_at": "2026-12-03 13:45 UTC"
 }
