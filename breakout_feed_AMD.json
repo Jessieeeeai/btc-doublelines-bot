@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-03 05:15 UTC",
-  "next_event_id": 127,
+  "updated_at": "2026-12-03 05:30 UTC",
+  "next_event_id": 128,
   "events": [
     {
       "ts": 1794542400,
@@ -3280,21 +3280,57 @@
       ],
       "event_id": 126,
       "master_event_id": 263
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796274900,
+      "time": "2026-12-03 05:30 UTC",
       "strategy": "AMD",
       "symbol": "HYPEUSDT",
       "signal_no": 40,
       "pos_id": "AMD-040",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 62.75,
-      "sl": 62.37474648,
+      "sl": 62.374746,
       "tp": null,
-      "notional_usd": 1338.0
+      "notional_usd": 1338.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-040:close",
+      "reason": "trail",
+      "exit_price": 62.374746,
+      "pnl_usd": 6.45,
+      "pnl_pct": 0.65,
+      "close_fraction": 0.6667,
+      "close_fraction_text": "2/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 64.626268,
+          "reason": "tp",
+          "ts": 1795965600,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 62.374746,
+          "reason": "sl",
+          "ts": 1796274900,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 62.374746,
+          "reason": "sl",
+          "ts": 1796274900,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 127,
+      "master_event_id": 265
     }
   ],
+  "open_positions": [],
   "strategy": "AMD"
 }
