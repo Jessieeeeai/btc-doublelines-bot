@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-03 12:15 UTC",
+  "updated_at": "2026-12-03 12:30 UTC",
   "next_event_id": 55,
   "events": [
     {
@@ -1124,7 +1124,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 56791.2,
-      "sl": 53833.542857142864,
+      "sl": 53154.84285714286,
       "tp": null,
       "notional_usd": 856.0
     },
@@ -1136,7 +1136,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 67.69,
-      "sl": 66.34857142857142,
+      "sl": 65.87857142857142,
       "tp": null,
       "notional_usd": 905.0
     },
@@ -1148,7 +1148,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 534.55,
-      "sl": 525.9857142857143,
+      "sl": 522.3957142857142,
       "tp": null,
       "notional_usd": 2163.0
     }
