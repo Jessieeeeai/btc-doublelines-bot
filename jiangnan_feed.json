@@ -2077,9 +2077,53 @@
       "exit_price": 64.332266,
       "pnl_usd": 151.03,
       "pnl_pct": 15.1
+    },
+    {
+      "event_id": 107,
+      "ts": 1796306700,
+      "time": "2026-12-03 14:05 UTC",
+      "strategy": "JN1",
+      "symbol": "BNBUSDT",
+      "signal_no": 12,
+      "pos_id": "JN1-012",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 557.55,
+      "sl": 516.50226,
+      "tp": null,
+      "notional_usd": 1326.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-012:close",
+      "reason": "trail",
+      "exit_price": 516.50226,
+      "pnl_usd": 96.94,
+      "pnl_pct": 9.69
+    },
+    {
+      "event_id": 108,
+      "ts": 1796306700,
+      "time": "2026-12-03 14:05 UTC",
+      "strategy": "JN3",
+      "symbol": "BNBUSDT",
+      "signal_no": 11,
+      "pos_id": "JN3-011",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 557.55,
+      "sl": 516.50226,
+      "tp": null,
+      "notional_usd": 1326.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-011:close",
+      "reason": "trail",
+      "exit_price": 516.50226,
+      "pnl_usd": 96.94,
+      "pnl_pct": 9.69
     }
   ],
-  "next_event_id": 107,
+  "next_event_id": 109,
   "open_positions": [
     {
       "strategy": "JN2",
@@ -2104,31 +2148,7 @@
       "sl": 1726.907917,
       "tp": 1461.0362490000002,
       "notional_usd": 999.0
-    },
-    {
-      "strategy": "JN1",
-      "symbol": "BNBUSDT",
-      "signal_no": 12,
-      "pos_id": "JN1-012",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 557.55,
-      "sl": 516.50226,
-      "tp": null,
-      "notional_usd": 1326.0
-    },
-    {
-      "strategy": "JN3",
-      "symbol": "BNBUSDT",
-      "signal_no": 11,
-      "pos_id": "JN3-011",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 557.55,
-      "sl": 516.50226,
-      "tp": null,
-      "notional_usd": 1326.0
     }
   ],
-  "updated_at": "2026-12-03 14:00 UTC"
+  "updated_at": "2026-12-03 14:15 UTC"
 }

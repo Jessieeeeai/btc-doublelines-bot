@@ -2,13 +2,13 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796306100,
+   "last_5m_ts": 1796307000,
    "hour_done_ts": 1796302800,
    "pend": null,
    "pos": {}
   },
   "ETH": {
-   "last_5m_ts": 1796306100,
+   "last_5m_ts": 1796307000,
    "hour_done_ts": 1796302800,
    "pend": null,
    "pos": {
@@ -45,64 +45,31 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1796306100,
+   "last_5m_ts": 1796307000,
    "hour_done_ts": 1796302800,
    "pend": null,
    "pos": {}
   },
   "BNB": {
-   "last_5m_ts": 1796306100,
+   "last_5m_ts": 1796307000,
    "hour_done_ts": 1796302800,
    "pend": null,
-   "pos": {
-    "JN1": {
-     "seq": 12,
-     "d": -1,
-     "e": 557.55,
-     "sl": 516.50226,
-     "sl0": 574.37226,
-     "tp": null,
-     "dist": 16.82226000000003,
-     "trail": true,
-     "armed": true,
-     "n": 1326.0,
-     "ts": 1796274000,
-     "x_ts": 1796428500,
-     "pk": 499.68,
-     "be": true
-    },
-    "JN3": {
-     "seq": 11,
-     "d": -1,
-     "e": 557.55,
-     "sl": 516.50226,
-     "sl0": 574.37226,
-     "tp": null,
-     "dist": 16.82226000000003,
-     "trail": true,
-     "armed": true,
-     "n": 1326.0,
-     "ts": 1796274000,
-     "x_ts": 1796428500,
-     "pk": 499.68,
-     "be": true
-    }
-   }
+   "pos": {}
   },
   "XRP": {
-   "last_5m_ts": 1796306100,
+   "last_5m_ts": 1796307000,
    "hour_done_ts": 1796302800,
    "pend": null,
    "pos": {}
   },
   "DOGE": {
-   "last_5m_ts": 1796306100,
+   "last_5m_ts": 1796307000,
    "hour_done_ts": 1796302800,
    "pend": null,
    "pos": {}
   },
   "ADA": {
-   "last_5m_ts": 1796306100,
+   "last_5m_ts": 1796307000,
    "hour_done_ts": 1796302800,
    "pend": null,
    "pos": {}
@@ -350,6 +317,28 @@
     "hold_h": 35.7,
     "sl": 64.332266,
     "sl0": 74.242266,
+    "tp": null
+   },
+   {
+    "seq": 12,
+    "code": "JN1",
+    "sym": "BNB",
+    "d": -1,
+    "e": 557.55,
+    "x": 516.50226,
+    "ts": 1796274000,
+    "xts": 1796306700,
+    "n": 1326.0,
+    "why": "sl",
+    "gross": 97.62,
+    "cost_base": 0.68,
+    "cost_cons": 1.87,
+    "fund": 0.15,
+    "net_base": 96.94,
+    "net_cons": 95.75,
+    "hold_h": 9.1,
+    "sl": 516.50226,
+    "sl0": 574.37226,
     "tp": null
    }
   ],
@@ -816,6 +805,28 @@
     "hold_h": 35.7,
     "sl": 64.332266,
     "sl0": 74.242266,
+    "tp": null
+   },
+   {
+    "seq": 11,
+    "code": "JN3",
+    "sym": "BNB",
+    "d": -1,
+    "e": 557.55,
+    "x": 516.50226,
+    "ts": 1796274000,
+    "xts": 1796306700,
+    "n": 1326.0,
+    "why": "sl",
+    "gross": 97.62,
+    "cost_base": 0.68,
+    "cost_cons": 1.87,
+    "fund": 0.15,
+    "net_base": 96.94,
+    "net_cons": 95.75,
+    "hold_h": 9.1,
+    "sl": 516.50226,
+    "sl0": 574.37226,
     "tp": null
    }
   ],
