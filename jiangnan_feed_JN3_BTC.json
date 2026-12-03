@@ -102,22 +102,32 @@
       "risk_usd": 40.0,
       "dedup": "JN3-010:stop:59172.745",
       "master_event_id": 86
-    }
-  ],
-  "next_event_id": 6,
-  "open_positions": [
+    },
     {
+      "event_id": 6,
+      "ts": 1796292300,
+      "time": "2026-12-03 10:05 UTC",
       "strategy": "JN3",
       "symbol": "BTCUSDT",
       "signal_no": 10,
       "pos_id": "JN3-010",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 59686.0,
-      "sl": 53854.64549999999,
+      "sl": 53854.645,
       "tp": null,
-      "notional_usd": 1314.0
+      "notional_usd": 1314.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-010:close",
+      "reason": "trail",
+      "exit_price": 53854.645,
+      "pnl_usd": 127.46,
+      "pnl_pct": 12.75,
+      "master_event_id": 98
     }
   ],
-  "updated_at": "2026-12-03 10:00 UTC"
+  "next_event_id": 7,
+  "open_positions": [],
+  "updated_at": "2026-12-03 10:15 UTC"
 }
