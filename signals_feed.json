@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03 09:30 UTC",
-  "next_event_id": 373,
+  "updated_at": "2026-12-03 09:45 UTC",
+  "next_event_id": 375,
   "events": [
     {
       "ts": 1782982800,
@@ -7046,6 +7046,42 @@
       "lock": "+1R",
       "dedup": "C-080:stop:57771.94",
       "event_id": 372
+    },
+    {
+      "ts": 1795672800,
+      "time": "2026-12-03 09:45 UTC",
+      "strategy": "B",
+      "signal_no": 72,
+      "pos_id": "B-072",
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 60785.8,
+      "sl": 57669.14,
+      "tp": 48319.13,
+      "size_mult": 1.0,
+      "r_dollar": 1558.33,
+      "notional_usd": 10000,
+      "lock": "+2R",
+      "dedup": "B-072:stop:57669.14",
+      "event_id": 373
+    },
+    {
+      "ts": 1795672800,
+      "time": "2026-12-03 09:45 UTC",
+      "strategy": "C",
+      "signal_no": 75,
+      "pos_id": "C-075",
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 60785.8,
+      "sl": 57669.14,
+      "tp": 48319.13,
+      "size_mult": 2.0,
+      "r_dollar": 1558.33,
+      "notional_usd": 10000,
+      "lock": "+2R",
+      "dedup": "C-075:stop:57669.14",
+      "event_id": 374
     }
   ],
   "open_positions": [
@@ -7055,7 +7091,7 @@
       "pos_id": "B-072",
       "direction": "short",
       "entry_price": 60785.8,
-      "sl": 59227.47,
+      "sl": 57669.14,
       "tp": 48319.13,
       "size_mult": 1.0,
       "r_dollar": 1558.33,
@@ -7083,7 +7119,7 @@
       "pos_id": "C-075",
       "direction": "short",
       "entry_price": 60785.8,
-      "sl": 59227.47,
+      "sl": 57669.14,
       "tp": 48319.13,
       "size_mult": 2.0,
       "r_dollar": 1558.33,
