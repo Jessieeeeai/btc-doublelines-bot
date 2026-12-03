@@ -1945,9 +1945,53 @@
       "exit_price": 0.89108908,
       "pnl_usd": 95.36,
       "pnl_pct": 9.54
+    },
+    {
+      "event_id": 101,
+      "ts": 1796299500,
+      "time": "2026-12-03 12:05 UTC",
+      "strategy": "JN2",
+      "symbol": "BNBUSDT",
+      "signal_no": 12,
+      "pos_id": "JN2-012",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 557.55,
+      "sl": 574.37226,
+      "tp": 507.08322,
+      "notional_usd": 1326.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-012:close",
+      "reason": "tp",
+      "exit_price": 507.08322,
+      "pnl_usd": 119.37,
+      "pnl_pct": 11.94
+    },
+    {
+      "event_id": 102,
+      "ts": 1796299500,
+      "time": "2026-12-03 12:05 UTC",
+      "strategy": "JN4",
+      "symbol": "BNBUSDT",
+      "signal_no": 11,
+      "pos_id": "JN4-011",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 557.55,
+      "sl": 574.37226,
+      "tp": 507.08322,
+      "notional_usd": 1326.0,
+      "risk_usd": 40.0,
+      "dedup": "JN4-011:close",
+      "reason": "tp",
+      "exit_price": 507.08322,
+      "pnl_usd": 119.37,
+      "pnl_pct": 11.94
     }
   ],
-  "next_event_id": 101,
+  "next_event_id": 103,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -1957,7 +2001,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1569.667917,
+      "sl": 1557.767917,
       "tp": null,
       "notional_usd": 999.0
     },
@@ -1981,7 +2025,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1569.667917,
+      "sl": 1557.767917,
       "tp": null,
       "notional_usd": 999.0
     },
@@ -2005,7 +2049,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 66.092266,
+      "sl": 64.802266,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -2017,7 +2061,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 66.092266,
+      "sl": 64.802266,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -2029,20 +2073,8 @@
       "paper": true,
       "direction": "short",
       "entry_price": 557.55,
-      "sl": 526.45226,
+      "sl": 520.28226,
       "tp": null,
-      "notional_usd": 1326.0
-    },
-    {
-      "strategy": "JN2",
-      "symbol": "BNBUSDT",
-      "signal_no": 12,
-      "pos_id": "JN2-012",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 557.55,
-      "sl": 574.37226,
-      "tp": 507.08321999999987,
       "notional_usd": 1326.0
     },
     {
@@ -2053,22 +2085,10 @@
       "paper": true,
       "direction": "short",
       "entry_price": 557.55,
-      "sl": 526.45226,
+      "sl": 520.28226,
       "tp": null,
-      "notional_usd": 1326.0
-    },
-    {
-      "strategy": "JN4",
-      "symbol": "BNBUSDT",
-      "signal_no": 11,
-      "pos_id": "JN4-011",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 557.55,
-      "sl": 574.37226,
-      "tp": 507.08321999999987,
       "notional_usd": 1326.0
     }
   ],
-  "updated_at": "2026-12-03 12:00 UTC"
+  "updated_at": "2026-12-03 12:15 UTC"
 }
