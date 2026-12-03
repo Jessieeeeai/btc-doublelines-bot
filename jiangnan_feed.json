@@ -1737,7 +1737,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 59686.0,
-      "sl": 58112.445499999994,
+      "sl": 57833.14549999999,
       "tp": null,
       "notional_usd": 1314.0
     },
@@ -1761,7 +1761,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 59686.0,
-      "sl": 58112.445499999994,
+      "sl": 57833.14549999999,
       "tp": null,
       "notional_usd": 1314.0
     },
@@ -1785,7 +1785,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1637.717917,
+      "sl": 1632.657917,
       "tp": null,
       "notional_usd": 999.0
     },
@@ -1809,7 +1809,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1637.717917,
+      "sl": 1632.657917,
       "tp": null,
       "notional_usd": 999.0
     },
@@ -1833,7 +1833,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 69.232266,
+      "sl": 69.00226599999999,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -1857,7 +1857,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 69.232266,
+      "sl": 69.00226599999999,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -1881,7 +1881,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 557.55,
-      "sl": 554.63226,
+      "sl": 553.70226,
       "tp": null,
       "notional_usd": 1326.0
     },
@@ -1905,7 +1905,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 557.55,
-      "sl": 554.63226,
+      "sl": 553.70226,
       "tp": null,
       "notional_usd": 1326.0
     },
@@ -1929,7 +1929,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.9426,
-      "sl": 0.91838908,
+      "sl": 0.91528908,
       "tp": null,
       "notional_usd": 1771.0
     },
@@ -1953,7 +1953,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.9426,
-      "sl": 0.91838908,
+      "sl": 0.91528908,
       "tp": null,
       "notional_usd": 1771.0
     },
@@ -1970,5 +1970,5 @@
       "notional_usd": 1771.0
     }
   ],
-  "updated_at": "2026-12-03 06:15 UTC"
+  "updated_at": "2026-12-03 06:30 UTC"
 }
