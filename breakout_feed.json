@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-03 09:30 UTC",
-  "next_event_id": 273,
+  "updated_at": "2026-12-03 09:45 UTC",
+  "next_event_id": 275,
   "events": [
     {
       "ts": 1794542400,
@@ -6072,6 +6072,42 @@
       "risk_usd": 40.0,
       "dedup": "N-H4-024:open",
       "event_id": 272
+    },
+    {
+      "ts": 1796290800,
+      "time": "2026-12-03 09:45 UTC",
+      "strategy": "N-H3",
+      "symbol": "BTCUSDT",
+      "signal_no": 9,
+      "pos_id": "N-H3-009",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 56791.2,
+      "sl": 55600.443,
+      "tp": null,
+      "notional_usd": 856.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H3-009:stop:55600.443",
+      "event_id": 273
+    },
+    {
+      "ts": 1796290800,
+      "time": "2026-12-03 09:45 UTC",
+      "strategy": "N-H4",
+      "symbol": "BTCUSDT",
+      "signal_no": 22,
+      "pos_id": "N-H4-022",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 56791.2,
+      "sl": 55600.443,
+      "tp": null,
+      "notional_usd": 856.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-022:stop:55600.443",
+      "event_id": 274
     }
   ],
   "open_positions": [
@@ -6095,7 +6131,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 56791.2,
-      "sl": 57461.74285714286,
+      "sl": 55600.44285714286,
       "tp": null,
       "notional_usd": 856.0
     },
@@ -6107,7 +6143,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 56791.2,
-      "sl": 57461.74285714286,
+      "sl": 55600.44285714286,
       "tp": null,
       "notional_usd": 856.0
     },
@@ -6131,7 +6167,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 67.69,
-      "sl": 69.74857142857142,
+      "sl": 68.40857142857142,
       "tp": null,
       "notional_usd": 905.0
     },
@@ -6155,7 +6191,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 534.55,
-      "sl": 544.433281,
+      "sl": 540.2357142857143,
       "tp": null,
       "notional_usd": 2163.0
     }
