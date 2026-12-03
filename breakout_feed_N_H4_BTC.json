@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-03 14:00 UTC",
-  "next_event_id": 8,
+  "updated_at": "2026-12-03 14:15 UTC",
+  "next_event_id": 9,
   "events": [
     {
       "ts": 1794672000,
@@ -144,22 +144,32 @@
       "dedup": "N-H4-022:stop:55600.443",
       "event_id": 7,
       "master_event_id": 274
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796306700,
+      "time": "2026-12-03 14:15 UTC",
       "strategy": "N-H4",
       "symbol": "BTCUSDT",
       "signal_no": 22,
       "pos_id": "N-H4-022",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 56791.2,
-      "sl": 53021.94285714286,
+      "sl": 53021.943,
       "tp": null,
-      "notional_usd": 856.0
+      "notional_usd": 856.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-022:close",
+      "reason": "trail",
+      "exit_price": 53021.943,
+      "pnl_usd": 56.38,
+      "pnl_pct": 5.64,
+      "event_id": 8,
+      "master_event_id": 281
     }
   ],
+  "open_positions": [],
   "strategy": "N-H4",
   "symbol": "BTCUSDT"
 }

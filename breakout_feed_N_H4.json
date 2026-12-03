@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-03 14:00 UTC",
-  "next_event_id": 55,
+  "updated_at": "2026-12-03 14:15 UTC",
+  "next_event_id": 57,
   "events": [
     {
       "ts": 1794542400,
@@ -1113,33 +1113,55 @@
       "dedup": "N-H4-023:stop:67.638571",
       "event_id": 54,
       "master_event_id": 278
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796306700,
+      "time": "2026-12-03 14:15 UTC",
       "strategy": "N-H4",
       "symbol": "BTCUSDT",
       "signal_no": 22,
       "pos_id": "N-H4-022",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 56791.2,
-      "sl": 53021.94285714286,
+      "sl": 53021.943,
       "tp": null,
-      "notional_usd": 856.0
+      "notional_usd": 856.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-022:close",
+      "reason": "trail",
+      "exit_price": 53021.943,
+      "pnl_usd": 56.38,
+      "pnl_pct": 5.64,
+      "event_id": 55,
+      "master_event_id": 281
     },
     {
+      "ts": 1796306400,
+      "time": "2026-12-03 14:15 UTC",
       "strategy": "N-H4",
       "symbol": "SOLUSDT",
       "signal_no": 23,
       "pos_id": "N-H4-023",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 67.69,
-      "sl": 65.87857142857142,
+      "sl": 65.878571,
       "tp": null,
-      "notional_usd": 905.0
-    },
+      "notional_usd": 905.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-023:close",
+      "reason": "trail",
+      "exit_price": 65.878571,
+      "pnl_usd": 23.78,
+      "pnl_pct": 2.38,
+      "event_id": 56,
+      "master_event_id": 282
+    }
+  ],
+  "open_positions": [
     {
       "strategy": "N-H4",
       "symbol": "BNBUSDT",
