@@ -1473,9 +1473,81 @@
       "notional_usd": 1314.0,
       "risk_usd": 40.0,
       "dedup": "JN4-010:open"
+    },
+    {
+      "event_id": 77,
+      "ts": 1796274000,
+      "time": "2026-12-03 05:00 UTC",
+      "strategy": "JN1",
+      "symbol": "BNBUSDT",
+      "signal_no": 12,
+      "pos_id": "JN1-012",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 557.55,
+      "sl": 574.37226,
+      "tp": null,
+      "notional_usd": 1326.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-012:open"
+    },
+    {
+      "event_id": 78,
+      "ts": 1796274000,
+      "time": "2026-12-03 05:00 UTC",
+      "strategy": "JN2",
+      "symbol": "BNBUSDT",
+      "signal_no": 12,
+      "pos_id": "JN2-012",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 557.55,
+      "sl": 574.37226,
+      "tp": 507.08322,
+      "notional_usd": 1326.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-012:open"
+    },
+    {
+      "event_id": 79,
+      "ts": 1796274000,
+      "time": "2026-12-03 05:00 UTC",
+      "strategy": "JN3",
+      "symbol": "BNBUSDT",
+      "signal_no": 11,
+      "pos_id": "JN3-011",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 557.55,
+      "sl": 574.37226,
+      "tp": null,
+      "notional_usd": 1326.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-011:open"
+    },
+    {
+      "event_id": 80,
+      "ts": 1796274000,
+      "time": "2026-12-03 05:00 UTC",
+      "strategy": "JN4",
+      "symbol": "BNBUSDT",
+      "signal_no": 11,
+      "pos_id": "JN4-011",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 557.55,
+      "sl": 574.37226,
+      "tp": 507.08322,
+      "notional_usd": 1326.0,
+      "risk_usd": 40.0,
+      "dedup": "JN4-011:open"
     }
   ],
-  "next_event_id": 77,
+  "next_event_id": 81,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -1670,5 +1742,5 @@
       "notional_usd": 1771.0
     }
   ],
-  "updated_at": "2026-12-03 04:45 UTC"
+  "updated_at": "2026-12-03 05:00 UTC"
 }
