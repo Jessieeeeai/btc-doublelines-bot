@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796294400,
-   "hour_done_ts": 1796288400,
+   "last_5m_ts": 1796295300,
+   "hour_done_ts": 1796292000,
    "pend": null,
    "pos": {
     "N-H1": {
@@ -61,8 +61,8 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1796294400,
-   "hour_done_ts": 1796288400,
+   "last_5m_ts": 1796295300,
+   "hour_done_ts": 1796292000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -78,8 +78,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1796294400,
-   "hour_done_ts": 1796288400,
+   "last_5m_ts": 1796295300,
+   "hour_done_ts": 1796292000,
    "pend": null,
    "pos": {
     "N-H1": {
@@ -122,8 +122,8 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1796294400,
-   "hour_done_ts": 1796288400,
+   "last_5m_ts": 1796295300,
+   "hour_done_ts": 1796292000,
    "pend": null,
    "pos": {
     "N-H4": {
@@ -139,6 +139,19 @@
      "pk": 509.63,
      "ch": 22.525714285714262,
      "be": true
+    },
+    "N-H1": {
+     "seq": 32,
+     "d": -1,
+     "e": 512.27,
+     "sl": 534.96044,
+     "sl0": 534.96044,
+     "tp": 466.88912000000005,
+     "n": 903.0,
+     "ts": 1796295600,
+     "x_ts": 1796554800,
+     "pk": 512.27,
+     "ch": null
     }
    },
    "pend5": null,
@@ -154,8 +167,8 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1796294400,
-   "hour_done_ts": 1796288400,
+   "last_5m_ts": 1796295300,
+   "hour_done_ts": 1796292000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -171,8 +184,8 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1796294400,
-   "hour_done_ts": 1796288400,
+   "last_5m_ts": 1796295300,
+   "hour_done_ts": 1796292000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -188,8 +201,8 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1796294400,
-   "hour_done_ts": 1796288400,
+   "last_5m_ts": 1796295300,
+   "hour_done_ts": 1796292000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -205,8 +218,8 @@
    }
   },
   "HYPE": {
-   "last_5m_ts": 1796294400,
-   "hour_done_ts": 1796288400,
+   "last_5m_ts": 1796295300,
+   "hour_done_ts": 1796292000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -4182,13 +4195,13 @@
   ]
  },
  "seq": {
-  "N-H1": 31,
+  "N-H1": 32,
   "N-H2": 8,
   "N-H3": 9,
   "N-H4": 24,
   "AMD": 46
  },
- "n_sig": 36,
+ "n_sig": 38,
  "n_amd": 59,
  "lineup_v2": true,
  "lineup_v3": true,
