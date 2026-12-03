@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-03 09:45 UTC",
+  "updated_at": "2026-12-03 10:00 UTC",
   "next_event_id": 9,
   "events": [
     {
@@ -178,7 +178,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 67.69,
-      "sl": 68.40857142857142,
+      "sl": 67.77857142857142,
       "tp": null,
       "notional_usd": 905.0
     }
