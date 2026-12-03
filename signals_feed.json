@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03 05:15 UTC",
-  "next_event_id": 361,
+  "updated_at": "2026-12-03 05:30 UTC",
+  "next_event_id": 366,
   "events": [
     {
       "ts": 1782982800,
@@ -6810,23 +6810,104 @@
       "notional_usd": 10000,
       "dedup": "C-080:open",
       "event_id": 360
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796274000,
+      "time": "2026-12-03 05:30 UTC",
       "strategy": "A",
       "signal_no": 78,
       "pos_id": "A-078",
+      "action": "close",
       "direction": "short",
       "entry_price": 60785.8,
       "sl": 62344.13,
       "tp": 57669.13,
       "size_mult": 1.0,
       "r_dollar": 1558.33,
-      "stair_2r_locked": false,
-      "pyramid_entered": false,
-      "notional_usd": 10000
+      "notional_usd": 10000,
+      "reason": "tp",
+      "exit_price": 57669.13,
+      "result_r": 2.0,
+      "dollar_pl": 512.73,
+      "dedup": "A-078:close",
+      "event_id": 361
     },
+    {
+      "ts": 1795672800,
+      "time": "2026-12-03 05:30 UTC",
+      "strategy": "B",
+      "signal_no": 72,
+      "pos_id": "B-072",
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 60785.8,
+      "sl": 59227.47,
+      "tp": 48319.13,
+      "size_mult": 1.0,
+      "r_dollar": 1558.33,
+      "notional_usd": 10000,
+      "lock": "+1R",
+      "dedup": "B-072:stop:59227.47",
+      "event_id": 362
+    },
+    {
+      "ts": 1795672800,
+      "time": "2026-12-03 05:30 UTC",
+      "strategy": "C",
+      "signal_no": 75,
+      "pos_id": "C-075",
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 60785.8,
+      "sl": 59227.47,
+      "tp": 48319.13,
+      "size_mult": 2.0,
+      "r_dollar": 1558.33,
+      "notional_usd": 10000,
+      "lock": "+1R",
+      "dedup": "C-075:stop:59227.47",
+      "event_id": 363
+    },
+    {
+      "ts": 1796245200,
+      "time": "2026-12-03 05:30 UTC",
+      "strategy": "C",
+      "signal_no": 79,
+      "pos_id": "C-079",
+      "action": "pyramid_add",
+      "direction": "short",
+      "entry_price": 59639.6,
+      "sl": 61040.47,
+      "tp": 48432.62,
+      "size_mult": 0.7,
+      "r_dollar": 1400.87,
+      "notional_usd": 10000,
+      "add_price": 58238.73,
+      "add_size": 0.5,
+      "dedup": "C-079:pyramid",
+      "event_id": 364
+    },
+    {
+      "ts": 1796266800,
+      "time": "2026-12-03 05:30 UTC",
+      "strategy": "C",
+      "signal_no": 80,
+      "pos_id": "C-080",
+      "action": "pyramid_add",
+      "direction": "short",
+      "entry_price": 59291.2,
+      "sl": 60810.46,
+      "tp": 47137.1,
+      "size_mult": 0.7,
+      "r_dollar": 1519.26,
+      "notional_usd": 10000,
+      "add_price": 57771.94,
+      "add_size": 0.5,
+      "dedup": "C-080:pyramid",
+      "event_id": 365
+    }
+  ],
+  "open_positions": [
     {
       "strategy": "A",
       "signal_no": 82,
@@ -6875,11 +6956,11 @@
       "pos_id": "B-072",
       "direction": "short",
       "entry_price": 60785.8,
-      "sl": 62344.13,
+      "sl": 59227.47,
       "tp": 48319.13,
       "size_mult": 1.0,
       "r_dollar": 1558.33,
-      "stair_2r_locked": false,
+      "stair_2r_locked": true,
       "pyramid_entered": false,
       "notional_usd": 10000
     },
@@ -6917,11 +6998,11 @@
       "pos_id": "C-075",
       "direction": "short",
       "entry_price": 60785.8,
-      "sl": 62344.13,
+      "sl": 59227.47,
       "tp": 48319.13,
       "size_mult": 2.0,
       "r_dollar": 1558.33,
-      "stair_2r_locked": false,
+      "stair_2r_locked": true,
       "pyramid_entered": true,
       "notional_usd": 10000
     },
@@ -6936,7 +7017,7 @@
       "size_mult": 0.7,
       "r_dollar": 1400.87,
       "stair_2r_locked": false,
-      "pyramid_entered": false,
+      "pyramid_entered": true,
       "notional_usd": 10000
     },
     {
@@ -6950,7 +7031,7 @@
       "size_mult": 0.7,
       "r_dollar": 1519.26,
       "stair_2r_locked": false,
-      "pyramid_entered": false,
+      "pyramid_entered": true,
       "notional_usd": 10000
     }
   ]
