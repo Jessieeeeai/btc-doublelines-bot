@@ -22,22 +22,32 @@
       "risk_usd": 40.0,
       "dedup": "JN2-010:open",
       "master_event_id": 70
-    }
-  ],
-  "next_event_id": 2,
-  "open_positions": [
+    },
     {
+      "event_id": 2,
+      "ts": 1796290500,
+      "time": "2026-12-03 09:35 UTC",
       "strategy": "JN2",
       "symbol": "XRPUSDT",
       "signal_no": 10,
       "pos_id": "JN2-010",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.9426,
       "sl": 0.96388908,
-      "tp": 0.8787327600000001,
-      "notional_usd": 1771.0
+      "tp": 0.87873276,
+      "notional_usd": 1771.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-010:close",
+      "reason": "tp",
+      "exit_price": 0.87873276,
+      "pnl_usd": 118.59,
+      "pnl_pct": 11.86,
+      "master_event_id": 95
     }
   ],
-  "updated_at": "2026-12-03 09:30 UTC"
+  "next_event_id": 3,
+  "open_positions": [],
+  "updated_at": "2026-12-03 09:45 UTC"
 }
