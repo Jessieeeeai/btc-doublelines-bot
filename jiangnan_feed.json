@@ -2005,7 +2005,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 66.19226599999999,
+      "sl": 66.092266,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -2017,7 +2017,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 72.18,
-      "sl": 66.19226599999999,
+      "sl": 66.092266,
       "tp": null,
       "notional_usd": 1400.0
     },
@@ -2070,5 +2070,5 @@
       "notional_usd": 1326.0
     }
   ],
-  "updated_at": "2026-12-03 11:30 UTC"
+  "updated_at": "2026-12-03 11:45 UTC"
 }
