@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04 20:00 UTC",
-  "next_event_id": 377,
+  "updated_at": "2026-12-04 20:15 UTC",
+  "next_event_id": 379,
   "events": [
     {
       "ts": 1782982800,
@@ -7118,23 +7118,51 @@
       "lock": "+2R",
       "dedup": "C-080:stop:56252.68",
       "event_id": 376
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796414400,
+      "time": "2026-12-04 20:15 UTC",
       "strategy": "B",
       "signal_no": 72,
       "pos_id": "B-072",
+      "action": "close",
       "direction": "short",
       "entry_price": 60785.8,
       "sl": 57669.14,
       "tp": 48319.13,
       "size_mult": 1.0,
       "r_dollar": 1558.33,
-      "stair_2r_locked": true,
-      "pyramid_entered": false,
-      "notional_usd": 10000
+      "notional_usd": 10000,
+      "reason": "tp",
+      "exit_price": 48319.13,
+      "result_r": 8.0,
+      "dollar_pl": 2050.91,
+      "dedup": "B-072:close",
+      "event_id": 377
     },
+    {
+      "ts": 1796414400,
+      "time": "2026-12-04 20:15 UTC",
+      "strategy": "C",
+      "signal_no": 75,
+      "pos_id": "C-075",
+      "action": "close",
+      "direction": "short",
+      "entry_price": 60785.8,
+      "sl": 57669.14,
+      "tp": 48319.13,
+      "size_mult": 2.0,
+      "r_dollar": 1558.33,
+      "notional_usd": 10000,
+      "reason": "tp",
+      "exit_price": 48319.13,
+      "result_r": 23.0,
+      "dollar_pl": 5896.38,
+      "dedup": "C-075:close",
+      "event_id": 378
+    }
+  ],
+  "open_positions": [
     {
       "strategy": "B",
       "signal_no": 77,
@@ -7147,20 +7175,6 @@
       "r_dollar": 1519.26,
       "stair_2r_locked": true,
       "pyramid_entered": false,
-      "notional_usd": 10000
-    },
-    {
-      "strategy": "C",
-      "signal_no": 75,
-      "pos_id": "C-075",
-      "direction": "short",
-      "entry_price": 60785.8,
-      "sl": 57669.14,
-      "tp": 48319.13,
-      "size_mult": 2.0,
-      "r_dollar": 1558.33,
-      "stair_2r_locked": true,
-      "pyramid_entered": true,
       "notional_usd": 10000
     },
     {
