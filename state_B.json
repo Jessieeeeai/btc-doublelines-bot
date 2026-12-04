@@ -2090,7 +2090,7 @@
       "stair_4r_locked": true,
       "pyramid_entered": false,
       "pyramid_entry_price": null,
-      "last_checked_ts": 1796353200,
+      "last_checked_ts": 1796356800,
       "close_notified": false,
       "touched_2r": true
     },
@@ -2237,7 +2237,7 @@
       "stair_4r_locked": true,
       "pyramid_entered": false,
       "pyramid_entry_price": null,
-      "last_checked_ts": 1796353200,
+      "last_checked_ts": 1796356800,
       "close_notified": false,
       "touched_2r": true
     }
