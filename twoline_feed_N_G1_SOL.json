@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-04 01:30 UTC",
-  "next_event_id": 10,
+  "updated_at": "2026-12-04 01:45 UTC",
+  "next_event_id": 11,
   "events": [
     {
       "ts": 1795836300,
@@ -181,22 +181,31 @@
       "risk_usd": 20.0,
       "dedup": "N-G1-030:open",
       "event_id": 9
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796347800,
+      "time": "2026-12-04 01:45 UTC",
       "strategy": "N-G1",
       "symbol": "SOLUSDT",
       "signal_no": 30,
       "pos_id": "N-G1-030",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 69.83,
       "sl": 68.574,
       "tp": 72.342,
-      "notional_usd": 1112
+      "notional_usd": 1112,
+      "risk_usd": 20.0,
+      "dedup": "N-G1-030:close",
+      "reason": "sl",
+      "exit_price": 68.574,
+      "pnl_usd": -20.45,
+      "pnl_pct": -4.09,
+      "event_id": 10
     }
   ],
+  "open_positions": [],
   "strategy": "N-G1",
   "symbol": "SOLUSDT"
 }
