@@ -2121,34 +2121,53 @@
       "exit_price": 516.50226,
       "pnl_usd": 96.94,
       "pnl_pct": 9.69
-    }
-  ],
-  "next_event_id": 109,
-  "open_positions": [
+    },
     {
+      "event_id": 109,
+      "ts": 1796342100,
+      "time": "2026-12-03 23:55 UTC",
       "strategy": "JN2",
       "symbol": "ETHUSDT",
       "signal_no": 8,
       "pos_id": "JN2-008",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1726.907917,
-      "tp": 1461.0362490000002,
-      "notional_usd": 999.0
+      "sl": 1726.9079,
+      "tp": 1461.0362,
+      "notional_usd": 999.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-008:close",
+      "reason": "time",
+      "exit_price": 1613.85,
+      "pnl_usd": 27.06,
+      "pnl_pct": 2.71
     },
     {
+      "event_id": 110,
+      "ts": 1796342100,
+      "time": "2026-12-03 23:55 UTC",
       "strategy": "JN4",
       "symbol": "ETHUSDT",
       "signal_no": 7,
       "pos_id": "JN4-007",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 1660.44,
-      "sl": 1726.907917,
-      "tp": 1461.0362490000002,
-      "notional_usd": 999.0
+      "sl": 1726.9079,
+      "tp": 1461.0362,
+      "notional_usd": 999.0,
+      "risk_usd": 40.0,
+      "dedup": "JN4-007:close",
+      "reason": "time",
+      "exit_price": 1613.85,
+      "pnl_usd": 27.06,
+      "pnl_pct": 2.71
     }
   ],
-  "updated_at": "2026-12-03 23:45 UTC"
+  "next_event_id": 111,
+  "open_positions": [],
+  "updated_at": "2026-12-04 00:00 UTC"
 }
