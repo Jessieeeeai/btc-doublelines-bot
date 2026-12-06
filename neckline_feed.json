@@ -1,47 +1,9 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-06 05:45 UTC",
-  "next_event_id": 1946,
+  "updated_at": "2026-12-06 06:00 UTC",
+  "next_event_id": 1948,
   "events": [
-    {
-      "ts": 1791694800,
-      "time": "2026-10-11 06:00 UTC",
-      "strategy": "N-D",
-      "signal_no": 152,
-      "pos_id": "N-D-152",
-      "paper": true,
-      "action": "open_long",
-      "direction": "long",
-      "entry_price": 83032.08,
-      "sl": 82726.23,
-      "tp": null,
-      "L": 203.9,
-      "neck_lo": 82777.2,
-      "neck_hi": 82981.1,
-      "notional_usd": 10859.0,
-      "dedup": "N-D-152:open",
-      "event_id": 946
-    },
-    {
-      "ts": 1791694800,
-      "time": "2026-10-11 16:00 UTC",
-      "strategy": "N-A",
-      "signal_no": 119,
-      "pos_id": "N-A-119",
-      "paper": true,
-      "action": "move_stop",
-      "direction": "long",
-      "entry_price": 83032.08,
-      "sl": 83644.15,
-      "tp": null,
-      "L": 203.9,
-      "neck_lo": 82777.2,
-      "neck_hi": 82981.1,
-      "notional_usd": 10859.0,
-      "dedup": "N-A-119:stop:83644.15",
-      "event_id": 947
-    },
     {
       "ts": 1791730800,
       "time": "2026-10-11 16:00 UTC",
@@ -20236,9 +20198,61 @@
       "pnl_usd": 72.97,
       "dedup": "N-E-054:close",
       "event_id": 1945
+    },
+    {
+      "ts": 1796533200,
+      "time": "2026-12-06 06:00 UTC",
+      "strategy": "N-A",
+      "signal_no": 241,
+      "pos_id": "N-A-241",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 43994.5,
+      "sl": 44159.5,
+      "tp": null,
+      "L": 110.0,
+      "neck_lo": 44022.0,
+      "neck_hi": 44132.0,
+      "notional_usd": 10665.0,
+      "dedup": "N-A-241:open",
+      "event_id": 1946
+    },
+    {
+      "ts": 1796533200,
+      "time": "2026-12-06 06:00 UTC",
+      "strategy": "N-D",
+      "signal_no": 311,
+      "pos_id": "N-D-311",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 43994.5,
+      "sl": 44159.5,
+      "tp": null,
+      "L": 110.0,
+      "neck_lo": 44022.0,
+      "neck_hi": 44132.0,
+      "notional_usd": 10665.0,
+      "dedup": "N-D-311:open",
+      "event_id": 1947
     }
   ],
   "open_positions": [
+    {
+      "strategy": "N-A",
+      "signal_no": 241,
+      "pos_id": "N-A-241",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 43994.5,
+      "sl": 44159.5,
+      "tp": null,
+      "L": 110.0,
+      "neck_lo": 44022.0,
+      "neck_hi": 44132.0,
+      "notional_usd": 10665.0
+    },
     {
       "strategy": "N-C",
       "signal_no": 201,
@@ -20252,6 +20266,20 @@
       "neck_lo": 41312.0,
       "neck_hi": 42242.4,
       "notional_usd": 10000.0
+    },
+    {
+      "strategy": "N-D",
+      "signal_no": 311,
+      "pos_id": "N-D-311",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 43994.5,
+      "sl": 44159.5,
+      "tp": null,
+      "L": 110.0,
+      "neck_lo": 44022.0,
+      "neck_hi": 44132.0,
+      "notional_usd": 10665.0
     }
   ]
 }
