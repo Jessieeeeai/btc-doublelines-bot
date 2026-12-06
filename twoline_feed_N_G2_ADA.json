@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-06 15:15 UTC",
-  "next_event_id": 14,
+  "updated_at": "2026-12-06 15:30 UTC",
+  "next_event_id": 15,
   "events": [
     {
       "ts": 1795878300,
@@ -261,22 +261,31 @@
       "risk_usd": 20.0,
       "dedup": "N-G2-046:open",
       "event_id": 13
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796570400,
+      "time": "2026-12-06 15:30 UTC",
       "strategy": "N-G2",
       "symbol": "ADAUSDT",
       "signal_no": 46,
       "pos_id": "N-G2-046",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 0.1197,
       "sl": 0.115,
       "tp": 0.1291,
-      "notional_usd": 509
+      "notional_usd": 509,
+      "risk_usd": 20.0,
+      "dedup": "N-G2-046:close",
+      "reason": "tp",
+      "exit_price": 0.1291,
+      "pnl_usd": 39.66,
+      "pnl_pct": 7.93,
+      "event_id": 14
     }
   ],
+  "open_positions": [],
   "strategy": "N-G2",
   "symbol": "ADAUSDT"
 }
