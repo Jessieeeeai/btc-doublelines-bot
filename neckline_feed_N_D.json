@@ -3,7 +3,7 @@
   "paper": true,
   "strategy": "N-D",
   "next_event_id": 949,
-  "updated_at": "2026-12-06 10:45 UTC",
+  "updated_at": "2026-12-06 11:00 UTC",
   "events": [
     {
       "ts": 1787040000,
@@ -16787,7 +16787,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 44045.57,
-      "sl": 44248.55,
+      "sl": 44582.55,
       "tp": null,
       "L": 352.3,
       "neck_lo": 43605.2,
