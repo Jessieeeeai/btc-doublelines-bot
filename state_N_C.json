@@ -1,17 +1,17 @@
 {
   "started": true,
   "anchor_ts": 1787022000,
-  "last_bar_ts": 1796540400,
+  "last_bar_ts": 1796544000,
   "active": [],
   "forming": {
-    "signal_ts": 1796540400,
-    "signal_time": "2026-12-06 07:00 UTC",
-    "overlap_lo": 43605.2,
-    "overlap_hi": 43957.5,
-    "L": 352.3,
-    "trigger_up": 44045.57,
-    "trigger_dn": 43517.12,
-    "expire_ts": 1796551200
+    "signal_ts": 1796544000,
+    "signal_time": "2026-12-06 08:00 UTC",
+    "overlap_lo": 43945.4,
+    "overlap_hi": 43992.1,
+    "L": 46.7,
+    "trigger_up": 44003.77,
+    "trigger_dn": 43933.73,
+    "expire_ts": 1796554800
   },
   "position": {
     "seq": 201,
@@ -3832,7 +3832,7 @@
     }
   ],
   "seq": 201,
-  "n_skipped": 185,
+  "n_skipped": 186,
   "n_expired": 0,
   "n_ambiguous": 82
 }
