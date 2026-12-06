@@ -1,26 +1,10 @@
 {
   "started": true,
   "anchor_ts": 1787022000,
-  "last_bar_ts": 1796554800,
+  "last_bar_ts": 1796558400,
   "active": [],
   "forming": null,
-  "position": {
-    "seq": 312,
-    "direction": "long",
-    "entry": 44045.57,
-    "entry_ts": 1796544000,
-    "entry_time": "2026-12-06 08:00 UTC",
-    "level": 44045.57,
-    "L": 352.3,
-    "neck_lo": 43605.2,
-    "neck_hi": 43957.5,
-    "sl": 44841.55,
-    "tp": null,
-    "peak": 45370.0,
-    "trailed": true,
-    "notional": 3334.0,
-    "be_notified": true
-  },
+  "position": null,
   "trades": [
     {
       "seq": 1,
@@ -5930,6 +5914,25 @@
       "neck_lo": 44022.0,
       "neck_hi": 44132.0,
       "bars_held": 2
+    },
+    {
+      "seq": 312,
+      "direction": "long",
+      "entry": 44045.57,
+      "entry_time": "2026-12-06 08:00 UTC",
+      "entry_ts": 1796544000,
+      "exit": 44841.55,
+      "exit_time": "2026-12-06 12:00 UTC",
+      "exit_ts": 1796558400,
+      "exit_reason": "TRAIL",
+      "pnl_usd": 60.25,
+      "notional": 3334.0,
+      "L": 352.3,
+      "level": 44045.57,
+      "tp": null,
+      "neck_lo": 43605.2,
+      "neck_hi": 43957.5,
+      "bars_held": 4
     }
   ],
   "seq": 312,

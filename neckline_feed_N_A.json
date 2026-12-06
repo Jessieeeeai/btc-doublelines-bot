@@ -2,8 +2,8 @@
   "schema": 1,
   "paper": true,
   "strategy": "N-A",
-  "next_event_id": 775,
-  "updated_at": "2026-12-06 12:45 UTC",
+  "next_event_id": 776,
+  "updated_at": "2026-12-06 13:00 UTC",
   "events": [
     {
       "ts": 1787040000,
@@ -12967,22 +12967,30 @@
       "dedup": "N-A-242:stop:44248.55",
       "event_id": 774,
       "master_event_id": 1954
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796558400,
+      "time": "2026-12-06 13:00 UTC",
       "strategy": "N-A",
       "signal_no": 242,
       "pos_id": "N-A-242",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 44045.57,
-      "sl": 44841.55,
+      "sl": null,
       "tp": null,
       "L": 352.3,
       "neck_lo": 43605.2,
       "neck_hi": 43957.5,
-      "notional_usd": 3334.0
+      "notional_usd": 3334.0,
+      "reason": "trail",
+      "exit_price": 44841.55,
+      "pnl_usd": 60.25,
+      "dedup": "N-A-242:close",
+      "event_id": 775,
+      "master_event_id": 1957
     }
-  ]
+  ],
+  "open_positions": []
 }
