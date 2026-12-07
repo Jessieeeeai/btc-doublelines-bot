@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-07 03:00 UTC",
-  "next_event_id": 14,
+  "updated_at": "2026-12-07 03:15 UTC",
+  "next_event_id": 15,
   "events": [
     {
       "ts": 1795835400,
@@ -261,22 +261,31 @@
       "risk_usd": 20.0,
       "dedup": "N-G2-052:open",
       "event_id": 13
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796612400,
+      "time": "2026-12-07 03:15 UTC",
       "strategy": "N-G2",
       "symbol": "XRPUSDT",
       "signal_no": 52,
       "pos_id": "N-G2-052",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.77382,
       "sl": 0.78402,
       "tp": 0.75342,
-      "notional_usd": 1517
+      "notional_usd": 1517,
+      "risk_usd": 20.0,
+      "dedup": "N-G2-052:close",
+      "reason": "sl",
+      "exit_price": 0.78402,
+      "pnl_usd": -20.66,
+      "pnl_pct": -4.13,
+      "event_id": 14
     }
   ],
+  "open_positions": [],
   "strategy": "N-G2",
   "symbol": "XRPUSDT"
 }
