@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-07 12:45 UTC",
-  "next_event_id": 302,
+  "updated_at": "2026-12-07 13:00 UTC",
+  "next_event_id": 303,
   "events": [
     {
       "ts": 1794542400,
@@ -6815,6 +6815,28 @@
       "risk_usd": 40.0,
       "dedup": "AMD-052:stop:62.363204",
       "event_id": 301
+    },
+    {
+      "ts": 1796647500,
+      "time": "2026-12-07 13:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "XRPUSDT",
+      "signal_no": 33,
+      "pos_id": "N-H1-033",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 0.8101,
+      "sl": 0.78826345,
+      "tp": 0.8537731,
+      "notional_usd": 1484.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-033:close",
+      "reason": "sl",
+      "exit_price": 0.78826345,
+      "pnl_usd": -40.64,
+      "pnl_pct": -4.06,
+      "event_id": 302
     }
   ],
   "open_positions": [
@@ -6829,18 +6851,6 @@
       "sl": 468.74058,
       "tp": null,
       "notional_usd": 1503.0
-    },
-    {
-      "strategy": "N-H1",
-      "symbol": "XRPUSDT",
-      "signal_no": 33,
-      "pos_id": "N-H1-033",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 0.8101,
-      "sl": 0.78826345,
-      "tp": 0.8537731000000002,
-      "notional_usd": 1484.0
     },
     {
       "strategy": "AMD",

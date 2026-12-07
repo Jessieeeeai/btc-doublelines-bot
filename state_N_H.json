@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796647200,
-   "hour_done_ts": 1796641200,
+   "last_5m_ts": 1796648100,
+   "hour_done_ts": 1796644800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -19,8 +19,8 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1796647200,
-   "hour_done_ts": 1796641200,
+   "last_5m_ts": 1796648100,
+   "hour_done_ts": 1796644800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -36,8 +36,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1796647200,
-   "hour_done_ts": 1796641200,
+   "last_5m_ts": 1796648100,
+   "hour_done_ts": 1796644800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -47,8 +47,8 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1796647200,
-   "hour_done_ts": 1796641200,
+   "last_5m_ts": 1796648100,
+   "hour_done_ts": 1796644800,
    "pend": null,
    "pos": {
     "AMD": {
@@ -91,24 +91,10 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1796647200,
-   "hour_done_ts": 1796641200,
+   "last_5m_ts": 1796648100,
+   "hour_done_ts": 1796644800,
    "pend": null,
-   "pos": {
-    "N-H1": {
-     "seq": 33,
-     "d": 1,
-     "e": 0.8101,
-     "sl": 0.78826345,
-     "sl0": 0.78826345,
-     "tp": 0.8537731000000002,
-     "n": 1484.0,
-     "ts": 1796637600,
-     "x_ts": 1796896800,
-     "pk": 0.8154,
-     "ch": null
-    }
-   },
+   "pos": {},
    "pend5": null,
    "amd": {
     "next_ts": 1796328000,
@@ -122,8 +108,8 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1796647200,
-   "hour_done_ts": 1796641200,
+   "last_5m_ts": 1796648100,
+   "hour_done_ts": 1796644800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -133,8 +119,8 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1796647200,
-   "hour_done_ts": 1796641200,
+   "last_5m_ts": 1796648100,
+   "hour_done_ts": 1796644800,
    "pend": null,
    "pos": {
     "AMD": {
@@ -177,8 +163,8 @@
    }
   },
   "HYPE": {
-   "last_5m_ts": 1796647200,
-   "hour_done_ts": 1796641200,
+   "last_5m_ts": 1796648100,
+   "hour_done_ts": 1796644800,
    "pend": null,
    "pos": {
     "AMD": {
@@ -964,6 +950,29 @@
     "sl": 534.96044,
     "sl0": 534.96044,
     "tp": 466.88912000000005,
+    "ch": null
+   },
+   {
+    "seq": 33,
+    "code": "N-H1",
+    "sym": "XRP",
+    "d": 1,
+    "e": 0.8101,
+    "x": 0.78826345,
+    "ts": 1796637600,
+    "xts": 1796647500,
+    "n": 1484.0,
+    "why": "sl",
+    "gross": -40.0,
+    "cost_base": 0.64,
+    "cost_cons": 1.98,
+    "fund": 0.05,
+    "net_base": -40.64,
+    "net_cons": -41.98,
+    "hold_h": 2.8,
+    "sl": 0.78826345,
+    "sl0": 0.78826345,
+    "tp": 0.8537731000000002,
     "ch": null
    }
   ],
