@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-07 11:45 UTC",
-  "next_event_id": 32,
+  "updated_at": "2026-12-07 12:00 UTC",
+  "next_event_id": 33,
   "events": [
     {
       "ts": 1794542400,
@@ -884,9 +884,45 @@
       ],
       "event_id": 31,
       "master_event_id": 296
+    },
+    {
+      "ts": 1796644800,
+      "time": "2026-12-07 12:00 UTC",
+      "strategy": "AMD",
+      "symbol": "ADAUSDT",
+      "signal_no": 54,
+      "pos_id": "AMD-054",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.1308,
+      "sl": 0.13243972,
+      "tp": 0.0324,
+      "notional_usd": 3191.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-054:open",
+      "tp1": 0.12916028,
+      "tp2": 0.0724,
+      "tp3": 0.0324,
+      "stop_after_tp1": 0.13112794,
+      "event_id": 32,
+      "master_event_id": 299
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "ADAUSDT",
+      "signal_no": 54,
+      "pos_id": "AMD-054",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.1308,
+      "sl": 0.13243971999999998,
+      "tp": null,
+      "notional_usd": 3191.0
+    }
+  ],
   "strategy": "AMD",
   "symbol": "ADAUSDT"
 }

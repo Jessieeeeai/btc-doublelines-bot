@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-07 11:45 UTC",
-  "next_event_id": 298,
+  "updated_at": "2026-12-07 12:00 UTC",
+  "next_event_id": 300,
   "events": [
     {
       "ts": 1794542400,
@@ -6728,9 +6728,65 @@
       "risk_usd": 40.0,
       "dedup": "N-H1-033:open",
       "event_id": 297
+    },
+    {
+      "ts": 1796644800,
+      "time": "2026-12-07 12:00 UTC",
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 53,
+      "pos_id": "AMD-053",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 456.59,
+      "sl": 468.74058,
+      "tp": 143.9,
+      "notional_usd": 1503.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-053:open",
+      "tp1": 444.43942,
+      "tp2": 273.78,
+      "tp3": 143.9,
+      "stop_after_tp1": 459.02012,
+      "event_id": 298
+    },
+    {
+      "ts": 1796644800,
+      "time": "2026-12-07 12:00 UTC",
+      "strategy": "AMD",
+      "symbol": "ADAUSDT",
+      "signal_no": 54,
+      "pos_id": "AMD-054",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.1308,
+      "sl": 0.13243972,
+      "tp": 0.0324,
+      "notional_usd": 3191.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-054:open",
+      "tp1": 0.12916028,
+      "tp2": 0.0724,
+      "tp3": 0.0324,
+      "stop_after_tp1": 0.13112794,
+      "event_id": 299
     }
   ],
   "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 53,
+      "pos_id": "AMD-053",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 456.59,
+      "sl": 468.74058,
+      "tp": null,
+      "notional_usd": 1503.0
+    },
     {
       "strategy": "N-H1",
       "symbol": "XRPUSDT",
@@ -6742,6 +6798,18 @@
       "sl": 0.78826345,
       "tp": 0.8537731000000002,
       "notional_usd": 1484.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "ADAUSDT",
+      "signal_no": 54,
+      "pos_id": "AMD-054",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.1308,
+      "sl": 0.13243971999999998,
+      "tp": null,
+      "notional_usd": 3191.0
     },
     {
       "strategy": "AMD",
