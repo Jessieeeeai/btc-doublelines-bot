@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-07 15:30 UTC",
-  "next_event_id": 59,
+  "updated_at": "2026-12-07 15:45 UTC",
+  "next_event_id": 60,
   "events": [
     {
       "ts": 1794542400,
@@ -1201,21 +1201,31 @@
       "dedup": "N-H4-025:open",
       "event_id": 58,
       "master_event_id": 308
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796657700,
+      "time": "2026-12-07 15:45 UTC",
       "strategy": "N-H4",
       "symbol": "BNBUSDT",
       "signal_no": 25,
       "pos_id": "N-H4-025",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 448.43,
-      "sl": 457.28714499999995,
+      "sl": 457.28714,
       "tp": null,
-      "notional_usd": 2025.0
+      "notional_usd": 2025.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-025:close",
+      "reason": "sl",
+      "exit_price": 457.28714,
+      "pnl_usd": -40.85,
+      "pnl_pct": -4.09,
+      "event_id": 59,
+      "master_event_id": 314
     }
   ],
+  "open_positions": [],
   "strategy": "N-H4"
 }
