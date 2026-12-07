@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-07 03:45 UTC",
-  "next_event_id": 286,
+  "updated_at": "2026-12-07 04:00 UTC",
+  "next_event_id": 288,
   "events": [
     {
       "ts": 1794542400,
@@ -6338,7 +6338,76 @@
       "pnl_usd": 79.23,
       "pnl_pct": 7.92,
       "event_id": 285
+    },
+    {
+      "ts": 1796616000,
+      "time": "2026-12-07 04:00 UTC",
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 47,
+      "pos_id": "AMD-047",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 47171.5,
+      "sl": 47511.549,
+      "tp": 13820.8,
+      "notional_usd": 5549.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-047:open",
+      "tp1": 46831.451,
+      "tp2": 27291.4,
+      "tp3": 13820.8,
+      "stop_after_tp1": 47239.51,
+      "event_id": 286
+    },
+    {
+      "ts": 1796616000,
+      "time": "2026-12-07 04:00 UTC",
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 48,
+      "pos_id": "AMD-048",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 460.0,
+      "sl": 465.63965,
+      "tp": 156.3,
+      "notional_usd": 3263.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-048:open",
+      "tp1": 454.36035,
+      "tp2": 279.98,
+      "tp3": 156.3,
+      "stop_after_tp1": 461.12793,
+      "event_id": 287
     }
   ],
-  "open_positions": []
+  "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 47,
+      "pos_id": "AMD-047",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 47171.5,
+      "sl": 47511.54919,
+      "tp": null,
+      "notional_usd": 5549.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 48,
+      "pos_id": "AMD-048",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 460.0,
+      "sl": 465.63964999999996,
+      "tp": null,
+      "notional_usd": 3263.0
+    }
+  ]
 }

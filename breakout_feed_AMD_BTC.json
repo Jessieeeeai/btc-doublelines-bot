@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-07 03:45 UTC",
-  "next_event_id": 12,
+  "updated_at": "2026-12-07 04:00 UTC",
+  "next_event_id": 13,
   "events": [
     {
       "ts": 1794931200,
@@ -302,9 +302,45 @@
       ],
       "event_id": 11,
       "master_event_id": 227
+    },
+    {
+      "ts": 1796616000,
+      "time": "2026-12-07 04:00 UTC",
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 47,
+      "pos_id": "AMD-047",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 47171.5,
+      "sl": 47511.549,
+      "tp": 13820.8,
+      "notional_usd": 5549.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-047:open",
+      "tp1": 46831.451,
+      "tp2": 27291.4,
+      "tp3": 13820.8,
+      "stop_after_tp1": 47239.51,
+      "event_id": 12,
+      "master_event_id": 286
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 47,
+      "pos_id": "AMD-047",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 47171.5,
+      "sl": 47511.54919,
+      "tp": null,
+      "notional_usd": 5549.0
+    }
+  ],
   "strategy": "AMD",
   "symbol": "BTCUSDT"
 }
