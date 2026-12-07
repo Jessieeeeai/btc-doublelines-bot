@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796636400,
-   "hour_done_ts": 1796630400,
+   "last_5m_ts": 1796637300,
+   "hour_done_ts": 1796634000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -19,8 +19,8 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1796636400,
-   "hour_done_ts": 1796630400,
+   "last_5m_ts": 1796637300,
+   "hour_done_ts": 1796634000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -36,8 +36,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1796636400,
-   "hour_done_ts": 1796630400,
+   "last_5m_ts": 1796637300,
+   "hour_done_ts": 1796634000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -47,8 +47,8 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1796636400,
-   "hour_done_ts": 1796630400,
+   "last_5m_ts": 1796637300,
+   "hour_done_ts": 1796634000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -58,10 +58,24 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1796636400,
-   "hour_done_ts": 1796630400,
+   "last_5m_ts": 1796637300,
+   "hour_done_ts": 1796634000,
    "pend": null,
-   "pos": {},
+   "pos": {
+    "N-H1": {
+     "seq": 33,
+     "d": 1,
+     "e": 0.8101,
+     "sl": 0.78826345,
+     "sl0": 0.78826345,
+     "tp": 0.8537731000000002,
+     "n": 1484.0,
+     "ts": 1796637600,
+     "x_ts": 1796896800,
+     "pk": 0.8101,
+     "ch": null
+    }
+   },
    "pend5": null,
    "amd": {
     "next_ts": 1796328000,
@@ -75,8 +89,8 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1796636400,
-   "hour_done_ts": 1796630400,
+   "last_5m_ts": 1796637300,
+   "hour_done_ts": 1796634000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -86,8 +100,8 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1796636400,
-   "hour_done_ts": 1796630400,
+   "last_5m_ts": 1796637300,
+   "hour_done_ts": 1796634000,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -97,8 +111,8 @@
    }
   },
   "HYPE": {
-   "last_5m_ts": 1796636400,
-   "hour_done_ts": 1796630400,
+   "last_5m_ts": 1796637300,
+   "hour_done_ts": 1796634000,
    "pend": null,
    "pos": {
     "AMD": {
@@ -4533,13 +4547,13 @@
   ]
  },
  "seq": {
-  "N-H1": 32,
+  "N-H1": 33,
   "N-H2": 8,
   "N-H3": 9,
   "N-H4": 24,
   "AMD": 52
  },
- "n_sig": 38,
+ "n_sig": 39,
  "n_amd": 65,
  "lineup_v2": true,
  "lineup_v3": true,
