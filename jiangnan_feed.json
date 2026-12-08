@@ -2387,6 +2387,54 @@
   "open_positions": [
     {
       "strategy": "JN1",
+      "symbol": "ETHUSDT",
+      "signal_no": 14,
+      "pos_id": "JN1-014",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1416.0,
+      "sl": 1518.395382,
+      "tp": null,
+      "notional_usd": 553.0
+    },
+    {
+      "strategy": "JN2",
+      "symbol": "ETHUSDT",
+      "signal_no": 14,
+      "pos_id": "JN2-014",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1416.0,
+      "sl": 1518.395382,
+      "tp": 1108.8138540000002,
+      "notional_usd": 553.0
+    },
+    {
+      "strategy": "JN3",
+      "symbol": "ETHUSDT",
+      "signal_no": 13,
+      "pos_id": "JN3-013",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1416.0,
+      "sl": 1518.395382,
+      "tp": null,
+      "notional_usd": 553.0
+    },
+    {
+      "strategy": "JN4",
+      "symbol": "ETHUSDT",
+      "signal_no": 13,
+      "pos_id": "JN4-013",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1416.0,
+      "sl": 1518.395382,
+      "tp": 1108.8138540000002,
+      "notional_usd": 553.0
+    },
+    {
+      "strategy": "JN1",
       "symbol": "BNBUSDT",
       "signal_no": 13,
       "pos_id": "JN1-013",
@@ -2432,7 +2480,55 @@
       "sl": 468.74058,
       "tp": 381.0582599999999,
       "notional_usd": 815.0
+    },
+    {
+      "strategy": "JN1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 15,
+      "pos_id": "JN1-015",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.048,
+      "sl": 0.050805237,
+      "tp": null,
+      "notional_usd": 684.0
+    },
+    {
+      "strategy": "JN2",
+      "symbol": "DOGEUSDT",
+      "signal_no": 15,
+      "pos_id": "JN2-015",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.048,
+      "sl": 0.050805237,
+      "tp": 0.039584288999999995,
+      "notional_usd": 684.0
+    },
+    {
+      "strategy": "JN3",
+      "symbol": "DOGEUSDT",
+      "signal_no": 14,
+      "pos_id": "JN3-014",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.048,
+      "sl": 0.050805237,
+      "tp": null,
+      "notional_usd": 684.0
+    },
+    {
+      "strategy": "JN4",
+      "symbol": "DOGEUSDT",
+      "signal_no": 14,
+      "pos_id": "JN4-014",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.048,
+      "sl": 0.050805237,
+      "tp": 0.039584288999999995,
+      "notional_usd": 684.0
     }
   ],
-  "updated_at": "2026-12-08 15:00 UTC"
+  "updated_at": "2026-12-08 15:11 UTC"
 }
