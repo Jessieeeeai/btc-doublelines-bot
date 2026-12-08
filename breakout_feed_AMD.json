@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-08 15:45 UTC",
-  "next_event_id": 148,
+  "updated_at": "2026-12-08 16:00 UTC",
+  "next_event_id": 149,
   "events": [
     {
       "ts": 1794542400,
@@ -3942,9 +3942,44 @@
       ],
       "event_id": 147,
       "master_event_id": 315
+    },
+    {
+      "ts": 1796745600,
+      "time": "2026-12-08 16:00 UTC",
+      "strategy": "AMD",
+      "symbol": "SOLUSDT",
+      "signal_no": 55,
+      "pos_id": "AMD-055",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 58.73,
+      "sl": 58.512441,
+      "tp": 80.63,
+      "notional_usd": 10798.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-055:open",
+      "tp1": 58.947559,
+      "tp2": 71.79,
+      "tp3": 80.63,
+      "stop_after_tp1": 58.686488,
+      "event_id": 148,
+      "master_event_id": 319
     }
   ],
   "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "SOLUSDT",
+      "signal_no": 55,
+      "pos_id": "AMD-055",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 58.73,
+      "sl": 58.512441,
+      "tp": null,
+      "notional_usd": 10798.0
+    },
     {
       "strategy": "AMD",
       "symbol": "BNBUSDT",

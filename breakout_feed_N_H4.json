@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-08 15:45 UTC",
-  "next_event_id": 60,
+  "updated_at": "2026-12-08 16:00 UTC",
+  "next_event_id": 62,
   "events": [
     {
       "ts": 1794542400,
@@ -1224,8 +1224,71 @@
       "pnl_pct": -4.09,
       "event_id": 59,
       "master_event_id": 314
+    },
+    {
+      "ts": 1796745600,
+      "time": "2026-12-08 16:00 UTC",
+      "strategy": "N-H4",
+      "symbol": "ETHUSDT",
+      "signal_no": 26,
+      "pos_id": "N-H4-026",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 1411.28,
+      "sl": 1451.8354,
+      "tp": null,
+      "notional_usd": 1392.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-026:open",
+      "event_id": 60,
+      "master_event_id": 318
+    },
+    {
+      "ts": 1796745600,
+      "time": "2026-12-08 16:00 UTC",
+      "strategy": "N-H4",
+      "symbol": "BNBUSDT",
+      "signal_no": 27,
+      "pos_id": "N-H4-027",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 437.22,
+      "sl": 448.05438,
+      "tp": null,
+      "notional_usd": 1614.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-027:open",
+      "event_id": 61,
+      "master_event_id": 323
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "N-H4",
+      "symbol": "ETHUSDT",
+      "signal_no": 26,
+      "pos_id": "N-H4-026",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1411.28,
+      "sl": 1451.83542,
+      "tp": null,
+      "notional_usd": 1392.0
+    },
+    {
+      "strategy": "N-H4",
+      "symbol": "BNBUSDT",
+      "signal_no": 27,
+      "pos_id": "N-H4-027",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 437.22,
+      "sl": 448.054376,
+      "tp": null,
+      "notional_usd": 1614.0
+    }
+  ],
   "strategy": "N-H4"
 }
