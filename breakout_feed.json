@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-08 19:45 UTC",
-  "next_event_id": 330,
+  "updated_at": "2026-12-08 20:00 UTC",
+  "next_event_id": 332,
   "events": [
     {
       "ts": 1794542400,
@@ -7410,6 +7410,50 @@
       "pnl_usd": -40.69,
       "pnl_pct": -4.07,
       "event_id": 329
+    },
+    {
+      "ts": 1796760000,
+      "time": "2026-12-08 20:00 UTC",
+      "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 56,
+      "pos_id": "AMD-056",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1434.23,
+      "sl": 1404.6185,
+      "tp": 1969.54,
+      "notional_usd": 1937.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-056:open",
+      "tp1": 1463.8415,
+      "tp2": 1743.74,
+      "tp3": 1969.54,
+      "stop_after_tp1": 1428.3077,
+      "event_id": 330
+    },
+    {
+      "ts": 1796760000,
+      "time": "2026-12-08 20:00 UTC",
+      "strategy": "AMD",
+      "symbol": "DOGEUSDT",
+      "signal_no": 57,
+      "pos_id": "AMD-057",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 0.04896,
+      "sl": 0.047845642,
+      "tp": 0.06251,
+      "notional_usd": 1757.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-057:open",
+      "tp1": 0.050074358,
+      "tp2": 0.05665,
+      "tp3": 0.06251,
+      "stop_after_tp1": 0.048737128,
+      "event_id": 331
     }
   ],
   "open_positions": [
@@ -7451,6 +7495,18 @@
     },
     {
       "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 56,
+      "pos_id": "AMD-056",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1434.23,
+      "sl": 1404.618488,
+      "tp": null,
+      "notional_usd": 1937.0
+    },
+    {
+      "strategy": "AMD",
       "symbol": "SOLUSDT",
       "signal_no": 55,
       "pos_id": "AMD-055",
@@ -7472,6 +7528,18 @@
       "sl": 459.020116,
       "tp": null,
       "notional_usd": 1503.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "DOGEUSDT",
+      "signal_no": 57,
+      "pos_id": "AMD-057",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.04896,
+      "sl": 0.047845642,
+      "tp": null,
+      "notional_usd": 1757.0
     },
     {
       "strategy": "AMD",
