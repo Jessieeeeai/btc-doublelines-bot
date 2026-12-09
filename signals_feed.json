@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09 02:45 UTC",
-  "next_event_id": 381,
+  "updated_at": "2026-12-09 03:00 UTC",
+  "next_event_id": 384,
   "events": [
     {
       "ts": 1782982800,
@@ -7202,7 +7202,101 @@
       "dollar_pl": 2062.71,
       "dedup": "C-080:close",
       "event_id": 380
+    },
+    {
+      "ts": 1796785200,
+      "time": "2026-12-09 03:00 UTC",
+      "strategy": "A",
+      "signal_no": 85,
+      "pos_id": "A-085",
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 47016.7,
+      "sl": 48776.2,
+      "tp": 43497.71,
+      "size_mult": 1.0,
+      "r_dollar": 1759.5,
+      "notional_usd": 10000,
+      "dedup": "A-085:open",
+      "event_id": 381
+    },
+    {
+      "ts": 1796785200,
+      "time": "2026-12-09 03:00 UTC",
+      "strategy": "B",
+      "signal_no": 78,
+      "pos_id": "B-078",
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 47016.7,
+      "sl": 48776.2,
+      "tp": 32940.73,
+      "size_mult": 1.0,
+      "r_dollar": 1759.5,
+      "notional_usd": 10000,
+      "dedup": "B-078:open",
+      "event_id": 382
+    },
+    {
+      "ts": 1796785200,
+      "time": "2026-12-09 03:00 UTC",
+      "strategy": "C",
+      "signal_no": 81,
+      "pos_id": "C-081",
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 47016.7,
+      "sl": 48776.2,
+      "tp": 32940.73,
+      "size_mult": 1.5,
+      "r_dollar": 1759.5,
+      "notional_usd": 10000,
+      "dedup": "C-081:open",
+      "event_id": 383
     }
   ],
-  "open_positions": []
+  "open_positions": [
+    {
+      "strategy": "A",
+      "signal_no": 85,
+      "pos_id": "A-085",
+      "direction": "short",
+      "entry_price": 47016.7,
+      "sl": 48776.2,
+      "tp": 43497.71,
+      "size_mult": 1.0,
+      "r_dollar": 1759.5,
+      "stair_2r_locked": false,
+      "pyramid_entered": false,
+      "notional_usd": 10000
+    },
+    {
+      "strategy": "B",
+      "signal_no": 78,
+      "pos_id": "B-078",
+      "direction": "short",
+      "entry_price": 47016.7,
+      "sl": 48776.2,
+      "tp": 32940.73,
+      "size_mult": 1.0,
+      "r_dollar": 1759.5,
+      "stair_2r_locked": false,
+      "pyramid_entered": false,
+      "notional_usd": 10000
+    },
+    {
+      "strategy": "C",
+      "signal_no": 81,
+      "pos_id": "C-081",
+      "direction": "short",
+      "entry_price": 47016.7,
+      "sl": 48776.2,
+      "tp": 32940.73,
+      "size_mult": 1.5,
+      "r_dollar": 1759.5,
+      "stair_2r_locked": false,
+      "pyramid_entered": false,
+      "notional_usd": 10000
+    }
+  ]
 }
