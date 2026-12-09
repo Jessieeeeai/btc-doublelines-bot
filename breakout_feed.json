@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 07:45 UTC",
+  "updated_at": "2026-12-09 08:00 UTC",
   "next_event_id": 340,
   "events": [
     {
@@ -7766,6 +7766,18 @@
       "sl": 0.0480711386,
       "tp": null,
       "notional_usd": 3898.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "ADAUSDT",
+      "signal_no": 60,
+      "pos_id": "AMD-060",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.1284,
+      "sl": 0.12556232,
+      "tp": null,
+      "notional_usd": 1810.0
     },
     {
       "strategy": "AMD",
