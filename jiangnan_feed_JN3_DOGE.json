@@ -22,22 +22,32 @@
       "risk_usd": 40.0,
       "dedup": "JN3-014:open",
       "master_event_id": 121
-    }
-  ],
-  "next_event_id": 2,
-  "open_positions": [
+    },
     {
+      "event_id": 2,
+      "ts": 1796827800,
+      "time": "2026-12-09 14:50 UTC",
       "strategy": "JN3",
       "symbol": "DOGEUSDT",
       "signal_no": 14,
       "pos_id": "JN3-014",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.04799,
       "sl": 0.050805237,
       "tp": null,
-      "notional_usd": 682.0
+      "notional_usd": 682.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-014:close",
+      "reason": "sl",
+      "exit_price": 0.050805237,
+      "pnl_usd": -40.45,
+      "pnl_pct": -4.04,
+      "master_event_id": 129
     }
   ],
-  "updated_at": "2026-12-09 14:45 UTC"
+  "next_event_id": 3,
+  "open_positions": [],
+  "updated_at": "2026-12-09 15:00 UTC"
 }
