@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 03:45 UTC",
-  "next_event_id": 23,
+  "updated_at": "2026-12-09 04:00 UTC",
+  "next_event_id": 24,
   "events": [
     {
       "ts": 1794931200,
@@ -603,9 +603,45 @@
       ],
       "event_id": 22,
       "master_event_id": 332
+    },
+    {
+      "ts": 1796788800,
+      "time": "2026-12-09 04:00 UTC",
+      "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 58,
+      "pos_id": "AMD-058",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1421.49,
+      "sl": 1401.1895,
+      "tp": 1983.26,
+      "notional_usd": 2801.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-058:open",
+      "tp1": 1441.7905,
+      "tp2": 1750.6,
+      "tp3": 1983.26,
+      "stop_after_tp1": 1417.4299,
+      "event_id": 23,
+      "master_event_id": 334
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 58,
+      "pos_id": "AMD-058",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1421.49,
+      "sl": 1401.189517,
+      "tp": null,
+      "notional_usd": 2801.0
+    }
+  ],
   "strategy": "AMD",
   "symbol": "ETHUSDT"
 }

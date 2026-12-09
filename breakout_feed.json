@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 03:45 UTC",
-  "next_event_id": 334,
+  "updated_at": "2026-12-09 04:00 UTC",
+  "next_event_id": 336,
   "events": [
     {
       "ts": 1794542400,
@@ -7550,6 +7550,50 @@
         }
       ],
       "event_id": 333
+    },
+    {
+      "ts": 1796788800,
+      "time": "2026-12-09 04:00 UTC",
+      "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 58,
+      "pos_id": "AMD-058",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1421.49,
+      "sl": 1401.1895,
+      "tp": 1983.26,
+      "notional_usd": 2801.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-058:open",
+      "tp1": 1441.7905,
+      "tp2": 1750.6,
+      "tp3": 1983.26,
+      "stop_after_tp1": 1417.4299,
+      "event_id": 334
+    },
+    {
+      "ts": 1796788800,
+      "time": "2026-12-09 04:00 UTC",
+      "strategy": "AMD",
+      "symbol": "DOGEUSDT",
+      "signal_no": 59,
+      "pos_id": "AMD-059",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 0.04817,
+      "sl": 0.047675693,
+      "tp": 0.06319,
+      "notional_usd": 3898.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-059:open",
+      "tp1": 0.048664307,
+      "tp2": 0.05699,
+      "tp3": 0.06319,
+      "stop_after_tp1": 0.048071139,
+      "event_id": 335
     }
   ],
   "open_positions": [
@@ -7591,6 +7635,18 @@
     },
     {
       "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 58,
+      "pos_id": "AMD-058",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1421.49,
+      "sl": 1401.189517,
+      "tp": null,
+      "notional_usd": 2801.0
+    },
+    {
+      "strategy": "AMD",
       "symbol": "SOLUSDT",
       "signal_no": 55,
       "pos_id": "AMD-055",
@@ -7612,6 +7668,18 @@
       "sl": 459.020116,
       "tp": null,
       "notional_usd": 1503.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "DOGEUSDT",
+      "signal_no": 59,
+      "pos_id": "AMD-059",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.04817,
+      "sl": 0.047675693000000005,
+      "tp": null,
+      "notional_usd": 3898.0
     },
     {
       "strategy": "AMD",
