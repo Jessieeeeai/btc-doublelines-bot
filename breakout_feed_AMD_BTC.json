@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 11:45 UTC",
+  "updated_at": "2026-12-09 12:00 UTC",
   "next_event_id": 14,
   "events": [
     {
@@ -376,7 +376,20 @@
       "master_event_id": 288
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 61,
+      "pos_id": "AMD-061",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 48560.0,
+      "sl": 49286.48151,
+      "tp": null,
+      "notional_usd": 2674.0
+    }
+  ],
   "strategy": "AMD",
   "symbol": "BTCUSDT"
 }
