@@ -331,6 +331,9 @@ def feed_flush(st, msgs):
             with open(FEED_FILE) as f:
                 feed = json.load(f)
         seen = {e["dedup"] for e in feed["events"]}
+        # 已发布的开仓事件 (1h 收盘价口径)。之后同一单的事件和 open_positions 都沿用它的进场价/仓位/止盈,
+        # 否则平台会报 "信号源持仓数据与平台记录对不上" 并中断同步。纸面记账仍用 state 里的真实进场价。
+        pub = {e["pos_id"]: e for e in feed["events"] if str(e.get("action", "")).startswith("open")}
         r = lambda x: None if x is None else float(f"{x:.8g}")
         added = []
         def ev(code, sym, seq, action, ts, d, e, sl, tp, n, tag, **extra):
@@ -342,6 +345,12 @@ def feed_flush(st, msgs):
                  "strategy": code, "symbol": f"{sym}USDT", "signal_no": seq, "pos_id": f"{code}-{seq:03d}", "paper": True,
                  "action": action, "direction": "long" if d == 1 else "short", "entry_price": r(e), "sl": r(sl), "tp": r(tp),
                  "notional_usd": n, "risk_usd": RISK_USD, "dedup": dd}
+            o = pub.get(x["pos_id"])
+            if action.startswith("open"):
+                pub[x["pos_id"]] = x
+            elif o:
+                x["entry_price"], x["notional_usd"] = o["entry_price"], o["notional_usd"]
+                if x["tp"] is not None and o.get("tp") is not None: x["tp"] = o["tp"]
             x.update(extra); feed["events"].append(x); feed["next_event_id"] += 1; added.append(x)
         for kind, p in msgs:
             if kind == "presig":
@@ -366,6 +375,11 @@ def feed_flush(st, msgs):
         feed["open_positions"] = [{"strategy": c, "symbol": f"{s}USDT", "signal_no": pos["seq"], "pos_id": f"{c}-{pos['seq']:03d}", "paper": True,
                                    "direction": "long" if pos["d"] == 1 else "short", "entry_price": pos["e"], "sl": pos["sl"], "tp": pos["tp"],
                                    "notional_usd": pos["n"]} for s, ss in st["syms"].items() for c, pos in ss["pos"].items()]
+        for q in feed["open_positions"]:
+            o = pub.get(q["pos_id"])
+            if o:
+                q["entry_price"], q["notional_usd"] = o["entry_price"], o["notional_usd"]
+                if q["tp"] is not None and o.get("tp") is not None: q["tp"] = o["tp"]
         feed["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
         with open(FEED_FILE, "w") as f:
             json.dump(feed, f, indent=2, ensure_ascii=False)
