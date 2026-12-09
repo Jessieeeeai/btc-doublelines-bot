@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 14:30 UTC",
-  "next_event_id": 162,
+  "updated_at": "2026-12-09 14:45 UTC",
+  "next_event_id": 163,
   "events": [
     {
       "ts": 1794542400,
@@ -4339,6 +4339,55 @@
       ],
       "event_id": 161,
       "master_event_id": 343
+    },
+    {
+      "ts": 1796826900,
+      "time": "2026-12-09 14:45 UTC",
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 53,
+      "pos_id": "AMD-053",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 456.59,
+      "sl": 459.02012,
+      "tp": null,
+      "notional_usd": 1503.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-053:close",
+      "reason": "trail",
+      "exit_price": 459.02012,
+      "pnl_usd": 6.75,
+      "pnl_pct": 0.68,
+      "close_fraction": 0.6667,
+      "close_fraction_text": "2/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 444.43942,
+          "reason": "tp",
+          "ts": 1796653800,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 459.02012,
+          "reason": "sl",
+          "ts": 1796826900,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 459.02012,
+          "reason": "sl",
+          "ts": 1796826900,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 162,
+      "master_event_id": 346
     }
   ],
   "open_positions": [
@@ -4368,18 +4417,6 @@
     },
     {
       "strategy": "AMD",
-      "symbol": "BNBUSDT",
-      "signal_no": 53,
-      "pos_id": "AMD-053",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 456.59,
-      "sl": 459.020116,
-      "tp": null,
-      "notional_usd": 1503.0
-    },
-    {
-      "strategy": "AMD",
       "symbol": "DOGEUSDT",
       "signal_no": 59,
       "pos_id": "AMD-059",
@@ -4398,7 +4435,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 0.1284,
-      "sl": 0.12556232,
+      "sl": 0.12783246399999998,
       "tp": null,
       "notional_usd": 1810.0
     }
