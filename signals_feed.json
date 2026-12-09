@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-09 10:15 UTC",
-  "next_event_id": 384,
+  "updated_at": "2026-12-09 10:30 UTC",
+  "next_event_id": 387,
   "events": [
     {
       "ts": 1782982800,
@@ -7253,50 +7253,70 @@
       "notional_usd": 10000,
       "dedup": "C-081:open",
       "event_id": 383
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796810400,
+      "time": "2026-12-09 10:30 UTC",
       "strategy": "A",
       "signal_no": 85,
       "pos_id": "A-085",
+      "action": "close",
       "direction": "short",
       "entry_price": 47016.7,
       "sl": 48776.2,
       "tp": 43497.71,
       "size_mult": 1.0,
       "r_dollar": 1759.5,
-      "stair_2r_locked": false,
-      "pyramid_entered": false,
-      "notional_usd": 10000
+      "notional_usd": 10000,
+      "reason": "sl",
+      "exit_price": 48776.2,
+      "result_r": -1.0,
+      "dollar_pl": -374.23,
+      "dedup": "A-085:close",
+      "event_id": 384
     },
     {
+      "ts": 1796810400,
+      "time": "2026-12-09 10:30 UTC",
       "strategy": "B",
       "signal_no": 78,
       "pos_id": "B-078",
+      "action": "close",
       "direction": "short",
       "entry_price": 47016.7,
       "sl": 48776.2,
       "tp": 32940.73,
       "size_mult": 1.0,
       "r_dollar": 1759.5,
-      "stair_2r_locked": false,
-      "pyramid_entered": false,
-      "notional_usd": 10000
+      "notional_usd": 10000,
+      "reason": "sl",
+      "exit_price": 48776.2,
+      "result_r": -1.0,
+      "dollar_pl": -374.23,
+      "dedup": "B-078:close",
+      "event_id": 385
     },
     {
+      "ts": 1796810400,
+      "time": "2026-12-09 10:30 UTC",
       "strategy": "C",
       "signal_no": 81,
       "pos_id": "C-081",
+      "action": "close",
       "direction": "short",
       "entry_price": 47016.7,
       "sl": 48776.2,
       "tp": 32940.73,
       "size_mult": 1.5,
       "r_dollar": 1759.5,
-      "stair_2r_locked": false,
-      "pyramid_entered": false,
-      "notional_usd": 10000
+      "notional_usd": 10000,
+      "reason": "sl",
+      "exit_price": 48776.2,
+      "result_r": -1.5,
+      "dollar_pl": -561.34,
+      "dedup": "C-081:close",
+      "event_id": 386
     }
-  ]
+  ],
+  "open_positions": []
 }
