@@ -20,6 +20,7 @@ FEED_FILE = "breakout_feed.json"
 SCHEMA, MAX_EVENTS, PRINCIPAL = 1, 1000, 1000.0
 CODES = ["N-H1", "N-H2", "N-H3", "N-H4", "AMD"]
 TB_SYMS = ["BTC", "ETH", "SOL", "ADA"]   # 接入 TokenBeep 量化机器人的币 (每马每币一个文件)
+AMD_FEED_LAST_SEQ = 59   # 2026-12-09: AMD马 从 TokenBeep 下架 (前向未达标, 规则复查中)。这个编号之后的 AMD 新单不再写进数据文件; 已开的单照常走完。TG 播报不受影响。
 _buffer = []
 
 
@@ -36,6 +37,8 @@ def _r(x):
 
 
 def _ev(code, sym, seq, action, ts, d, e, sl, tp, n, dedup, **extra):
+    if code == "AMD" and seq > AMD_FEED_LAST_SEQ:
+        return
     e, sl, tp = _r(e), _r(sl), _r(tp)
     if "exit_price" in extra:
         extra["exit_price"] = _r(extra["exit_price"])
