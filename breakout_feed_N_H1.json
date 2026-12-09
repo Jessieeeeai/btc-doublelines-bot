@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 13:45 UTC",
-  "next_event_id": 73,
+  "updated_at": "2026-12-09 14:00 UTC",
+  "next_event_id": 75,
   "events": [
     {
       "ts": 1794542400,
@@ -1515,8 +1515,71 @@
       "pnl_pct": -4.09,
       "event_id": 72,
       "master_event_id": 340
+    },
+    {
+      "ts": 1796824800,
+      "time": "2026-12-09 14:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "ETHUSDT",
+      "signal_no": 37,
+      "pos_id": "N-H1-037",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1474.2,
+      "sl": 1438.0684,
+      "tp": 1546.4631,
+      "notional_usd": 1632.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-037:open",
+      "event_id": 73,
+      "master_event_id": 344
+    },
+    {
+      "ts": 1796824800,
+      "time": "2026-12-09 14:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "SOLUSDT",
+      "signal_no": 38,
+      "pos_id": "N-H1-038",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 62.02,
+      "sl": 60.511841,
+      "tp": 65.036318,
+      "notional_usd": 1645.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-038:open",
+      "event_id": 74,
+      "master_event_id": 345
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "N-H1",
+      "symbol": "ETHUSDT",
+      "signal_no": 37,
+      "pos_id": "N-H1-037",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1474.2,
+      "sl": 1438.06845,
+      "tp": 1546.4631000000002,
+      "notional_usd": 1632.0
+    },
+    {
+      "strategy": "N-H1",
+      "symbol": "SOLUSDT",
+      "signal_no": 38,
+      "pos_id": "N-H1-038",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 62.02,
+      "sl": 60.511841000000004,
+      "tp": 65.036318,
+      "notional_usd": 1645.0
+    }
+  ],
   "strategy": "N-H1"
 }
