@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 12:30 UTC",
-  "next_event_id": 343,
+  "updated_at": "2026-12-09 12:45 UTC",
+  "next_event_id": 344,
   "events": [
     {
       "ts": 1794542400,
@@ -7746,21 +7746,57 @@
       "pnl_usd": -40.88,
       "pnl_pct": -4.09,
       "event_id": 342
+    },
+    {
+      "ts": 1796819400,
+      "time": "2026-12-09 12:45 UTC",
+      "strategy": "AMD",
+      "symbol": "HYPEUSDT",
+      "signal_no": 52,
+      "pos_id": "AMD-052",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 62.1,
+      "sl": 62.363204,
+      "tp": null,
+      "notional_usd": 1888.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-052:close",
+      "reason": "trail",
+      "exit_price": 62.363204,
+      "pnl_usd": 6.39,
+      "pnl_pct": 0.64,
+      "close_fraction": 0.6667,
+      "close_fraction_text": "2/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 60.783981,
+          "reason": "tp",
+          "ts": 1796644800,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 62.363204,
+          "reason": "sl",
+          "ts": 1796819400,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 62.363204,
+          "reason": "sl",
+          "ts": 1796819400,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 343
     }
   ],
   "open_positions": [
-    {
-      "strategy": "AMD",
-      "symbol": "BTCUSDT",
-      "signal_no": 61,
-      "pos_id": "AMD-061",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 48560.0,
-      "sl": 49286.48151,
-      "tp": null,
-      "notional_usd": 2674.0
-    },
     {
       "strategy": "AMD",
       "symbol": "ETHUSDT",
@@ -7820,18 +7856,6 @@
       "sl": 0.12556232,
       "tp": null,
       "notional_usd": 1810.0
-    },
-    {
-      "strategy": "AMD",
-      "symbol": "HYPEUSDT",
-      "signal_no": 52,
-      "pos_id": "AMD-052",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 62.1,
-      "sl": 62.36320382,
-      "tp": null,
-      "notional_usd": 1888.0
     }
   ]
 }
