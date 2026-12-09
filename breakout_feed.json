@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 15:45 UTC",
-  "next_event_id": 347,
+  "updated_at": "2026-12-09 16:00 UTC",
+  "next_event_id": 350,
   "events": [
     {
       "ts": 1794542400,
@@ -7878,6 +7878,60 @@
         }
       ],
       "event_id": 346
+    },
+    {
+      "ts": 1796832000,
+      "time": "2026-12-09 16:00 UTC",
+      "strategy": "N-H2",
+      "symbol": "ETHUSDT",
+      "signal_no": 12,
+      "pos_id": "N-H2-012",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1526.33,
+      "sl": 1470.9686,
+      "tp": 1637.0528,
+      "notional_usd": 1103.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H2-012:open",
+      "event_id": 347
+    },
+    {
+      "ts": 1796832000,
+      "time": "2026-12-09 16:00 UTC",
+      "strategy": "N-H3",
+      "symbol": "ETHUSDT",
+      "signal_no": 12,
+      "pos_id": "N-H3-012",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1526.33,
+      "sl": 1470.9686,
+      "tp": null,
+      "notional_usd": 1103.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H3-012:open",
+      "event_id": 348
+    },
+    {
+      "ts": 1796832000,
+      "time": "2026-12-09 16:00 UTC",
+      "strategy": "N-H4",
+      "symbol": "ETHUSDT",
+      "signal_no": 28,
+      "pos_id": "N-H4-028",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1526.33,
+      "sl": 1470.9686,
+      "tp": null,
+      "notional_usd": 1103.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-028:open",
+      "event_id": 349
     }
   ],
   "open_positions": [
@@ -7904,6 +7958,42 @@
       "sl": 1438.06845,
       "tp": 1546.4631000000002,
       "notional_usd": 1632.0
+    },
+    {
+      "strategy": "N-H2",
+      "symbol": "ETHUSDT",
+      "signal_no": 12,
+      "pos_id": "N-H2-012",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1526.33,
+      "sl": 1470.968577,
+      "tp": 1637.0528459999996,
+      "notional_usd": 1103.0
+    },
+    {
+      "strategy": "N-H3",
+      "symbol": "ETHUSDT",
+      "signal_no": 12,
+      "pos_id": "N-H3-012",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1526.33,
+      "sl": 1470.968577,
+      "tp": null,
+      "notional_usd": 1103.0
+    },
+    {
+      "strategy": "N-H4",
+      "symbol": "ETHUSDT",
+      "signal_no": 28,
+      "pos_id": "N-H4-028",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1526.33,
+      "sl": 1470.968577,
+      "tp": null,
+      "notional_usd": 1103.0
     },
     {
       "strategy": "AMD",

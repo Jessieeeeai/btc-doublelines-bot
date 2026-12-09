@@ -2,19 +2,25 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796830800,
-   "hour_done_ts": 1796824800,
+   "last_5m_ts": 1796831700,
+   "hour_done_ts": 1796828400,
    "pend": null,
    "pos": {},
    "pend5": null,
    "amd": {
     "next_ts": 1796817600,
-    "setup": null
+    "setup": {
+     "side": -1,
+     "lo": 46043.6,
+     "hi": 49271.7,
+     "ext": 50897.7,
+     "i_ts": 1796817600
+    }
    }
   },
   "ETH": {
-   "last_5m_ts": 1796830800,
-   "hour_done_ts": 1796824800,
+   "last_5m_ts": 1796831700,
+   "hour_done_ts": 1796828400,
    "pend": null,
    "pos": {
     "AMD": {
@@ -68,17 +74,62 @@
      "x_ts": 1797084000,
      "pk": 1541.53,
      "ch": null
+    },
+    "N-H2": {
+     "seq": 12,
+     "d": 1,
+     "e": 1526.33,
+     "sl": 1470.968577,
+     "sl0": 1470.968577,
+     "tp": 1637.0528459999996,
+     "n": 1103.0,
+     "ts": 1796832000,
+     "x_ts": 1797091200,
+     "pk": 1526.33,
+     "ch": null
+    },
+    "N-H3": {
+     "seq": 12,
+     "d": 1,
+     "e": 1526.33,
+     "sl": 1470.968577,
+     "sl0": 1470.968577,
+     "tp": null,
+     "n": 1103.0,
+     "ts": 1796832000,
+     "x_ts": 1797091200,
+     "pk": 1526.33,
+     "ch": 85.80285714285719
+    },
+    "N-H4": {
+     "seq": 28,
+     "d": 1,
+     "e": 1526.33,
+     "sl": 1470.968577,
+     "sl0": 1470.968577,
+     "tp": null,
+     "n": 1103.0,
+     "ts": 1796832000,
+     "x_ts": 1797091200,
+     "pk": 1526.33,
+     "ch": 85.80285714285719
     }
    },
    "pend5": null,
    "amd": {
     "next_ts": 1796788800,
-    "setup": null
+    "setup": {
+     "side": -1,
+     "lo": 1401.61,
+     "hi": 1484.77,
+     "ext": 1541.53,
+     "i_ts": 1796817600
+    }
    }
   },
   "SOL": {
-   "last_5m_ts": 1796830800,
-   "hour_done_ts": 1796824800,
+   "last_5m_ts": 1796831700,
+   "hour_done_ts": 1796828400,
    "pend": null,
    "pos": {
     "AMD": {
@@ -137,34 +188,52 @@
    "pend5": null,
    "amd": {
     "next_ts": 1796745600,
-    "setup": null
+    "setup": {
+     "side": -1,
+     "lo": 58.53,
+     "hi": 62.25,
+     "ext": 63.22,
+     "i_ts": 1796817600
+    }
    }
   },
   "BNB": {
-   "last_5m_ts": 1796830800,
-   "hour_done_ts": 1796824800,
+   "last_5m_ts": 1796831700,
+   "hour_done_ts": 1796828400,
    "pend": null,
    "pos": {},
    "pend5": null,
    "amd": {
     "next_ts": 1796760000,
-    "setup": null
+    "setup": {
+     "side": -1,
+     "lo": 436.5,
+     "hi": 457.67,
+     "ext": 466.74,
+     "i_ts": 1796817600
+    }
    }
   },
   "XRP": {
-   "last_5m_ts": 1796830800,
-   "hour_done_ts": 1796824800,
+   "last_5m_ts": 1796831700,
+   "hour_done_ts": 1796828400,
    "pend": null,
    "pos": {},
    "pend5": null,
    "amd": {
     "next_ts": 1796673600,
-    "setup": null
+    "setup": {
+     "side": -1,
+     "lo": 0.7714,
+     "hi": 0.8099,
+     "ext": 0.8341,
+     "i_ts": 1796817600
+    }
    }
   },
   "DOGE": {
-   "last_5m_ts": 1796830800,
-   "hour_done_ts": 1796824800,
+   "last_5m_ts": 1796831700,
+   "hour_done_ts": 1796828400,
    "pend": null,
    "pos": {
     "AMD": {
@@ -210,12 +279,18 @@
    "pend5": null,
    "amd": {
     "next_ts": 1796788800,
-    "setup": null
+    "setup": {
+     "side": -1,
+     "lo": 0.04769,
+     "hi": 0.05006,
+     "ext": 0.05106,
+     "i_ts": 1796817600
+    }
    }
   },
   "ADA": {
-   "last_5m_ts": 1796830800,
-   "hour_done_ts": 1796824800,
+   "last_5m_ts": 1796831700,
+   "hour_done_ts": 1796828400,
    "pend": null,
    "pos": {
     "AMD": {
@@ -261,18 +336,30 @@
    "pend5": null,
    "amd": {
     "next_ts": 1796803200,
-    "setup": null
+    "setup": {
+     "side": -1,
+     "lo": 0.1256,
+     "hi": 0.1316,
+     "ext": 0.1335,
+     "i_ts": 1796817600
+    }
    }
   },
   "HYPE": {
-   "last_5m_ts": 1796830800,
-   "hour_done_ts": 1796824800,
+   "last_5m_ts": 1796831700,
+   "hour_done_ts": 1796828400,
    "pend": null,
    "pos": {},
    "pend5": null,
    "amd": {
     "next_ts": 1796702400,
-    "setup": null
+    "setup": {
+     "side": -1,
+     "lo": 57.2,
+     "hi": 61.786,
+     "ext": 64.991,
+     "i_ts": 1796817600
+    }
    }
   }
  },
@@ -5263,12 +5350,12 @@
  },
  "seq": {
   "N-H1": 38,
-  "N-H2": 11,
-  "N-H3": 11,
-  "N-H4": 27,
+  "N-H2": 12,
+  "N-H3": 12,
+  "N-H4": 28,
   "AMD": 61
  },
- "n_sig": 44,
+ "n_sig": 45,
  "n_amd": 76,
  "lineup_v2": true,
  "lineup_v3": true,
