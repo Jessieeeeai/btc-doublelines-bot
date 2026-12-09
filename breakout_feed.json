@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-09 19:00 UTC",
-  "next_event_id": 350,
+  "updated_at": "2026-12-09 19:15 UTC",
+  "next_event_id": 351,
   "events": [
     {
       "ts": 1794542400,
@@ -7932,6 +7932,54 @@
       "risk_usd": 40.0,
       "dedup": "N-H4-028:open",
       "event_id": 349
+    },
+    {
+      "ts": 1796843100,
+      "time": "2026-12-09 19:15 UTC",
+      "strategy": "AMD",
+      "symbol": "DOGEUSDT",
+      "signal_no": 59,
+      "pos_id": "AMD-059",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 0.04817,
+      "sl": 0.048071139,
+      "tp": null,
+      "notional_usd": 3898.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-059:close",
+      "reason": "trail",
+      "exit_price": 0.048071139,
+      "pnl_usd": 5.9,
+      "pnl_pct": 0.59,
+      "close_fraction": 0.6667,
+      "close_fraction_text": "2/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 0.048664307,
+          "reason": "tp",
+          "ts": 1796799900,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 0.048071139,
+          "reason": "sl",
+          "ts": 1796843100,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 0.048071139,
+          "reason": "sl",
+          "ts": 1796843100,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 350
     }
   ],
   "open_positions": [
@@ -8018,18 +8066,6 @@
       "sl": 60.511841000000004,
       "tp": 65.036318,
       "notional_usd": 1645.0
-    },
-    {
-      "strategy": "AMD",
-      "symbol": "DOGEUSDT",
-      "signal_no": 59,
-      "pos_id": "AMD-059",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 0.04817,
-      "sl": 0.0480711386,
-      "tp": null,
-      "notional_usd": 3898.0
     },
     {
       "strategy": "AMD",
