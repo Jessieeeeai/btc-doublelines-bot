@@ -2,8 +2,8 @@
   "schema": 1,
   "paper": true,
   "strategy": "N-D",
-  "next_event_id": 966,
-  "updated_at": "2026-12-09 02:45 UTC",
+  "next_event_id": 967,
+  "updated_at": "2026-12-09 03:00 UTC",
   "events": [
     {
       "ts": 1787040000,
@@ -17138,22 +17138,30 @@
       "dedup": "N-D-319:open",
       "event_id": 965,
       "master_event_id": 2003
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1796781600,
+      "time": "2026-12-09 03:00 UTC",
       "strategy": "N-D",
       "signal_no": 319,
       "pos_id": "N-D-319",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 47361.1,
-      "sl": 47295.7,
+      "sl": null,
       "tp": null,
       "L": 43.6,
       "neck_lo": 47306.6,
       "neck_hi": 47350.2,
-      "notional_usd": 28967.0
+      "notional_usd": 28967.0,
+      "reason": "sl",
+      "exit_price": 47295.7,
+      "pnl_usd": -40.0,
+      "dedup": "N-D-319:close",
+      "event_id": 966,
+      "master_event_id": 2004
     }
-  ]
+  ],
+  "open_positions": []
 }
