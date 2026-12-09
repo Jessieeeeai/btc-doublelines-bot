@@ -33,11 +33,11 @@
       "pos_id": "JN2-015",
       "paper": true,
       "direction": "short",
-      "entry_price": 0.048,
+      "entry_price": 0.04799,
       "sl": 0.050805237,
-      "tp": 0.039584288999999995,
-      "notional_usd": 684.0
+      "tp": 0.039544289,
+      "notional_usd": 682.0
     }
   ],
-  "updated_at": "2026-12-09 03:15 UTC"
+  "updated_at": "2026-12-09 03:30 UTC"
 }

@@ -2392,7 +2392,7 @@
       "pos_id": "JN1-014",
       "paper": true,
       "direction": "short",
-      "entry_price": 1416.0,
+      "entry_price": 1416.01,
       "sl": 1518.395382,
       "tp": null,
       "notional_usd": 553.0
@@ -2404,9 +2404,9 @@
       "pos_id": "JN2-014",
       "paper": true,
       "direction": "short",
-      "entry_price": 1416.0,
+      "entry_price": 1416.01,
       "sl": 1518.395382,
-      "tp": 1108.8138540000002,
+      "tp": 1108.8539,
       "notional_usd": 553.0
     },
     {
@@ -2416,7 +2416,7 @@
       "pos_id": "JN3-013",
       "paper": true,
       "direction": "short",
-      "entry_price": 1416.0,
+      "entry_price": 1416.01,
       "sl": 1518.395382,
       "tp": null,
       "notional_usd": 553.0
@@ -2428,9 +2428,9 @@
       "pos_id": "JN4-013",
       "paper": true,
       "direction": "short",
-      "entry_price": 1416.0,
+      "entry_price": 1416.01,
       "sl": 1518.395382,
-      "tp": 1108.8138540000002,
+      "tp": 1108.8539,
       "notional_usd": 553.0
     },
     {
@@ -2454,7 +2454,7 @@
       "direction": "short",
       "entry_price": 446.82,
       "sl": 468.74058,
-      "tp": 381.0582599999999,
+      "tp": 381.05826,
       "notional_usd": 815.0
     },
     {
@@ -2478,7 +2478,7 @@
       "direction": "short",
       "entry_price": 446.82,
       "sl": 468.74058,
-      "tp": 381.0582599999999,
+      "tp": 381.05826,
       "notional_usd": 815.0
     },
     {
@@ -2488,10 +2488,10 @@
       "pos_id": "JN1-015",
       "paper": true,
       "direction": "short",
-      "entry_price": 0.048,
+      "entry_price": 0.04799,
       "sl": 0.050805237,
       "tp": null,
-      "notional_usd": 684.0
+      "notional_usd": 682.0
     },
     {
       "strategy": "JN2",
@@ -2500,10 +2500,10 @@
       "pos_id": "JN2-015",
       "paper": true,
       "direction": "short",
-      "entry_price": 0.048,
+      "entry_price": 0.04799,
       "sl": 0.050805237,
-      "tp": 0.039584288999999995,
-      "notional_usd": 684.0
+      "tp": 0.039544289,
+      "notional_usd": 682.0
     },
     {
       "strategy": "JN3",
@@ -2512,10 +2512,10 @@
       "pos_id": "JN3-014",
       "paper": true,
       "direction": "short",
-      "entry_price": 0.048,
+      "entry_price": 0.04799,
       "sl": 0.050805237,
       "tp": null,
-      "notional_usd": 684.0
+      "notional_usd": 682.0
     },
     {
       "strategy": "JN4",
@@ -2524,11 +2524,11 @@
       "pos_id": "JN4-014",
       "paper": true,
       "direction": "short",
-      "entry_price": 0.048,
+      "entry_price": 0.04799,
       "sl": 0.050805237,
-      "tp": 0.039584288999999995,
-      "notional_usd": 684.0
+      "tp": 0.039544289,
+      "notional_usd": 682.0
     }
   ],
-  "updated_at": "2026-12-09 03:15 UTC"
+  "updated_at": "2026-12-09 03:30 UTC"
 }
