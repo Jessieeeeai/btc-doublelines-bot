@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1796931600,
-   "hour_done_ts": 1796925600,
+   "last_5m_ts": 1796932500,
+   "hour_done_ts": 1796929200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -46,8 +46,8 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1796931600,
-   "hour_done_ts": 1796925600,
+   "last_5m_ts": 1796932500,
+   "hour_done_ts": 1796929200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -110,8 +110,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1796931600,
-   "hour_done_ts": 1796925600,
+   "last_5m_ts": 1796932500,
+   "hour_done_ts": 1796929200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -161,8 +161,8 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1796931600,
-   "hour_done_ts": 1796925600,
+   "last_5m_ts": 1796932500,
+   "hour_done_ts": 1796929200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -212,8 +212,8 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1796931600,
-   "hour_done_ts": 1796925600,
+   "last_5m_ts": 1796932500,
+   "hour_done_ts": 1796929200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -256,8 +256,8 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1796931600,
-   "hour_done_ts": 1796925600,
+   "last_5m_ts": 1796932500,
+   "hour_done_ts": 1796929200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -295,19 +295,13 @@
    },
    "pend5": null,
    "amd": {
-    "next_ts": 1796846400,
-    "setup": {
-     "side": 1,
-     "lo": 0.04769,
-     "hi": 0.05106,
-     "ext": 0.04751,
-     "i_ts": 1796904000
-    }
+    "next_ts": 1796932800,
+    "setup": null
    }
   },
   "ADA": {
-   "last_5m_ts": 1796931600,
-   "hour_done_ts": 1796925600,
+   "last_5m_ts": 1796932500,
+   "hour_done_ts": 1796929200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -350,8 +344,8 @@
    }
   },
   "HYPE": {
-   "last_5m_ts": 1796931600,
-   "hour_done_ts": 1796925600,
+   "last_5m_ts": 1796932500,
+   "hour_done_ts": 1796929200,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -5552,7 +5546,7 @@
   "AMD": 66
  },
  "n_sig": 45,
- "n_amd": 83,
+ "n_amd": 84,
  "lineup_v2": true,
  "lineup_v3": true,
  "lineup_v4": true,
