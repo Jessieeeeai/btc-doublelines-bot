@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-10 21:00 UTC",
-  "next_event_id": 355,
+  "updated_at": "2026-12-10 21:15 UTC",
+  "next_event_id": 356,
   "events": [
     {
       "ts": 1794542400,
@@ -8068,6 +8068,54 @@
       "pnl_usd": -40.77,
       "pnl_pct": -4.08,
       "event_id": 354
+    },
+    {
+      "ts": 1796936400,
+      "time": "2026-12-10 21:15 UTC",
+      "strategy": "AMD",
+      "symbol": "SOLUSDT",
+      "signal_no": 55,
+      "pos_id": "AMD-055",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 58.73,
+      "sl": 58.686488,
+      "tp": null,
+      "notional_usd": 10798.0,
+      "risk_usd": 40.0,
+      "dedup": "AMD-055:close",
+      "reason": "trail",
+      "exit_price": 58.686488,
+      "pnl_usd": -1.1,
+      "pnl_pct": -0.11,
+      "close_fraction": 0.6667,
+      "close_fraction_text": "2/3",
+      "remaining_fraction": 0.0,
+      "legs": [
+        {
+          "leg": 1,
+          "exit_price": 58.947559,
+          "reason": "tp",
+          "ts": 1796746200,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 2,
+          "exit_price": 58.686488,
+          "reason": "sl",
+          "ts": 1796936400,
+          "fraction": 0.3333
+        },
+        {
+          "leg": 3,
+          "exit_price": 58.686488,
+          "reason": "sl",
+          "ts": 1796936400,
+          "fraction": 0.3333
+        }
+      ],
+      "event_id": 355
     }
   ],
   "open_positions": [
@@ -8106,18 +8154,6 @@
       "sl": 1438.06845,
       "tp": 1546.4631000000002,
       "notional_usd": 1632.0
-    },
-    {
-      "strategy": "AMD",
-      "symbol": "SOLUSDT",
-      "signal_no": 55,
-      "pos_id": "AMD-055",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 58.73,
-      "sl": 58.6864882,
-      "tp": null,
-      "notional_usd": 10798.0
     },
     {
       "strategy": "AMD",
