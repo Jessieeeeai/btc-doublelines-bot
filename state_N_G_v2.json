@@ -3,7 +3,7 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1797029700,
+   "last_5m_ts": 1797030600,
    "slots": {
     "N-G1": {
      "active": [],
@@ -50,7 +50,7 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1797029700,
+   "last_5m_ts": 1797030600,
    "slots": {
     "N-G1": {
      "active": [],
@@ -97,7 +97,7 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1797029700,
+   "last_5m_ts": 1797030600,
    "slots": {
     "N-G1": {
      "active": [],
@@ -144,7 +144,7 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1797029700,
+   "last_5m_ts": 1797030600,
    "slots": {
     "N-G1": {
      "active": [],
@@ -191,7 +191,7 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1797029700,
+   "last_5m_ts": 1797030600,
    "slots": {
     "N-G1": {
      "active": [],
@@ -223,7 +223,7 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1797029700,
+   "last_5m_ts": 1797030600,
    "slots": {
     "N-G1": {
      "active": [],
@@ -270,7 +270,7 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1797029700,
+   "last_5m_ts": 1797030600,
    "slots": {
     "N-G1": {
      "active": [],
