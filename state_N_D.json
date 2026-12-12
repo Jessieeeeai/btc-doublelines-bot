@@ -1,9 +1,18 @@
 {
   "started": true,
   "anchor_ts": 1787022000,
-  "last_bar_ts": 1797098400,
+  "last_bar_ts": 1797102000,
   "active": [],
-  "forming": null,
+  "forming": {
+    "signal_ts": 1797102000,
+    "signal_time": "2026-12-12 19:00 UTC",
+    "overlap_lo": 47656.1,
+    "overlap_hi": 47758.9,
+    "L": 102.8,
+    "trigger_up": 47784.6,
+    "trigger_dn": 47630.4,
+    "expire_ts": 1797112800
+  },
   "position": {
     "seq": 325,
     "direction": "long",
