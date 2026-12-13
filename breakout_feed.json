@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-13 11:45 UTC",
+  "updated_at": "2026-12-13 12:00 UTC",
   "next_event_id": 358,
   "events": [
     {
@@ -8203,6 +8203,18 @@
     },
     {
       "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 68,
+      "pos_id": "AMD-068",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1473.89,
+      "sl": 1497.909238,
+      "tp": null,
+      "notional_usd": 2455.0
+    },
+    {
+      "strategy": "AMD",
       "symbol": "SOLUSDT",
       "signal_no": 67,
       "pos_id": "AMD-067",
@@ -8212,6 +8224,18 @@
       "sl": 58.293521399999996,
       "tp": null,
       "notional_usd": 4497.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 69,
+      "pos_id": "AMD-069",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 450.48,
+      "sl": 459.987955,
+      "tp": null,
+      "notional_usd": 1895.0
     },
     {
       "strategy": "AMD",
