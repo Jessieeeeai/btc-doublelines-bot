@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-13 05:00 UTC",
-  "next_event_id": 20,
+  "updated_at": "2026-12-13 05:15 UTC",
+  "next_event_id": 21,
   "events": [
     {
       "ts": 1795935900,
@@ -381,22 +381,31 @@
       "risk_usd": 20.0,
       "dedup": "N-G2-079:open",
       "event_id": 19
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1797138000,
+      "time": "2026-12-13 05:15 UTC",
       "strategy": "N-G2",
       "symbol": "BNBUSDT",
       "signal_no": 79,
       "pos_id": "N-G2-079",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 439.796,
       "sl": 431.406,
       "tp": 456.576,
-      "notional_usd": 1048
+      "notional_usd": 1048,
+      "risk_usd": 20.0,
+      "dedup": "N-G2-079:close",
+      "reason": "tp",
+      "exit_price": 456.576,
+      "pnl_usd": 39.11,
+      "pnl_pct": 7.82,
+      "event_id": 20
     }
   ],
+  "open_positions": [],
   "strategy": "N-G2",
   "symbol": "BNBUSDT"
 }
