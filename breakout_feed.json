@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-13 05:00 UTC",
+  "updated_at": "2026-12-13 05:15 UTC",
   "next_event_id": 358,
   "events": [
     {
@@ -8200,18 +8200,6 @@
       "sl": 49328.867596,
       "tp": null,
       "notional_usd": 863.0
-    },
-    {
-      "strategy": "AMD",
-      "symbol": "BNBUSDT",
-      "signal_no": 62,
-      "pos_id": "AMD-062",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 454.79,
-      "sl": 457.2080044,
-      "tp": null,
-      "notional_usd": 1505.0
     },
     {
       "strategy": "AMD",
