@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-13 07:45 UTC",
+  "updated_at": "2026-12-13 08:00 UTC",
   "next_event_id": 166,
   "events": [
     {
@@ -4549,6 +4549,18 @@
       "sl": 49328.867596,
       "tp": null,
       "notional_usd": 863.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "SOLUSDT",
+      "signal_no": 67,
+      "pos_id": "AMD-067",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 58.19,
+      "sl": 58.707606999999996,
+      "tp": null,
+      "notional_usd": 4497.0
     },
     {
       "strategy": "AMD",
