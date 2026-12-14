@@ -144,9 +144,28 @@
       "risk_usd": 40.0,
       "dedup": "JN1-016:open",
       "master_event_id": 135
+    },
+    {
+      "event_id": 8,
+      "ts": 1797287700,
+      "time": "2026-12-14 22:35 UTC",
+      "strategy": "JN1",
+      "symbol": "BTCUSDT",
+      "signal_no": 16,
+      "pos_id": "JN1-016",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 47136.9,
+      "sl": 47136.42,
+      "tp": null,
+      "notional_usd": 1170.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-016:stop:47136.42",
+      "master_event_id": 147
     }
   ],
-  "next_event_id": 8,
+  "next_event_id": 9,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -156,10 +175,10 @@
       "paper": true,
       "direction": "short",
       "entry_price": 47136.9,
-      "sl": 48748.12005,
+      "sl": 47136.42005,
       "tp": null,
       "notional_usd": 1170.0
     }
   ],
-  "updated_at": "2026-12-14 22:30 UTC"
+  "updated_at": "2026-12-14 22:45 UTC"
 }

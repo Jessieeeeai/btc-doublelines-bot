@@ -83,9 +83,28 @@
       "risk_usd": 40.0,
       "dedup": "JN1-018:open",
       "master_event_id": 139
+    },
+    {
+      "event_id": 5,
+      "ts": 1797287700,
+      "time": "2026-12-14 22:35 UTC",
+      "strategy": "JN1",
+      "symbol": "SOLUSDT",
+      "signal_no": 18,
+      "pos_id": "JN1-018",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 56.92,
+      "sl": 56.657607,
+      "tp": null,
+      "notional_usd": 1274.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-018:stop:56.657607",
+      "master_event_id": 148
     }
   ],
-  "next_event_id": 5,
+  "next_event_id": 6,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -95,10 +114,10 @@
       "paper": true,
       "direction": "short",
       "entry_price": 56.92,
-      "sl": 58.707606999999996,
+      "sl": 56.657607,
       "tp": null,
       "notional_usd": 1274.0
     }
   ],
-  "updated_at": "2026-12-14 22:30 UTC"
+  "updated_at": "2026-12-14 22:45 UTC"
 }
