@@ -2825,9 +2825,45 @@
       "notional_usd": 1241.0,
       "risk_usd": 40.0,
       "dedup": "JN2-020:open"
+    },
+    {
+      "event_id": 145,
+      "ts": 1797282300,
+      "time": "2026-12-14 21:05 UTC",
+      "strategy": "JN1",
+      "symbol": "ETHUSDT",
+      "signal_no": 17,
+      "pos_id": "JN1-017",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 1457.98,
+      "sl": 1453.2592,
+      "tp": null,
+      "notional_usd": 1461.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-017:stop:1453.2592"
+    },
+    {
+      "event_id": 146,
+      "ts": 1797282300,
+      "time": "2026-12-14 21:05 UTC",
+      "strategy": "JN1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 20,
+      "pos_id": "JN1-020",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "short",
+      "entry_price": 0.04762,
+      "sl": 0.047594742,
+      "tp": null,
+      "notional_usd": 1241.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-020:stop:0.047594742"
     }
   ],
-  "next_event_id": 145,
+  "next_event_id": 147,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -2861,7 +2897,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1457.98,
-      "sl": 1497.909238,
+      "sl": 1453.2592379999999,
       "tp": null,
       "notional_usd": 1461.0
     },
@@ -2933,7 +2969,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.04762,
-      "sl": 0.049154742,
+      "sl": 0.047594741999999995,
       "tp": null,
       "notional_usd": 1241.0
     },
@@ -2950,5 +2986,5 @@
       "notional_usd": 1241.0
     }
   ],
-  "updated_at": "2026-12-14 21:00 UTC"
+  "updated_at": "2026-12-14 21:15 UTC"
 }
