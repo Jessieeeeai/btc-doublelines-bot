@@ -87,9 +87,28 @@
       "pnl_usd": 119.12,
       "pnl_pct": 11.91,
       "master_event_id": 91
+    },
+    {
+      "event_id": 5,
+      "ts": 1797213600,
+      "time": "2026-12-14 02:00 UTC",
+      "strategy": "JN2",
+      "symbol": "BTCUSDT",
+      "signal_no": 16,
+      "pos_id": "JN2-016",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 47136.9,
+      "sl": 48748.12,
+      "tp": 42303.24,
+      "notional_usd": 1170.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-016:open",
+      "master_event_id": 136
     }
   ],
-  "next_event_id": 5,
+  "next_event_id": 6,
   "open_positions": [],
-  "updated_at": "2026-12-14 01:45 UTC"
+  "updated_at": "2026-12-14 02:00 UTC"
 }
