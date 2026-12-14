@@ -67,6 +67,19 @@
     }
   ],
   "next_event_id": 4,
-  "open_positions": [],
-  "updated_at": "2026-12-14 02:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN2",
+      "symbol": "SOLUSDT",
+      "signal_no": 18,
+      "pos_id": "JN2-018",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 56.92,
+      "sl": 58.707606999999996,
+      "tp": 51.557179,
+      "notional_usd": 1274.0
+    }
+  ],
+  "updated_at": "2026-12-14 02:15 UTC"
 }
