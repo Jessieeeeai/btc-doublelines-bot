@@ -114,10 +114,10 @@
       "paper": true,
       "direction": "short",
       "entry_price": 56.92,
-      "sl": 56.657607,
+      "sl": 56.347606999999996,
       "tp": null,
       "notional_usd": 1274.0
     }
   ],
-  "updated_at": "2026-12-14 22:45 UTC"
+  "updated_at": "2026-12-14 23:00 UTC"
 }
