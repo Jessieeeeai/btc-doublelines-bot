@@ -3053,9 +3053,53 @@
       "exit_price": 431.46796,
       "pnl_usd": 40.42,
       "pnl_pct": 4.04
+    },
+    {
+      "event_id": 157,
+      "ts": 1797337800,
+      "time": "2026-12-15 12:30 UTC",
+      "strategy": "JN1",
+      "symbol": "SOLUSDT",
+      "signal_no": 18,
+      "pos_id": "JN1-018",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 56.92,
+      "sl": 56.347607,
+      "tp": null,
+      "notional_usd": 1274.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-018:close",
+      "reason": "trail",
+      "exit_price": 56.347607,
+      "pnl_usd": 12.04,
+      "pnl_pct": 1.2
+    },
+    {
+      "event_id": 158,
+      "ts": 1797337800,
+      "time": "2026-12-15 12:30 UTC",
+      "strategy": "JN1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 20,
+      "pos_id": "JN1-020",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 0.04762,
+      "sl": 0.045664742,
+      "tp": null,
+      "notional_usd": 1241.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-020:close",
+      "reason": "trail",
+      "exit_price": 0.045664742,
+      "pnl_usd": 49.92,
+      "pnl_pct": 4.99
     }
   ],
-  "next_event_id": 157,
+  "next_event_id": 159,
   "open_positions": [
     {
       "strategy": "JN2",
@@ -3082,18 +3126,6 @@
       "notional_usd": 1461.0
     },
     {
-      "strategy": "JN1",
-      "symbol": "SOLUSDT",
-      "signal_no": 18,
-      "pos_id": "JN1-018",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 56.92,
-      "sl": 56.347606999999996,
-      "tp": null,
-      "notional_usd": 1274.0
-    },
-    {
       "strategy": "JN2",
       "symbol": "SOLUSDT",
       "signal_no": 18,
@@ -3116,18 +3148,6 @@
       "sl": 459.987955,
       "tp": 403.87613,
       "notional_usd": 1272.0
-    },
-    {
-      "strategy": "JN1",
-      "symbol": "DOGEUSDT",
-      "signal_no": 20,
-      "pos_id": "JN1-020",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 0.04762,
-      "sl": 0.045664742,
-      "tp": null,
-      "notional_usd": 1241.0
     },
     {
       "strategy": "JN2",
@@ -3190,5 +3210,5 @@
       "notional_usd": 508.0
     }
   ],
-  "updated_at": "2026-12-15 12:30 UTC"
+  "updated_at": "2026-12-15 12:45 UTC"
 }

@@ -83,22 +83,32 @@
       "risk_usd": 40.0,
       "dedup": "JN1-020:stop:0.047594742",
       "master_event_id": 146
-    }
-  ],
-  "next_event_id": 5,
-  "open_positions": [
+    },
     {
+      "event_id": 5,
+      "ts": 1797337800,
+      "time": "2026-12-15 12:30 UTC",
       "strategy": "JN1",
       "symbol": "DOGEUSDT",
       "signal_no": 20,
       "pos_id": "JN1-020",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.04762,
       "sl": 0.045664742,
       "tp": null,
-      "notional_usd": 1241.0
+      "notional_usd": 1241.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-020:close",
+      "reason": "trail",
+      "exit_price": 0.045664742,
+      "pnl_usd": 49.92,
+      "pnl_pct": 4.99,
+      "master_event_id": 158
     }
   ],
-  "updated_at": "2026-12-15 12:30 UTC"
+  "next_event_id": 6,
+  "open_positions": [],
+  "updated_at": "2026-12-15 12:45 UTC"
 }
