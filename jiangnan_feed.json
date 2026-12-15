@@ -2999,7 +2999,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 47136.9,
-      "sl": 45558.320049999995,
+      "sl": 45263.02005,
       "tp": null,
       "notional_usd": 1170.0
     },
@@ -3023,7 +3023,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1457.98,
-      "sl": 1404.939238,
+      "sl": 1391.939238,
       "tp": null,
       "notional_usd": 1461.0
     },
@@ -3071,7 +3071,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 445.96,
-      "sl": 435.507955,
+      "sl": 433.27795499999996,
       "tp": null,
       "notional_usd": 1272.0
     },
@@ -3095,7 +3095,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.04762,
-      "sl": 0.046094742,
+      "sl": 0.045794742,
       "tp": null,
       "notional_usd": 1241.0
     },
@@ -3160,5 +3160,5 @@
       "notional_usd": 508.0
     }
   ],
-  "updated_at": "2026-12-15 06:45 UTC"
+  "updated_at": "2026-12-15 07:00 UTC"
 }
