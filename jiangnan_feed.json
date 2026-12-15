@@ -2915,9 +2915,81 @@
       "notional_usd": 1272.0,
       "risk_usd": 40.0,
       "dedup": "JN1-019:stop:445.44795"
+    },
+    {
+      "event_id": 150,
+      "ts": 1797314400,
+      "time": "2026-12-15 06:00 UTC",
+      "strategy": "JN1",
+      "symbol": "ADAUSDT",
+      "signal_no": 21,
+      "pos_id": "JN1-021",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": null,
+      "notional_usd": 508.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-021:open"
+    },
+    {
+      "event_id": 151,
+      "ts": 1797314400,
+      "time": "2026-12-15 06:00 UTC",
+      "strategy": "JN2",
+      "symbol": "ADAUSDT",
+      "signal_no": 21,
+      "pos_id": "JN2-021",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": 0.08958615,
+      "notional_usd": 508.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-021:open"
+    },
+    {
+      "event_id": 152,
+      "ts": 1797314400,
+      "time": "2026-12-15 06:00 UTC",
+      "strategy": "JN3",
+      "symbol": "ADAUSDT",
+      "signal_no": 15,
+      "pos_id": "JN3-015",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": null,
+      "notional_usd": 508.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-015:open"
+    },
+    {
+      "event_id": 153,
+      "ts": 1797314400,
+      "time": "2026-12-15 06:00 UTC",
+      "strategy": "JN4",
+      "symbol": "ADAUSDT",
+      "signal_no": 15,
+      "pos_id": "JN4-015",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": 0.08958615,
+      "notional_usd": 508.0,
+      "risk_usd": 40.0,
+      "dedup": "JN4-015:open"
     }
   ],
-  "next_event_id": 150,
+  "next_event_id": 154,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -2927,7 +2999,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 47136.9,
-      "sl": 45980.720049999996,
+      "sl": 45946.820049999995,
       "tp": null,
       "notional_usd": 1170.0
     },
@@ -2999,7 +3071,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 445.96,
-      "sl": 440.797955,
+      "sl": 440.077955,
       "tp": null,
       "notional_usd": 1272.0
     },
@@ -3040,5 +3112,5 @@
       "notional_usd": 1241.0
     }
   ],
-  "updated_at": "2026-12-15 05:45 UTC"
+  "updated_at": "2026-12-15 06:00 UTC"
 }

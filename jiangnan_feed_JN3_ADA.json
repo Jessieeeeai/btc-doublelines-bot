@@ -64,9 +64,28 @@
       "pnl_usd": 11.89,
       "pnl_pct": 1.19,
       "master_event_id": 56
+    },
+    {
+      "event_id": 4,
+      "ts": 1797314400,
+      "time": "2026-12-15 06:00 UTC",
+      "strategy": "JN3",
+      "symbol": "ADAUSDT",
+      "signal_no": 15,
+      "pos_id": "JN3-015",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": null,
+      "notional_usd": 508.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-015:open",
+      "master_event_id": 152
     }
   ],
-  "next_event_id": 4,
+  "next_event_id": 5,
   "open_positions": [],
-  "updated_at": "2026-12-15 05:45 UTC"
+  "updated_at": "2026-12-15 06:00 UTC"
 }
