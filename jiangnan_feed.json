@@ -3031,9 +3031,31 @@
       "exit_price": 1389.9492,
       "pnl_usd": 66.94,
       "pnl_pct": 6.69
+    },
+    {
+      "event_id": 156,
+      "ts": 1797337200,
+      "time": "2026-12-15 12:20 UTC",
+      "strategy": "JN1",
+      "symbol": "BNBUSDT",
+      "signal_no": 19,
+      "pos_id": "JN1-019",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 445.96,
+      "sl": 431.46796,
+      "tp": null,
+      "notional_usd": 1272.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-019:close",
+      "reason": "trail",
+      "exit_price": 431.46796,
+      "pnl_usd": 40.42,
+      "pnl_pct": 4.04
     }
   ],
-  "next_event_id": 156,
+  "next_event_id": 157,
   "open_positions": [
     {
       "strategy": "JN2",
@@ -3082,18 +3104,6 @@
       "sl": 58.707606999999996,
       "tp": 51.557179,
       "notional_usd": 1274.0
-    },
-    {
-      "strategy": "JN1",
-      "symbol": "BNBUSDT",
-      "signal_no": 19,
-      "pos_id": "JN1-019",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 445.96,
-      "sl": 431.467955,
-      "tp": null,
-      "notional_usd": 1272.0
     },
     {
       "strategy": "JN2",
@@ -3180,5 +3190,5 @@
       "notional_usd": 508.0
     }
   ],
-  "updated_at": "2026-12-15 12:15 UTC"
+  "updated_at": "2026-12-15 12:30 UTC"
 }

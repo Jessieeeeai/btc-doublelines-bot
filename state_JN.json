@@ -2,7 +2,7 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1797336600,
+   "last_5m_ts": 1797337500,
    "hour_done_ts": 1797332400,
    "pend": null,
    "pos": {
@@ -24,7 +24,7 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1797336600,
+   "last_5m_ts": 1797337500,
    "hour_done_ts": 1797332400,
    "pend": null,
    "pos": {
@@ -46,7 +46,7 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1797336600,
+   "last_5m_ts": 1797337500,
    "hour_done_ts": 1797332400,
    "pend": null,
    "pos": {
@@ -84,26 +84,10 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1797336600,
+   "last_5m_ts": 1797337500,
    "hour_done_ts": 1797332400,
    "pend": null,
    "pos": {
-    "JN1": {
-     "seq": 19,
-     "d": -1,
-     "e": 445.99,
-     "sl": 431.467955,
-     "sl0": 459.987955,
-     "tp": null,
-     "dist": 13.99795499999999,
-     "trail": true,
-     "armed": true,
-     "n": 1274.0,
-     "ts": 1797213600,
-     "x_ts": 1797378900,
-     "pk": 417.47,
-     "be": true
-    },
     "JN2": {
      "seq": 19,
      "d": -1,
@@ -122,13 +106,13 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1797336600,
+   "last_5m_ts": 1797337500,
    "hour_done_ts": 1797332400,
    "pend": null,
    "pos": {}
   },
   "DOGE": {
-   "last_5m_ts": 1797336600,
+   "last_5m_ts": 1797337500,
    "hour_done_ts": 1797332400,
    "pend": null,
    "pos": {
@@ -166,7 +150,7 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1797336600,
+   "last_5m_ts": 1797337500,
    "hour_done_ts": 1797332400,
    "pend": null,
    "pos": {
@@ -607,6 +591,28 @@
     "hold_h": 32.4,
     "sl": 1389.949238,
     "sl0": 1497.909238,
+    "tp": null
+   },
+   {
+    "seq": 19,
+    "code": "JN1",
+    "sym": "BNB",
+    "d": -1,
+    "e": 445.99,
+    "x": 431.467955,
+    "ts": 1797213600,
+    "xts": 1797337200,
+    "n": 1274.0,
+    "why": "sl",
+    "gross": 41.48,
+    "cost_base": 1.06,
+    "cost_cons": 2.2,
+    "fund": 0.55,
+    "net_base": 40.42,
+    "net_cons": 39.28,
+    "hold_h": 34.3,
+    "sl": 431.467955,
+    "sl0": 459.987955,
     "tp": null
    }
   ],
