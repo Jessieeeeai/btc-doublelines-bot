@@ -86,6 +86,19 @@
     }
   ],
   "next_event_id": 5,
-  "open_positions": [],
-  "updated_at": "2026-12-15 06:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN1",
+      "symbol": "ADAUSDT",
+      "signal_no": 21,
+      "pos_id": "JN1-021",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": null,
+      "notional_usd": 508.0
+    }
+  ],
+  "updated_at": "2026-12-15 06:15 UTC"
 }

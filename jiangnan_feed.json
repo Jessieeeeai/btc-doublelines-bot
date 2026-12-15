@@ -2999,7 +2999,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 47136.9,
-      "sl": 45946.820049999995,
+      "sl": 45813.02005,
       "tp": null,
       "notional_usd": 1170.0
     },
@@ -3071,7 +3071,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 445.96,
-      "sl": 440.077955,
+      "sl": 436.887955,
       "tp": null,
       "notional_usd": 1272.0
     },
@@ -3095,7 +3095,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.04762,
-      "sl": 0.046274742,
+      "sl": 0.046124741999999996,
       "tp": null,
       "notional_usd": 1241.0
     },
@@ -3110,7 +3110,55 @@
       "sl": 0.049154742,
       "tp": 0.043015774,
       "notional_usd": 1241.0
+    },
+    {
+      "strategy": "JN1",
+      "symbol": "ADAUSDT",
+      "signal_no": 21,
+      "pos_id": "JN1-021",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": null,
+      "notional_usd": 508.0
+    },
+    {
+      "strategy": "JN2",
+      "symbol": "ADAUSDT",
+      "signal_no": 21,
+      "pos_id": "JN2-021",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": 0.08958615,
+      "notional_usd": 508.0
+    },
+    {
+      "strategy": "JN3",
+      "symbol": "ADAUSDT",
+      "signal_no": 15,
+      "pos_id": "JN3-015",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": null,
+      "notional_usd": 508.0
+    },
+    {
+      "strategy": "JN4",
+      "symbol": "ADAUSDT",
+      "signal_no": 15,
+      "pos_id": "JN4-015",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.1173,
+      "sl": 0.12653795,
+      "tp": 0.08958615,
+      "notional_usd": 508.0
     }
   ],
-  "updated_at": "2026-12-15 06:00 UTC"
+  "updated_at": "2026-12-15 06:15 UTC"
 }
