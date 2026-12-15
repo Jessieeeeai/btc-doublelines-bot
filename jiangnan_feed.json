@@ -2987,22 +2987,54 @@
       "notional_usd": 508.0,
       "risk_usd": 40.0,
       "dedup": "JN4-015:open"
-    }
-  ],
-  "next_event_id": 154,
-  "open_positions": [
+    },
     {
+      "event_id": 154,
+      "ts": 1797330300,
+      "time": "2026-12-15 10:25 UTC",
       "strategy": "JN1",
       "symbol": "BTCUSDT",
       "signal_no": 16,
       "pos_id": "JN1-016",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 47136.9,
-      "sl": 45263.02005,
+      "sl": 45263.02,
       "tp": null,
-      "notional_usd": 1170.0
+      "notional_usd": 1170.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-016:close",
+      "reason": "trail",
+      "exit_price": 45263.02,
+      "pnl_usd": 45.57,
+      "pnl_pct": 4.56
     },
+    {
+      "event_id": 155,
+      "ts": 1797330300,
+      "time": "2026-12-15 10:25 UTC",
+      "strategy": "JN1",
+      "symbol": "ETHUSDT",
+      "signal_no": 17,
+      "pos_id": "JN1-017",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 1457.98,
+      "sl": 1389.9492,
+      "tp": null,
+      "notional_usd": 1461.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-017:close",
+      "reason": "trail",
+      "exit_price": 1389.9492,
+      "pnl_usd": 66.94,
+      "pnl_pct": 6.69
+    }
+  ],
+  "next_event_id": 156,
+  "open_positions": [
     {
       "strategy": "JN2",
       "symbol": "BTCUSDT",
@@ -3014,18 +3046,6 @@
       "sl": 48748.12005,
       "tp": 42303.24,
       "notional_usd": 1170.0
-    },
-    {
-      "strategy": "JN1",
-      "symbol": "ETHUSDT",
-      "signal_no": 17,
-      "pos_id": "JN1-017",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 1457.98,
-      "sl": 1389.949238,
-      "tp": null,
-      "notional_usd": 1461.0
     },
     {
       "strategy": "JN2",
@@ -3160,5 +3180,5 @@
       "notional_usd": 508.0
     }
   ],
-  "updated_at": "2026-12-15 10:15 UTC"
+  "updated_at": "2026-12-15 10:30 UTC"
 }
