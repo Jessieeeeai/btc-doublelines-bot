@@ -64,22 +64,32 @@
       "risk_usd": 40.0,
       "dedup": "JN2-021:open",
       "master_event_id": 151
-    }
-  ],
-  "next_event_id": 4,
-  "open_positions": [
+    },
     {
+      "event_id": 4,
+      "ts": 1797465300,
+      "time": "2026-12-16 23:55 UTC",
       "strategy": "JN2",
       "symbol": "ADAUSDT",
       "signal_no": 21,
       "pos_id": "JN2-021",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.1173,
       "sl": 0.12653795,
       "tp": 0.08958615,
-      "notional_usd": 508.0
+      "notional_usd": 508.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-021:close",
+      "reason": "time",
+      "exit_price": 0.1205,
+      "pnl_usd": -14.33,
+      "pnl_pct": -1.43,
+      "master_event_id": 165
     }
   ],
-  "updated_at": "2026-12-16 23:45 UTC"
+  "next_event_id": 5,
+  "open_positions": [],
+  "updated_at": "2026-12-17 00:00 UTC"
 }
