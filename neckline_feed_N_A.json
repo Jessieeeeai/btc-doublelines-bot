@@ -2,8 +2,8 @@
   "schema": 1,
   "paper": true,
   "strategy": "N-A",
-  "next_event_id": 836,
-  "updated_at": "2026-12-17 18:45 UTC",
+  "next_event_id": 837,
+  "updated_at": "2026-12-17 19:00 UTC",
   "events": [
     {
       "ts": 1787040000,
@@ -14256,6 +14256,26 @@
       "dedup": "N-A-265:open",
       "event_id": 835,
       "master_event_id": 2148
+    },
+    {
+      "ts": 1797526800,
+      "time": "2026-12-17 19:00 UTC",
+      "strategy": "N-A",
+      "signal_no": 265,
+      "pos_id": "N-A-265",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "long",
+      "entry_price": 45812.85,
+      "sl": 46125.9,
+      "tp": null,
+      "L": 238.2,
+      "neck_lo": 45515.1,
+      "neck_hi": 45753.3,
+      "notional_usd": 5129.0,
+      "dedup": "N-A-265:stop:46125.9",
+      "event_id": 836,
+      "master_event_id": 2151
     }
   ],
   "open_positions": [
@@ -14266,7 +14286,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 45812.85,
-      "sl": 45455.55,
+      "sl": 46125.9,
       "tp": null,
       "L": 238.2,
       "neck_lo": 45515.1,
