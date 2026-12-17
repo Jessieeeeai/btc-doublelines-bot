@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-17 06:45 UTC",
+  "updated_at": "2026-12-17 07:00 UTC",
   "next_event_id": 2130,
   "events": [
     {
@@ -20234,7 +20234,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 45086.7,
-      "sl": 44789.6,
+      "sl": 44869.8,
       "tp": null,
       "L": 265.6,
       "neck_lo": 44754.7,
@@ -20262,7 +20262,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 45086.7,
-      "sl": 44789.6,
+      "sl": 44869.8,
       "tp": null,
       "L": 265.6,
       "neck_lo": 44754.7,
@@ -20276,7 +20276,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 45090.0,
-      "sl": 44760.35,
+      "sl": 44869.95,
       "tp": null,
       "L": 265.5,
       "neck_lo": 44754.8,
