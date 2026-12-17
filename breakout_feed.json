@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-17 14:15 UTC",
-  "next_event_id": 371,
+  "updated_at": "2026-12-17 14:30 UTC",
+  "next_event_id": 372,
   "events": [
     {
       "ts": 1794542400,
@@ -8440,6 +8440,28 @@
       "risk_usd": 40.0,
       "dedup": "N-H1-042:open",
       "event_id": 370
+    },
+    {
+      "ts": 1797517500,
+      "time": "2026-12-17 14:30 UTC",
+      "strategy": "N-H1",
+      "symbol": "ADAUSDT",
+      "signal_no": 42,
+      "pos_id": "N-H1-042",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 0.1301,
+      "sl": 0.12716184,
+      "tp": 0.13597632,
+      "notional_usd": 1771.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-042:close",
+      "reason": "sl",
+      "exit_price": 0.12716184,
+      "pnl_usd": -40.74,
+      "pnl_pct": -4.07,
+      "event_id": 371
     }
   ],
   "open_positions": [
@@ -8526,18 +8548,6 @@
       "sl": 0.049215063600000004,
       "tp": null,
       "notional_usd": 839.0
-    },
-    {
-      "strategy": "N-H1",
-      "symbol": "ADAUSDT",
-      "signal_no": 42,
-      "pos_id": "N-H1-042",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 0.1301,
-      "sl": 0.12716184,
-      "tp": 0.13597631999999998,
-      "notional_usd": 1771.0
     }
   ]
 }
