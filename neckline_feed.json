@@ -1,31 +1,9 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-17 04:45 UTC",
-  "next_event_id": 2129,
+  "updated_at": "2026-12-17 05:00 UTC",
+  "next_event_id": 2130,
   "events": [
-    {
-      "ts": 1792713600,
-      "time": "2026-10-23 01:00 UTC",
-      "strategy": "N-A",
-      "signal_no": 139,
-      "pos_id": "N-A-139",
-      "paper": true,
-      "action": "close",
-      "direction": "long",
-      "entry_price": 81513.7,
-      "sl": null,
-      "tp": null,
-      "L": 218.0,
-      "neck_lo": 81241.2,
-      "neck_hi": 81459.2,
-      "notional_usd": 9971.0,
-      "reason": "sl",
-      "exit_price": 81186.7,
-      "pnl_usd": -40.0,
-      "dedup": "N-A-139:close",
-      "event_id": 1129
-    },
     {
       "ts": 1792713600,
       "time": "2026-10-23 01:00 UTC",
@@ -20227,6 +20205,25 @@
       "notional_usd": 4527.0,
       "dedup": "N-D-335:open",
       "event_id": 2128
+    },
+    {
+      "ts": 1797480000,
+      "time": "2026-12-17 05:00 UTC",
+      "strategy": "N-E",
+      "signal_no": 60,
+      "pos_id": "N-E-060",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 45090.0,
+      "sl": 44688.43,
+      "tp": null,
+      "L": 265.5,
+      "neck_lo": 44754.8,
+      "neck_hi": 45020.3,
+      "notional_usd": 4528.0,
+      "dedup": "N-E-060:open",
+      "event_id": 2129
     }
   ],
   "open_positions": [
@@ -20237,7 +20234,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 45086.7,
-      "sl": 44688.3,
+      "sl": 44789.6,
       "tp": null,
       "L": 265.6,
       "neck_lo": 44754.7,
@@ -20265,12 +20262,26 @@
       "paper": true,
       "direction": "long",
       "entry_price": 45086.7,
-      "sl": 44688.3,
+      "sl": 44789.6,
       "tp": null,
       "L": 265.6,
       "neck_lo": 44754.7,
       "neck_hi": 45020.3,
       "notional_usd": 4527.0
+    },
+    {
+      "strategy": "N-E",
+      "signal_no": 60,
+      "pos_id": "N-E-060",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 45090.0,
+      "sl": 44688.43,
+      "tp": null,
+      "L": 265.5,
+      "neck_lo": 44754.8,
+      "neck_hi": 45020.3,
+      "notional_usd": 4528.0
     }
   ]
 }
