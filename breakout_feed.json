@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-17 11:45 UTC",
-  "next_event_id": 369,
+  "updated_at": "2026-12-17 12:00 UTC",
+  "next_event_id": 370,
   "events": [
     {
       "ts": 1794542400,
@@ -8404,6 +8404,24 @@
       "pnl_usd": -40.44,
       "pnl_pct": -4.04,
       "event_id": 368
+    },
+    {
+      "ts": 1797508800,
+      "time": "2026-12-17 12:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "ETHUSDT",
+      "signal_no": 41,
+      "pos_id": "N-H1-041",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1434.06,
+      "sl": 1405.2483,
+      "tp": 1491.6834,
+      "notional_usd": 1991.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-041:open",
+      "event_id": 369
     }
   ],
   "open_positions": [
@@ -8430,6 +8448,18 @@
       "sl": 1478.6938476,
       "tp": null,
       "notional_usd": 2455.0
+    },
+    {
+      "strategy": "N-H1",
+      "symbol": "ETHUSDT",
+      "signal_no": 41,
+      "pos_id": "N-H1-041",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1434.06,
+      "sl": 1405.248299,
+      "tp": 1491.6834019999997,
+      "notional_usd": 1991.0
     },
     {
       "strategy": "AMD",

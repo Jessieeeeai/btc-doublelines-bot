@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1797507600,
-   "hour_done_ts": 1797501600,
+   "last_5m_ts": 1797508500,
+   "hour_done_ts": 1797505200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -53,8 +53,8 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1797507600,
-   "hour_done_ts": 1797501600,
+   "last_5m_ts": 1797508500,
+   "hour_done_ts": 1797505200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -95,6 +95,19 @@
       1410.54,
       1479.0
      ]
+    },
+    "N-H1": {
+     "seq": 41,
+     "d": 1,
+     "e": 1434.06,
+     "sl": 1405.248299,
+     "sl0": 1405.248299,
+     "tp": 1491.6834019999997,
+     "n": 1991.0,
+     "ts": 1797508800,
+     "x_ts": 1797768000,
+     "pk": 1434.06,
+     "ch": null
     }
    },
    "pend5": null,
@@ -104,8 +117,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1797507600,
-   "hour_done_ts": 1797501600,
+   "last_5m_ts": 1797508500,
+   "hour_done_ts": 1797505200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -155,8 +168,8 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1797507600,
-   "hour_done_ts": 1797501600,
+   "last_5m_ts": 1797508500,
+   "hour_done_ts": 1797505200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -206,8 +219,8 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1797507600,
-   "hour_done_ts": 1797501600,
+   "last_5m_ts": 1797508500,
+   "hour_done_ts": 1797505200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -257,8 +270,8 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1797507600,
-   "hour_done_ts": 1797501600,
+   "last_5m_ts": 1797508500,
+   "hour_done_ts": 1797505200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -308,8 +321,8 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1797507600,
-   "hour_done_ts": 1797501600,
+   "last_5m_ts": 1797508500,
+   "hour_done_ts": 1797505200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -359,8 +372,8 @@
    }
   },
   "HYPE": {
-   "last_5m_ts": 1797507600,
-   "hour_done_ts": 1797501600,
+   "last_5m_ts": 1797508500,
+   "hour_done_ts": 1797505200,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -5904,13 +5917,13 @@
   ]
  },
  "seq": {
-  "N-H1": 40,
+  "N-H1": 41,
   "N-H2": 13,
   "N-H3": 12,
   "N-H4": 30,
   "AMD": 70
  },
- "n_sig": 48,
+ "n_sig": 49,
  "n_amd": 108,
  "lineup_v2": true,
  "lineup_v3": true,
