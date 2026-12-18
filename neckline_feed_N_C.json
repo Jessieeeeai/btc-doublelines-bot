@@ -2,8 +2,8 @@
   "schema": 1,
   "paper": true,
   "strategy": "N-C",
-  "next_event_id": 651,
-  "updated_at": "2026-12-18 11:45 UTC",
+  "next_event_id": 652,
+  "updated_at": "2026-12-18 12:00 UTC",
   "events": [
     {
       "ts": 1787040000,
@@ -9722,7 +9722,42 @@
       "dedup": "N-C-226:close",
       "event_id": 650,
       "master_event_id": 2170
+    },
+    {
+      "ts": 1797591600,
+      "time": "2026-12-18 12:00 UTC",
+      "strategy": "N-C",
+      "signal_no": 227,
+      "pos_id": "N-C-227",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 44646.12,
+      "sl": 44347.77,
+      "tp": 45242.82,
+      "L": 198.9,
+      "neck_lo": 44397.5,
+      "neck_hi": 44596.4,
+      "notional_usd": 10000.0,
+      "dedup": "N-C-227:open",
+      "event_id": 651,
+      "master_event_id": 2173
     }
   ],
-  "open_positions": []
+  "open_positions": [
+    {
+      "strategy": "N-C",
+      "signal_no": 227,
+      "pos_id": "N-C-227",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 44646.12,
+      "sl": 44347.77,
+      "tp": 45242.82,
+      "L": 198.9,
+      "neck_lo": 44397.5,
+      "neck_hi": 44596.4,
+      "notional_usd": 10000.0
+    }
+  ]
 }
