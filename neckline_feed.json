@@ -1,31 +1,9 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-18 20:45 UTC",
-  "next_event_id": 2181,
+  "updated_at": "2026-12-18 21:00 UTC",
+  "next_event_id": 2182,
   "events": [
-    {
-      "ts": 1792994400,
-      "time": "2026-10-26 07:00 UTC",
-      "strategy": "N-D",
-      "signal_no": 192,
-      "pos_id": "N-D-192",
-      "paper": true,
-      "action": "close",
-      "direction": "long",
-      "entry_price": 79572.4,
-      "sl": null,
-      "tp": null,
-      "L": 29.2,
-      "neck_lo": 79535.9,
-      "neck_hi": 79565.1,
-      "notional_usd": 72669.0,
-      "reason": "trail",
-      "exit_price": 80236.8,
-      "pnl_usd": 606.76,
-      "dedup": "N-D-192:close",
-      "event_id": 1181
-    },
     {
       "ts": 1792998000,
       "time": "2026-10-26 08:00 UTC",
@@ -20230,7 +20208,41 @@
       "pnl_usd": 186.77,
       "dedup": "N-E-064:close",
       "event_id": 2180
+    },
+    {
+      "ts": 1797624000,
+      "time": "2026-12-18 21:00 UTC",
+      "strategy": "N-D",
+      "signal_no": 342,
+      "pos_id": "N-D-342",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 45757.68,
+      "sl": 45792.63,
+      "tp": null,
+      "L": 23.3,
+      "neck_lo": 45763.5,
+      "neck_hi": 45786.8,
+      "notional_usd": 52369.0,
+      "dedup": "N-D-342:open",
+      "event_id": 2181
     }
   ],
-  "open_positions": []
+  "open_positions": [
+    {
+      "strategy": "N-D",
+      "signal_no": 342,
+      "pos_id": "N-D-342",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 45757.68,
+      "sl": 45792.63,
+      "tp": null,
+      "L": 23.3,
+      "neck_lo": 45763.5,
+      "neck_hi": 45786.8,
+      "notional_usd": 52369.0
+    }
+  ]
 }
