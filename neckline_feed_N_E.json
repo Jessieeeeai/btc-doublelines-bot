@@ -2,8 +2,8 @@
   "schema": 1,
   "paper": true,
   "strategy": "N-E",
-  "next_event_id": 349,
-  "updated_at": "2026-12-18 14:45 UTC",
+  "next_event_id": 350,
+  "updated_at": "2026-12-18 15:00 UTC",
   "events": [
     {
       "ts": 1787158800,
@@ -3593,22 +3593,30 @@
       "dedup": "N-E-064:stop:43905.55",
       "event_id": 348,
       "master_event_id": 2179
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1797602400,
+      "time": "2026-12-18 15:00 UTC",
       "strategy": "N-E",
       "signal_no": 64,
       "pos_id": "N-E-064",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 44491.77,
-      "sl": 43905.55,
+      "sl": null,
       "tp": null,
       "L": 83.7,
       "neck_lo": 44512.7,
       "neck_hi": 44596.4,
-      "notional_usd": 14175.0
+      "notional_usd": 14175.0,
+      "reason": "trail",
+      "exit_price": 43905.55,
+      "pnl_usd": 186.77,
+      "dedup": "N-E-064:close",
+      "event_id": 349,
+      "master_event_id": 2180
     }
-  ]
+  ],
+  "open_positions": []
 }
