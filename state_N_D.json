@@ -1,9 +1,18 @@
 {
   "started": true,
   "anchor_ts": 1787022000,
-  "last_bar_ts": 1797685200,
+  "last_bar_ts": 1797688800,
   "active": [],
-  "forming": null,
+  "forming": {
+    "signal_ts": 1797688800,
+    "signal_time": "2026-12-19 14:00 UTC",
+    "overlap_lo": 47267.2,
+    "overlap_hi": 47279.3,
+    "L": 12.1,
+    "trigger_up": 47282.33,
+    "trigger_dn": 47264.17,
+    "expire_ts": 1797699600
+  },
   "position": null,
   "trades": [
     {
