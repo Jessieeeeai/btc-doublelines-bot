@@ -2,25 +2,19 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1797694800,
-   "hour_done_ts": 1797688800,
+   "last_5m_ts": 1797695700,
+   "hour_done_ts": 1797692400,
    "pend": null,
    "pos": {},
    "pend5": null,
    "amd": {
-    "next_ts": 1797292800,
-    "setup": {
-     "side": -1,
-     "lo": 43806.0,
-     "hi": 46484.8,
-     "ext": 47470.0,
-     "i_ts": 1797638400
-    }
+    "next_ts": 1797696000,
+    "setup": null
    }
   },
   "ETH": {
-   "last_5m_ts": 1797694800,
-   "hour_done_ts": 1797688800,
+   "last_5m_ts": 1797695700,
+   "hour_done_ts": 1797692400,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -30,8 +24,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1797694800,
-   "hour_done_ts": 1797688800,
+   "last_5m_ts": 1797695700,
+   "hour_done_ts": 1797692400,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -41,25 +35,19 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1797694800,
-   "hour_done_ts": 1797688800,
+   "last_5m_ts": 1797695700,
+   "hour_done_ts": 1797692400,
    "pend": null,
    "pos": {},
    "pend5": null,
    "amd": {
-    "next_ts": 1797638400,
-    "setup": {
-     "side": -1,
-     "lo": 428.02,
-     "hi": 448.15,
-     "ext": 457.51,
-     "i_ts": 1797638400
-    }
+    "next_ts": 1797696000,
+    "setup": null
    }
   },
   "XRP": {
-   "last_5m_ts": 1797694800,
-   "hour_done_ts": 1797688800,
+   "last_5m_ts": 1797695700,
+   "hour_done_ts": 1797692400,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -75,8 +63,8 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1797694800,
-   "hour_done_ts": 1797688800,
+   "last_5m_ts": 1797695700,
+   "hour_done_ts": 1797692400,
    "pend": null,
    "pos": {
     "N-H1": {
@@ -126,8 +114,8 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1797694800,
-   "hour_done_ts": 1797688800,
+   "last_5m_ts": 1797695700,
+   "hour_done_ts": 1797692400,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -137,8 +125,8 @@
    }
   },
   "HYPE": {
-   "last_5m_ts": 1797694800,
-   "hour_done_ts": 1797688800,
+   "last_5m_ts": 1797695700,
+   "hour_done_ts": 1797692400,
    "pend": null,
    "pos": {
     "AMD": {
