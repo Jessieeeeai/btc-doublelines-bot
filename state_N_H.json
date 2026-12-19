@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1797709200,
-   "hour_done_ts": 1797703200,
+   "last_5m_ts": 1797710100,
+   "hour_done_ts": 1797706800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -13,8 +13,8 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1797709200,
-   "hour_done_ts": 1797703200,
+   "last_5m_ts": 1797710100,
+   "hour_done_ts": 1797706800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -24,8 +24,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1797709200,
-   "hour_done_ts": 1797703200,
+   "last_5m_ts": 1797710100,
+   "hour_done_ts": 1797706800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -35,8 +35,8 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1797709200,
-   "hour_done_ts": 1797703200,
+   "last_5m_ts": 1797710100,
+   "hour_done_ts": 1797706800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -46,25 +46,52 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1797709200,
-   "hour_done_ts": 1797703200,
+   "last_5m_ts": 1797710100,
+   "hour_done_ts": 1797706800,
    "pend": null,
-   "pos": {},
+   "pos": {
+    "AMD": {
+     "seq": 72,
+     "d": -1,
+     "e": 0.7902,
+     "sl": 0.8028407799999999,
+     "sl0": 0.8028407799999999,
+     "tp": null,
+     "ch": null,
+     "n": 2500.0,
+     "ts": 1797710400,
+     "x_ts": 1798401600,
+     "tg": [
+      0.7775592200000001,
+      0.6241,
+      0.5051
+     ],
+     "left": [
+      true,
+      true,
+      true
+     ],
+     "hit": 0,
+     "s1": 0.792728156,
+     "g": 0.0,
+     "hold": 0.0,
+     "stopped": 0.0,
+     "legs": [],
+     "box": [
+      0.7431,
+      0.7945
+     ]
+    }
+   },
    "pend5": null,
    "amd": {
-    "next_ts": 1797321600,
-    "setup": {
-     "side": -1,
-     "lo": 0.7431,
-     "hi": 0.7945,
-     "ext": 0.8026,
-     "i_ts": 1797652800
-    }
+    "next_ts": 1797710400,
+    "setup": null
    }
   },
   "DOGE": {
-   "last_5m_ts": 1797709200,
-   "hour_done_ts": 1797703200,
+   "last_5m_ts": 1797710100,
+   "hour_done_ts": 1797706800,
    "pend": null,
    "pos": {
     "N-H1": {
@@ -114,8 +141,8 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1797709200,
-   "hour_done_ts": 1797703200,
+   "last_5m_ts": 1797710100,
+   "hour_done_ts": 1797706800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -125,8 +152,8 @@
    }
   },
   "HYPE": {
-   "last_5m_ts": 1797709200,
-   "hour_done_ts": 1797703200,
+   "last_5m_ts": 1797710100,
+   "hour_done_ts": 1797706800,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -6167,10 +6194,10 @@
   "N-H2": 13,
   "N-H3": 13,
   "N-H4": 31,
-  "AMD": 71
+  "AMD": 72
  },
  "n_sig": 52,
- "n_amd": 110,
+ "n_amd": 111,
  "lineup_v2": true,
  "lineup_v3": true,
  "lineup_v4": true,
