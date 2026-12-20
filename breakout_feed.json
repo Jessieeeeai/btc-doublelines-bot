@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-20 13:00 UTC",
+  "updated_at": "2026-12-20 13:15 UTC",
   "next_event_id": 378,
   "events": [
     {
@@ -8582,18 +8582,6 @@
   ],
   "open_positions": [
     {
-      "strategy": "AMD",
-      "symbol": "XRPUSDT",
-      "signal_no": 72,
-      "pos_id": "AMD-072",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 0.7902,
-      "sl": 0.792728156,
-      "tp": null,
-      "notional_usd": 2500.0
-    },
-    {
       "strategy": "N-H1",
       "symbol": "DOGEUSDT",
       "signal_no": 44,
@@ -8613,7 +8601,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 0.04972,
-      "sl": 0.047875633,
+      "sl": 0.04812714285714286,
       "tp": null,
       "notional_usd": 1078.0
     },
@@ -8625,7 +8613,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 0.04972,
-      "sl": 0.047875633,
+      "sl": 0.04812714285714286,
       "tp": null,
       "notional_usd": 1078.0
     },
