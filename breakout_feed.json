@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-20 22:30 UTC",
-  "next_event_id": 378,
+  "updated_at": "2026-12-20 22:45 UTC",
+  "next_event_id": 380,
   "events": [
     {
       "ts": 1794542400,
@@ -8578,6 +8578,50 @@
       "pnl_usd": 79.16,
       "pnl_pct": 7.92,
       "event_id": 377
+    },
+    {
+      "ts": 1797805800,
+      "time": "2026-12-20 22:45 UTC",
+      "strategy": "N-H3",
+      "symbol": "DOGEUSDT",
+      "signal_no": 13,
+      "pos_id": "N-H3-013",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 0.04972,
+      "sl": 0.048197143,
+      "tp": null,
+      "notional_usd": 1078.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H3-013:close",
+      "reason": "trail",
+      "exit_price": 0.048197143,
+      "pnl_usd": -34.05,
+      "pnl_pct": -3.4,
+      "event_id": 378
+    },
+    {
+      "ts": 1797805800,
+      "time": "2026-12-20 22:45 UTC",
+      "strategy": "N-H4",
+      "symbol": "DOGEUSDT",
+      "signal_no": 31,
+      "pos_id": "N-H4-031",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 0.04972,
+      "sl": 0.048197143,
+      "tp": null,
+      "notional_usd": 1078.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-031:close",
+      "reason": "trail",
+      "exit_price": 0.048197143,
+      "pnl_usd": -34.05,
+      "pnl_pct": -3.4,
+      "event_id": 379
     }
   ],
   "open_positions": [
@@ -8591,30 +8635,6 @@
       "entry_price": 0.04972,
       "sl": 0.047875633,
       "tp": 0.053408734,
-      "notional_usd": 1078.0
-    },
-    {
-      "strategy": "N-H3",
-      "symbol": "DOGEUSDT",
-      "signal_no": 13,
-      "pos_id": "N-H3-013",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 0.04972,
-      "sl": 0.048197142857142855,
-      "tp": null,
-      "notional_usd": 1078.0
-    },
-    {
-      "strategy": "N-H4",
-      "symbol": "DOGEUSDT",
-      "signal_no": 31,
-      "pos_id": "N-H4-031",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 0.04972,
-      "sl": 0.048197142857142855,
-      "tp": null,
       "notional_usd": 1078.0
     }
   ]
