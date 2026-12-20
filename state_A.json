@@ -2487,7 +2487,7 @@
       "stair_4r_locked": false,
       "pyramid_entered": false,
       "pyramid_entry_price": null,
-      "last_checked_ts": 1797786000,
+      "last_checked_ts": 1797789600,
       "close_notified": false
     },
     {
@@ -2516,7 +2516,7 @@
       "stair_4r_locked": false,
       "pyramid_entered": false,
       "pyramid_entry_price": null,
-      "last_checked_ts": 1797786000,
+      "last_checked_ts": 1797789600,
       "close_notified": false
     }
   ],
@@ -2527,6 +2527,6 @@
   "pause_until_ts": 0,
   "pause_until_ts_long": 0,
   "pause_until_ts_short": 0,
-  "last_weekly_report_ts": 1797188430,
+  "last_weekly_report_ts": 1797793232,
   "report_format_v": 5
 }
