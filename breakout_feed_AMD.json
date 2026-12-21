@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-21 19:15 UTC",
+  "updated_at": "2026-12-21 19:30 UTC",
   "next_event_id": 166,
   "events": [
     {
@@ -4537,19 +4537,6 @@
       "master_event_id": 357
     }
   ],
-  "open_positions": [
-    {
-      "strategy": "AMD",
-      "symbol": "DOGEUSDT",
-      "signal_no": 83,
-      "pos_id": "AMD-083",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 0.04778,
-      "sl": 0.047415771,
-      "tp": null,
-      "notional_usd": 5247.0
-    }
-  ],
+  "open_positions": [],
   "strategy": "AMD"
 }
