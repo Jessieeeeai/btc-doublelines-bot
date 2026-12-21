@@ -67,6 +67,19 @@
     }
   ],
   "next_event_id": 4,
-  "open_positions": [],
-  "updated_at": "2026-12-21 09:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN4",
+      "symbol": "SOLUSDT",
+      "signal_no": 16,
+      "pos_id": "JN4-016",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 57.87,
+      "sl": 61.588471,
+      "tp": 46.714587,
+      "notional_usd": 623.0
+    }
+  ],
+  "updated_at": "2026-12-21 09:15 UTC"
 }
