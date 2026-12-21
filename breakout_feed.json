@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-21 07:45 UTC",
+  "updated_at": "2026-12-21 08:00 UTC",
   "next_event_id": 381,
   "events": [
     {
@@ -8649,6 +8649,30 @@
   "open_positions": [
     {
       "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 78,
+      "pos_id": "AMD-078",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 45958.7,
+      "sl": 45286.41,
+      "tp": null,
+      "notional_usd": 2734.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 79,
+      "pos_id": "AMD-079",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1523.71,
+      "sl": 1491.6823610000001,
+      "tp": null,
+      "notional_usd": 1903.0
+    },
+    {
+      "strategy": "AMD",
       "symbol": "BNBUSDT",
       "signal_no": 75,
       "pos_id": "AMD-075",
@@ -8658,6 +8682,18 @@
       "sl": 444.29344879999996,
       "tp": null,
       "notional_usd": 7466.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "XRPUSDT",
+      "signal_no": 80,
+      "pos_id": "AMD-080",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.7699,
+      "sl": 0.7631709799999999,
+      "tp": null,
+      "notional_usd": 4577.0
     },
     {
       "strategy": "AMD",
