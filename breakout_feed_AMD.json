@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-21 08:15 UTC",
+  "updated_at": "2026-12-21 08:30 UTC",
   "next_event_id": 166,
   "events": [
     {
@@ -4564,49 +4564,13 @@
     },
     {
       "strategy": "AMD",
-      "symbol": "BNBUSDT",
-      "signal_no": 75,
-      "pos_id": "AMD-075",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 444.77,
-      "sl": 444.29344879999996,
-      "tp": null,
-      "notional_usd": 7466.0
-    },
-    {
-      "strategy": "AMD",
-      "symbol": "XRPUSDT",
-      "signal_no": 80,
-      "pos_id": "AMD-080",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 0.7699,
-      "sl": 0.7631709799999999,
-      "tp": null,
-      "notional_usd": 4577.0
-    },
-    {
-      "strategy": "AMD",
-      "symbol": "DOGEUSDT",
-      "signal_no": 76,
-      "pos_id": "AMD-076",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 0.0481,
-      "sl": 0.048049128399999995,
-      "tp": null,
-      "notional_usd": 7564.0
-    },
-    {
-      "strategy": "AMD",
       "symbol": "HYPEUSDT",
       "signal_no": 77,
       "pos_id": "AMD-077",
       "paper": true,
       "direction": "short",
       "entry_price": 67.16,
-      "sl": 68.3725056,
+      "sl": 67.40250112,
       "tp": null,
       "notional_usd": 2216.0
     }
