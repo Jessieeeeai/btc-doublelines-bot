@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-21 09:45 UTC",
-  "next_event_id": 73,
+  "updated_at": "2026-12-21 10:00 UTC",
+  "next_event_id": 74,
   "events": [
     {
       "ts": 1794542400,
@@ -1495,8 +1495,40 @@
       "pnl_pct": -3.4,
       "event_id": 72,
       "master_event_id": 379
+    },
+    {
+      "ts": 1797847200,
+      "time": "2026-12-21 10:00 UTC",
+      "strategy": "N-H4",
+      "symbol": "ADAUSDT",
+      "signal_no": 32,
+      "pos_id": "N-H4-032",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.128,
+      "sl": 0.13023906,
+      "tp": null,
+      "notional_usd": 2287.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-032:open",
+      "event_id": 73,
+      "master_event_id": 382
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "N-H4",
+      "symbol": "ADAUSDT",
+      "signal_no": 32,
+      "pos_id": "N-H4-032",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.128,
+      "sl": 0.13023906000000002,
+      "tp": null,
+      "notional_usd": 2287.0
+    }
+  ],
   "strategy": "N-H4"
 }
