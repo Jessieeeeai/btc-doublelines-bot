@@ -45,9 +45,28 @@
       "pnl_usd": 118.89,
       "pnl_pct": 11.89,
       "master_event_id": 94
+    },
+    {
+      "event_id": 3,
+      "ts": 1797843600,
+      "time": "2026-12-21 09:00 UTC",
+      "strategy": "JN4",
+      "symbol": "SOLUSDT",
+      "signal_no": 16,
+      "pos_id": "JN4-016",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 57.87,
+      "sl": 61.588471,
+      "tp": 46.714587,
+      "notional_usd": 623.0,
+      "risk_usd": 40.0,
+      "dedup": "JN4-016:open",
+      "master_event_id": 173
     }
   ],
-  "next_event_id": 3,
+  "next_event_id": 4,
   "open_positions": [],
-  "updated_at": "2026-12-21 08:45 UTC"
+  "updated_at": "2026-12-21 09:00 UTC"
 }

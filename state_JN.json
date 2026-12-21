@@ -2,38 +2,64 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1797842400,
-   "hour_done_ts": 1797836400,
+   "last_5m_ts": 1797843300,
+   "hour_done_ts": 1797840000,
    "pend": null,
    "pos": {}
   },
   "ETH": {
-   "last_5m_ts": 1797842400,
-   "hour_done_ts": 1797836400,
+   "last_5m_ts": 1797843300,
+   "hour_done_ts": 1797840000,
    "pend": null,
    "pos": {}
   },
   "SOL": {
-   "last_5m_ts": 1797842400,
-   "hour_done_ts": 1797836400,
-   "pend": null,
+   "last_5m_ts": 1797843300,
+   "hour_done_ts": 1797840000,
+   "pend": {
+    "side": -1,
+    "sl": 61.588471,
+    "x_ts": 1797983700,
+    "sma": 59.8095,
+    "k1": 60.67,
+    "k2": 61.57,
+    "eq": 59.94,
+    "k3ext": 59.49,
+    "lvl": 58.75,
+    "run_ts": 1797822000,
+    "from_ts": 1797843600,
+    "btc": -1,
+    "horses": [
+     "JN1",
+     "JN2",
+     "JN3",
+     "JN4"
+    ],
+    "seqs": {
+     "JN1": 23,
+     "JN2": 23,
+     "JN3": 16,
+     "JN4": 16
+    },
+    "skipped0": {}
+   },
    "pos": {}
   },
   "BNB": {
-   "last_5m_ts": 1797842400,
-   "hour_done_ts": 1797836400,
+   "last_5m_ts": 1797843300,
+   "hour_done_ts": 1797840000,
    "pend": null,
    "pos": {}
   },
   "XRP": {
-   "last_5m_ts": 1797842400,
-   "hour_done_ts": 1797836400,
+   "last_5m_ts": 1797843300,
+   "hour_done_ts": 1797840000,
    "pend": null,
    "pos": {}
   },
   "DOGE": {
-   "last_5m_ts": 1797842400,
-   "hour_done_ts": 1797836400,
+   "last_5m_ts": 1797843300,
+   "hour_done_ts": 1797840000,
    "pend": null,
    "pos": {
     "JN1": {
@@ -49,7 +75,7 @@
      "n": 619.0,
      "ts": 1797822000,
      "x_ts": 1797983700,
-     "pk": 0.04784
+     "pk": 0.04778
     },
     "JN2": {
      "seq": 22,
@@ -64,13 +90,13 @@
      "n": 619.0,
      "ts": 1797822000,
      "x_ts": 1797983700,
-     "pk": 0.04784
+     "pk": 0.04778
     }
    }
   },
   "ADA": {
-   "last_5m_ts": 1797842400,
-   "hour_done_ts": 1797836400,
+   "last_5m_ts": 1797843300,
+   "hour_done_ts": 1797840000,
    "pend": null,
    "pos": {}
   }
@@ -1670,10 +1696,10 @@
   ]
  },
  "seq": {
-  "JN1": 22,
-  "JN2": 22,
-  "JN3": 15,
-  "JN4": 15
+  "JN1": 23,
+  "JN2": 23,
+  "JN3": 16,
+  "JN4": 16
  },
- "n_sig": 61
+ "n_sig": 62
 }

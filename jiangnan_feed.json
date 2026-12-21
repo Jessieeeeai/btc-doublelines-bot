@@ -3331,9 +3331,81 @@
       "notional_usd": 621.0,
       "risk_usd": 40.0,
       "dedup": "JN2-022:open"
+    },
+    {
+      "event_id": 170,
+      "ts": 1797843600,
+      "time": "2026-12-21 09:00 UTC",
+      "strategy": "JN1",
+      "symbol": "SOLUSDT",
+      "signal_no": 23,
+      "pos_id": "JN1-023",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 57.87,
+      "sl": 61.588471,
+      "tp": null,
+      "notional_usd": 623.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-023:open"
+    },
+    {
+      "event_id": 171,
+      "ts": 1797843600,
+      "time": "2026-12-21 09:00 UTC",
+      "strategy": "JN2",
+      "symbol": "SOLUSDT",
+      "signal_no": 23,
+      "pos_id": "JN2-023",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 57.87,
+      "sl": 61.588471,
+      "tp": 46.714587,
+      "notional_usd": 623.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-023:open"
+    },
+    {
+      "event_id": 172,
+      "ts": 1797843600,
+      "time": "2026-12-21 09:00 UTC",
+      "strategy": "JN3",
+      "symbol": "SOLUSDT",
+      "signal_no": 16,
+      "pos_id": "JN3-016",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 57.87,
+      "sl": 61.588471,
+      "tp": null,
+      "notional_usd": 623.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-016:open"
+    },
+    {
+      "event_id": 173,
+      "ts": 1797843600,
+      "time": "2026-12-21 09:00 UTC",
+      "strategy": "JN4",
+      "symbol": "SOLUSDT",
+      "signal_no": 16,
+      "pos_id": "JN4-016",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 57.87,
+      "sl": 61.588471,
+      "tp": 46.714587,
+      "notional_usd": 623.0,
+      "risk_usd": 40.0,
+      "dedup": "JN4-016:open"
     }
   ],
-  "next_event_id": 170,
+  "next_event_id": 174,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -3360,5 +3432,5 @@
       "notional_usd": 621.0
     }
   ],
-  "updated_at": "2026-12-21 08:45 UTC"
+  "updated_at": "2026-12-21 09:00 UTC"
 }
