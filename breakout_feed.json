@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-21 02:00 UTC",
+  "updated_at": "2026-12-21 02:15 UTC",
   "next_event_id": 381,
   "events": [
     {
@@ -8646,18 +8646,5 @@
       "event_id": 380
     }
   ],
-  "open_positions": [
-    {
-      "strategy": "AMD",
-      "symbol": "HYPEUSDT",
-      "signal_no": 74,
-      "pos_id": "AMD-074",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 67.225,
-      "sl": 67.374077,
-      "tp": null,
-      "notional_usd": 3608.0
-    }
-  ]
+  "open_positions": []
 }
