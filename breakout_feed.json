@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-21 11:45 UTC",
+  "updated_at": "2026-12-21 12:00 UTC",
   "next_event_id": 383,
   "events": [
     {
@@ -8683,6 +8683,30 @@
     }
   ],
   "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 81,
+      "pos_id": "AMD-081",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1496.21,
+      "sl": 1481.5554,
+      "tp": null,
+      "notional_usd": 4084.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "DOGEUSDT",
+      "signal_no": 82,
+      "pos_id": "AMD-082",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.04791,
+      "sl": 0.047575723,
+      "tp": null,
+      "notional_usd": 5733.0
+    },
     {
       "strategy": "N-H1",
       "symbol": "ADAUSDT",
