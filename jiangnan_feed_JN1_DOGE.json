@@ -106,9 +106,28 @@
       "pnl_usd": 49.92,
       "pnl_pct": 4.99,
       "master_event_id": 158
+    },
+    {
+      "event_id": 6,
+      "ts": 1797822000,
+      "time": "2026-12-21 03:00 UTC",
+      "strategy": "JN1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 22,
+      "pos_id": "JN1-022",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.04808,
+      "sl": 0.051175348,
+      "tp": null,
+      "notional_usd": 621.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-022:open",
+      "master_event_id": 168
     }
   ],
-  "next_event_id": 6,
+  "next_event_id": 7,
   "open_positions": [],
-  "updated_at": "2026-12-21 02:45 UTC"
+  "updated_at": "2026-12-21 03:00 UTC"
 }
