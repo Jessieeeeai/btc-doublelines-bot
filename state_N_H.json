@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1797856800,
-   "hour_done_ts": 1797850800,
+   "last_5m_ts": 1797857700,
+   "hour_done_ts": 1797854400,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -19,8 +19,8 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1797856800,
-   "hour_done_ts": 1797850800,
+   "last_5m_ts": 1797857700,
+   "hour_done_ts": 1797854400,
    "pend": null,
    "pos": {
     "AMD": {
@@ -63,8 +63,8 @@
    }
   },
   "SOL": {
-   "last_5m_ts": 1797856800,
-   "hour_done_ts": 1797850800,
+   "last_5m_ts": 1797857700,
+   "hour_done_ts": 1797854400,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -80,8 +80,8 @@
    }
   },
   "BNB": {
-   "last_5m_ts": 1797856800,
-   "hour_done_ts": 1797850800,
+   "last_5m_ts": 1797857700,
+   "hour_done_ts": 1797854400,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -97,8 +97,8 @@
    }
   },
   "XRP": {
-   "last_5m_ts": 1797856800,
-   "hour_done_ts": 1797850800,
+   "last_5m_ts": 1797857700,
+   "hour_done_ts": 1797854400,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -114,8 +114,8 @@
    }
   },
   "DOGE": {
-   "last_5m_ts": 1797856800,
-   "hour_done_ts": 1797850800,
+   "last_5m_ts": 1797857700,
+   "hour_done_ts": 1797854400,
    "pend": null,
    "pos": {
     "AMD": {
@@ -158,8 +158,8 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1797856800,
-   "hour_done_ts": 1797850800,
+   "last_5m_ts": 1797857700,
+   "hour_done_ts": 1797854400,
    "pend": null,
    "pos": {
     "N-H1": {
@@ -172,7 +172,7 @@
      "n": 2287.0,
      "ts": 1797847200,
      "x_ts": 1798106400,
-     "pk": 0.1264,
+     "pk": 0.1263,
      "ch": null
     },
     "N-H4": {
@@ -185,7 +185,7 @@
      "n": 2287.0,
      "ts": 1797847200,
      "x_ts": 1798106400,
-     "pk": 0.1264,
+     "pk": 0.1263,
      "ch": 0.005514285714285726
     }
    },
@@ -202,8 +202,8 @@
    }
   },
   "HYPE": {
-   "last_5m_ts": 1797856800,
-   "hour_done_ts": 1797850800,
+   "last_5m_ts": 1797857700,
+   "hour_done_ts": 1797854400,
    "pend": null,
    "pos": {
     "AMD": {
