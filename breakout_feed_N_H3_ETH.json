@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-22 21:45 UTC",
-  "next_event_id": 10,
+  "updated_at": "2026-12-22 22:00 UTC",
+  "next_event_id": 11,
   "events": [
     {
       "ts": 1794546000,
@@ -190,9 +190,41 @@
       "pnl_pct": -4.05,
       "event_id": 9,
       "master_event_id": 352
+    },
+    {
+      "ts": 1797976800,
+      "time": "2026-12-22 22:00 UTC",
+      "strategy": "N-H3",
+      "symbol": "ETHUSDT",
+      "signal_no": 15,
+      "pos_id": "N-H3-015",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1549.63,
+      "sl": 1477.7365,
+      "tp": null,
+      "notional_usd": 862.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H3-015:open",
+      "event_id": 10,
+      "master_event_id": 395
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "N-H3",
+      "symbol": "ETHUSDT",
+      "signal_no": 15,
+      "pos_id": "N-H3-015",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1549.63,
+      "sl": 1477.736546,
+      "tp": null,
+      "notional_usd": 862.0
+    }
+  ],
   "strategy": "N-H3",
   "symbol": "ETHUSDT"
 }
