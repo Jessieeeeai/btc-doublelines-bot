@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-22 06:45 UTC",
-  "next_event_id": 91,
+  "updated_at": "2026-12-22 07:00 UTC",
+  "next_event_id": 92,
   "events": [
     {
       "ts": 1794542400,
@@ -1893,8 +1893,40 @@
       "pnl_pct": 7.85,
       "event_id": 90,
       "master_event_id": 383
+    },
+    {
+      "ts": 1797922800,
+      "time": "2026-12-22 07:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "XRPUSDT",
+      "signal_no": 46,
+      "pos_id": "N-H1-046",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.7384,
+      "sl": 0.75452629,
+      "tp": 0.70614742,
+      "notional_usd": 1832.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-046:open",
+      "event_id": 91,
+      "master_event_id": 384
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "N-H1",
+      "symbol": "XRPUSDT",
+      "signal_no": 46,
+      "pos_id": "N-H1-046",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.7384,
+      "sl": 0.7545262899999999,
+      "tp": 0.70614742,
+      "notional_usd": 1832.0
+    }
+  ],
   "strategy": "N-H1"
 }

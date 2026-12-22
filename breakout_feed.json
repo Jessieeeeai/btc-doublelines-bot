@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-22 06:45 UTC",
-  "next_event_id": 384,
+  "updated_at": "2026-12-22 07:00 UTC",
+  "next_event_id": 387,
   "events": [
     {
       "ts": 1794542400,
@@ -8702,9 +8702,99 @@
       "pnl_usd": 78.54,
       "pnl_pct": 7.85,
       "event_id": 383
+    },
+    {
+      "ts": 1797922800,
+      "time": "2026-12-22 07:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "XRPUSDT",
+      "signal_no": 46,
+      "pos_id": "N-H1-046",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.7384,
+      "sl": 0.75452629,
+      "tp": 0.70614742,
+      "notional_usd": 1832.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-046:open",
+      "event_id": 384
+    },
+    {
+      "ts": 1797922800,
+      "time": "2026-12-22 07:00 UTC",
+      "strategy": "N-H3",
+      "symbol": "XRPUSDT",
+      "signal_no": 14,
+      "pos_id": "N-H3-014",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.7384,
+      "sl": 0.75452629,
+      "tp": null,
+      "notional_usd": 1832.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H3-014:open",
+      "event_id": 385
+    },
+    {
+      "ts": 1797922800,
+      "time": "2026-12-22 07:00 UTC",
+      "strategy": "N-H4",
+      "symbol": "XRPUSDT",
+      "signal_no": 33,
+      "pos_id": "N-H4-033",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 0.7384,
+      "sl": 0.75452629,
+      "tp": null,
+      "notional_usd": 1832.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-033:open",
+      "event_id": 386
     }
   ],
   "open_positions": [
+    {
+      "strategy": "N-H1",
+      "symbol": "XRPUSDT",
+      "signal_no": 46,
+      "pos_id": "N-H1-046",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.7384,
+      "sl": 0.7545262899999999,
+      "tp": 0.70614742,
+      "notional_usd": 1832.0
+    },
+    {
+      "strategy": "N-H3",
+      "symbol": "XRPUSDT",
+      "signal_no": 14,
+      "pos_id": "N-H3-014",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.7384,
+      "sl": 0.7545262899999999,
+      "tp": null,
+      "notional_usd": 1832.0
+    },
+    {
+      "strategy": "N-H4",
+      "symbol": "XRPUSDT",
+      "signal_no": 33,
+      "pos_id": "N-H4-033",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.7384,
+      "sl": 0.7545262899999999,
+      "tp": null,
+      "notional_usd": 1832.0
+    },
     {
       "strategy": "N-H4",
       "symbol": "ADAUSDT",
@@ -8713,7 +8803,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.128,
-      "sl": 0.12841428571428573,
+      "sl": 0.12821428571428573,
       "tp": null,
       "notional_usd": 2287.0
     }
