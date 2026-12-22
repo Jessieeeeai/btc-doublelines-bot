@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-22 20:15 UTC",
-  "next_event_id": 388,
+  "updated_at": "2026-12-22 20:30 UTC",
+  "next_event_id": 391,
   "events": [
     {
       "ts": 1794542400,
@@ -8774,45 +8774,75 @@
       "risk_usd": 40.0,
       "dedup": "N-H4-032:stop:0.12791429",
       "event_id": 387
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1797971100,
+      "time": "2026-12-22 20:30 UTC",
       "strategy": "N-H1",
       "symbol": "XRPUSDT",
       "signal_no": 46,
       "pos_id": "N-H1-046",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.7384,
-      "sl": 0.7545262899999999,
+      "sl": 0.75452629,
       "tp": 0.70614742,
-      "notional_usd": 1832.0
+      "notional_usd": 1832.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-046:close",
+      "reason": "sl",
+      "exit_price": 0.75452629,
+      "pnl_usd": -41.05,
+      "pnl_pct": -4.1,
+      "event_id": 388
     },
     {
+      "ts": 1797971100,
+      "time": "2026-12-22 20:30 UTC",
       "strategy": "N-H3",
       "symbol": "XRPUSDT",
       "signal_no": 14,
       "pos_id": "N-H3-014",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.7384,
-      "sl": 0.7545262899999999,
+      "sl": 0.75452629,
       "tp": null,
-      "notional_usd": 1832.0
+      "notional_usd": 1832.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H3-014:close",
+      "reason": "sl",
+      "exit_price": 0.75452629,
+      "pnl_usd": -41.05,
+      "pnl_pct": -4.1,
+      "event_id": 389
     },
     {
+      "ts": 1797971100,
+      "time": "2026-12-22 20:30 UTC",
       "strategy": "N-H4",
       "symbol": "XRPUSDT",
       "signal_no": 33,
       "pos_id": "N-H4-033",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.7384,
-      "sl": 0.7545262899999999,
+      "sl": 0.75452629,
       "tp": null,
-      "notional_usd": 1832.0
-    },
+      "notional_usd": 1832.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-033:close",
+      "reason": "sl",
+      "exit_price": 0.75452629,
+      "pnl_usd": -41.05,
+      "pnl_pct": -4.1,
+      "event_id": 390
+    }
+  ],
+  "open_positions": [
     {
       "strategy": "N-H4",
       "symbol": "ADAUSDT",
