@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-22 05:30 UTC",
-  "next_event_id": 383,
+  "updated_at": "2026-12-22 05:45 UTC",
+  "next_event_id": 384,
   "events": [
     {
       "ts": 1794542400,
@@ -8680,33 +8680,31 @@
       "risk_usd": 40.0,
       "dedup": "N-H4-032:open",
       "event_id": 382
-    }
-  ],
-  "open_positions": [
-    {
-      "strategy": "AMD",
-      "symbol": "ETHUSDT",
-      "signal_no": 84,
-      "pos_id": "AMD-084",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 1486.76,
-      "sl": 1456.6828639999999,
-      "tp": null,
-      "notional_usd": 1977.0
     },
     {
+      "ts": 1797917400,
+      "time": "2026-12-22 05:45 UTC",
       "strategy": "N-H1",
       "symbol": "ADAUSDT",
       "signal_no": 45,
       "pos_id": "N-H1-045",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.128,
-      "sl": 0.13023906000000002,
-      "tp": 0.12352187999999997,
-      "notional_usd": 2287.0
-    },
+      "sl": 0.13023906,
+      "tp": 0.12352188,
+      "notional_usd": 2287.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-045:close",
+      "reason": "tp",
+      "exit_price": 0.12352188,
+      "pnl_usd": 78.54,
+      "pnl_pct": 7.85,
+      "event_id": 383
+    }
+  ],
+  "open_positions": [
     {
       "strategy": "N-H4",
       "symbol": "ADAUSDT",
@@ -8715,7 +8713,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.128,
-      "sl": 0.12911428571428574,
+      "sl": 0.12871428571428573,
       "tp": null,
       "notional_usd": 2287.0
     }

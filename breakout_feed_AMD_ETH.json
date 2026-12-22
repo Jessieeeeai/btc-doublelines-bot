@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-22 05:30 UTC",
+  "updated_at": "2026-12-22 05:45 UTC",
   "next_event_id": 27,
   "events": [
     {
@@ -722,20 +722,7 @@
       "master_event_id": 357
     }
   ],
-  "open_positions": [
-    {
-      "strategy": "AMD",
-      "symbol": "ETHUSDT",
-      "signal_no": 84,
-      "pos_id": "AMD-084",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 1486.76,
-      "sl": 1456.6828639999999,
-      "tp": null,
-      "notional_usd": 1977.0
-    }
-  ],
+  "open_positions": [],
   "strategy": "AMD",
   "symbol": "ETHUSDT"
 }
