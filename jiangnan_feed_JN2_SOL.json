@@ -106,22 +106,32 @@
       "risk_usd": 40.0,
       "dedup": "JN2-023:open",
       "master_event_id": 171
-    }
-  ],
-  "next_event_id": 6,
-  "open_positions": [
+    },
     {
+      "event_id": 6,
+      "ts": 1797977100,
+      "time": "2026-12-22 22:05 UTC",
       "strategy": "JN2",
       "symbol": "SOLUSDT",
       "signal_no": 23,
       "pos_id": "JN2-023",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 57.87,
       "sl": 61.588471,
       "tp": 46.714587,
-      "notional_usd": 623.0
+      "notional_usd": 623.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-023:close",
+      "reason": "sl",
+      "exit_price": 61.588471,
+      "pnl_usd": -40.56,
+      "pnl_pct": -4.06,
+      "master_event_id": 177
     }
   ],
-  "updated_at": "2026-12-22 22:00 UTC"
+  "next_event_id": 7,
+  "open_positions": [],
+  "updated_at": "2026-12-22 22:15 UTC"
 }
