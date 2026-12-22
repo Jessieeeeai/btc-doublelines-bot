@@ -3403,9 +3403,53 @@
       "notional_usd": 623.0,
       "risk_usd": 40.0,
       "dedup": "JN4-016:open"
+    },
+    {
+      "event_id": 174,
+      "ts": 1797974700,
+      "time": "2026-12-22 21:25 UTC",
+      "strategy": "JN1",
+      "symbol": "DOGEUSDT",
+      "signal_no": 22,
+      "pos_id": "JN1-022",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 0.04808,
+      "sl": 0.051175348,
+      "tp": null,
+      "notional_usd": 621.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-022:close",
+      "reason": "sl",
+      "exit_price": 0.051175348,
+      "pnl_usd": -40.57,
+      "pnl_pct": -4.06
+    },
+    {
+      "event_id": 175,
+      "ts": 1797974700,
+      "time": "2026-12-22 21:25 UTC",
+      "strategy": "JN2",
+      "symbol": "DOGEUSDT",
+      "signal_no": 22,
+      "pos_id": "JN2-022",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 0.04808,
+      "sl": 0.051175348,
+      "tp": 0.038793956,
+      "notional_usd": 621.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-022:close",
+      "reason": "sl",
+      "exit_price": 0.051175348,
+      "pnl_usd": -40.57,
+      "pnl_pct": -4.06
     }
   ],
-  "next_event_id": 174,
+  "next_event_id": 176,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -3454,31 +3498,7 @@
       "sl": 61.588471,
       "tp": 46.714587,
       "notional_usd": 623.0
-    },
-    {
-      "strategy": "JN1",
-      "symbol": "DOGEUSDT",
-      "signal_no": 22,
-      "pos_id": "JN1-022",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 0.04808,
-      "sl": 0.051175347999999996,
-      "tp": null,
-      "notional_usd": 621.0
-    },
-    {
-      "strategy": "JN2",
-      "symbol": "DOGEUSDT",
-      "signal_no": 22,
-      "pos_id": "JN2-022",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 0.04808,
-      "sl": 0.051175347999999996,
-      "tp": 0.038793956,
-      "notional_usd": 621.0
     }
   ],
-  "updated_at": "2026-12-22 21:15 UTC"
+  "updated_at": "2026-12-22 21:30 UTC"
 }
