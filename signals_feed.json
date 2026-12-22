@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22 04:45 UTC",
-  "next_event_id": 402,
+  "updated_at": "2026-12-22 05:00 UTC",
+  "next_event_id": 404,
   "events": [
     {
       "ts": 1782982800,
@@ -7595,6 +7595,40 @@
       "dollar_pl": -249.52,
       "dedup": "C-084:close",
       "event_id": 401
+    },
+    {
+      "ts": 1797915600,
+      "time": "2026-12-22 05:00 UTC",
+      "strategy": "A",
+      "signal_no": 89,
+      "pos_id": "A-089",
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 45600.9,
+      "sl": 46807.8,
+      "tp": 43187.1,
+      "size_mult": 1.0,
+      "r_dollar": 1206.9,
+      "notional_usd": 10000,
+      "dedup": "A-089:open",
+      "event_id": 402
+    },
+    {
+      "ts": 1797915600,
+      "time": "2026-12-22 05:00 UTC",
+      "strategy": "C",
+      "signal_no": 85,
+      "pos_id": "C-085",
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 45600.9,
+      "sl": 46807.8,
+      "tp": 35945.7,
+      "size_mult": 0.7,
+      "r_dollar": 1206.9,
+      "notional_usd": 10000,
+      "dedup": "C-085:open",
+      "event_id": 403
     }
   ],
   "open_positions": [
@@ -7608,6 +7642,20 @@
       "tp": 41664.3,
       "size_mult": 1.0,
       "r_dollar": 2244.9,
+      "stair_2r_locked": false,
+      "pyramid_entered": false,
+      "notional_usd": 10000
+    },
+    {
+      "strategy": "A",
+      "signal_no": 89,
+      "pos_id": "A-089",
+      "direction": "short",
+      "entry_price": 45600.9,
+      "sl": 46807.8,
+      "tp": 43187.1,
+      "size_mult": 1.0,
+      "r_dollar": 1206.9,
       "stair_2r_locked": false,
       "pyramid_entered": false,
       "notional_usd": 10000
@@ -7636,6 +7684,20 @@
       "tp": 28194.9,
       "size_mult": 0.7,
       "r_dollar": 2244.9,
+      "stair_2r_locked": false,
+      "pyramid_entered": false,
+      "notional_usd": 10000
+    },
+    {
+      "strategy": "C",
+      "signal_no": 85,
+      "pos_id": "C-085",
+      "direction": "short",
+      "entry_price": 45600.9,
+      "sl": 46807.8,
+      "tp": 35945.7,
+      "size_mult": 0.7,
+      "r_dollar": 1206.9,
       "stair_2r_locked": false,
       "pyramid_entered": false,
       "notional_usd": 10000
