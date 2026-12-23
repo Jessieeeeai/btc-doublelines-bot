@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-23 01:00 UTC",
-  "next_event_id": 35,
+  "updated_at": "2026-12-23 01:15 UTC",
+  "next_event_id": 36,
   "events": [
     {
       "ts": 1794546000,
@@ -705,6 +705,29 @@
       "dedup": "N-H3-017:open",
       "event_id": 34,
       "master_event_id": 405
+    },
+    {
+      "ts": 1797987900,
+      "time": "2026-12-23 01:15 UTC",
+      "strategy": "N-H3",
+      "symbol": "SOLUSDT",
+      "signal_no": 16,
+      "pos_id": "N-H3-016",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 61.16,
+      "sl": 59.224286,
+      "tp": null,
+      "notional_usd": 733.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H3-016:close",
+      "reason": "trail",
+      "exit_price": 59.224286,
+      "pnl_usd": -23.52,
+      "pnl_pct": -2.35,
+      "event_id": 35,
+      "master_event_id": 410
     }
   ],
   "open_positions": [
@@ -719,18 +742,6 @@
       "sl": 1502.9514285714283,
       "tp": null,
       "notional_usd": 862.0
-    },
-    {
-      "strategy": "N-H3",
-      "symbol": "SOLUSDT",
-      "signal_no": 16,
-      "pos_id": "N-H3-016",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 61.16,
-      "sl": 59.22428571428571,
-      "tp": null,
-      "notional_usd": 733.0
     },
     {
       "strategy": "N-H3",
