@@ -1,7 +1,7 @@
 {
   "started": true,
   "anchor_ts": 1787022000,
-  "last_bar_ts": 1798030800,
+  "last_bar_ts": 1798034400,
   "active": [],
   "forming": null,
   "position": {
@@ -14,9 +14,9 @@
     "L": 714.1,
     "neck_lo": 48027.5,
     "neck_hi": 48741.6,
-    "sl": 47716.25,
+    "sl": 47298.25,
     "tp": null,
-    "peak": 46645.1,
+    "peak": 46227.1,
     "trailed": true,
     "notional": 1787.0,
     "be_notified": true
