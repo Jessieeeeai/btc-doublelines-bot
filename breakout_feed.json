@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-23 02:00 UTC",
-  "next_event_id": 417,
+  "updated_at": "2026-12-23 02:15 UTC",
+  "next_event_id": 419,
   "events": [
     {
       "ts": 1794542400,
@@ -9344,6 +9344,50 @@
       "pnl_usd": -21.67,
       "pnl_pct": -2.17,
       "event_id": 416
+    },
+    {
+      "ts": 1797991500,
+      "time": "2026-12-23 02:15 UTC",
+      "strategy": "N-H3",
+      "symbol": "ETHUSDT",
+      "signal_no": 15,
+      "pos_id": "N-H3-015",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 1549.63,
+      "sl": 1502.9514,
+      "tp": null,
+      "notional_usd": 862.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H3-015:close",
+      "reason": "trail",
+      "exit_price": 1502.9514,
+      "pnl_usd": -26.36,
+      "pnl_pct": -2.64,
+      "event_id": 417
+    },
+    {
+      "ts": 1797991500,
+      "time": "2026-12-23 02:15 UTC",
+      "strategy": "N-H4",
+      "symbol": "ETHUSDT",
+      "signal_no": 35,
+      "pos_id": "N-H4-035",
+      "paper": true,
+      "action": "close",
+      "direction": "long",
+      "entry_price": 1549.63,
+      "sl": 1502.9514,
+      "tp": null,
+      "notional_usd": 862.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H4-035:close",
+      "reason": "trail",
+      "exit_price": 1502.9514,
+      "pnl_usd": -26.36,
+      "pnl_pct": -2.64,
+      "event_id": 418
     }
   ],
   "open_positions": [
@@ -9372,30 +9416,6 @@
       "notional_usd": 862.0
     },
     {
-      "strategy": "N-H3",
-      "symbol": "ETHUSDT",
-      "signal_no": 15,
-      "pos_id": "N-H3-015",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 1549.63,
-      "sl": 1502.9514285714283,
-      "tp": null,
-      "notional_usd": 862.0
-    },
-    {
-      "strategy": "N-H4",
-      "symbol": "ETHUSDT",
-      "signal_no": 35,
-      "pos_id": "N-H4-035",
-      "paper": true,
-      "direction": "long",
-      "entry_price": 1549.63,
-      "sl": 1502.9514285714283,
-      "tp": null,
-      "notional_usd": 862.0
-    },
-    {
       "strategy": "AMD",
       "symbol": "ETHUSDT",
       "signal_no": 86,
@@ -9403,7 +9423,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1546.29,
-      "sl": 1585.0953859999997,
+      "sl": 1554.0510772,
       "tp": null,
       "notional_usd": 1594.0
     },
