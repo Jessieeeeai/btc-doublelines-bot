@@ -2,44 +2,70 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1798011600,
-   "hour_done_ts": 1798005600,
+   "last_5m_ts": 1798012500,
+   "hour_done_ts": 1798009200,
    "pend": null,
    "pos": {}
   },
   "ETH": {
-   "last_5m_ts": 1798011600,
-   "hour_done_ts": 1798005600,
-   "pend": null,
+   "last_5m_ts": 1798012500,
+   "hour_done_ts": 1798009200,
+   "pend": {
+    "side": 1,
+    "sl": 1443.5668,
+    "x_ts": 1798156500,
+    "sma": 1460.328,
+    "k1": 1457.12,
+    "k2": 1444.0,
+    "eq": 1514.31,
+    "k3ext": 1502.41,
+    "lvl": 1522.75,
+    "run_ts": 1798002000,
+    "from_ts": 1798012800,
+    "btc": 1,
+    "horses": [
+     "JN1",
+     "JN2",
+     "JN3",
+     "JN4"
+    ],
+    "seqs": {
+     "JN1": 24,
+     "JN2": 24,
+     "JN3": 17,
+     "JN4": 17
+    },
+    "skipped0": {}
+   },
    "pos": {}
   },
   "SOL": {
-   "last_5m_ts": 1798011600,
-   "hour_done_ts": 1798005600,
+   "last_5m_ts": 1798012500,
+   "hour_done_ts": 1798009200,
    "pend": null,
    "pos": {}
   },
   "BNB": {
-   "last_5m_ts": 1798011600,
-   "hour_done_ts": 1798005600,
+   "last_5m_ts": 1798012500,
+   "hour_done_ts": 1798009200,
    "pend": null,
    "pos": {}
   },
   "XRP": {
-   "last_5m_ts": 1798011600,
-   "hour_done_ts": 1798005600,
+   "last_5m_ts": 1798012500,
+   "hour_done_ts": 1798009200,
    "pend": null,
    "pos": {}
   },
   "DOGE": {
-   "last_5m_ts": 1798011600,
-   "hour_done_ts": 1798005600,
+   "last_5m_ts": 1798012500,
+   "hour_done_ts": 1798009200,
    "pend": null,
    "pos": {}
   },
   "ADA": {
-   "last_5m_ts": 1798011600,
-   "hour_done_ts": 1798005600,
+   "last_5m_ts": 1798012500,
+   "hour_done_ts": 1798009200,
    "pend": null,
    "pos": {}
   }
@@ -1771,10 +1797,10 @@
   ]
  },
  "seq": {
-  "JN1": 23,
-  "JN2": 23,
-  "JN3": 16,
-  "JN4": 16
+  "JN1": 24,
+  "JN2": 24,
+  "JN3": 17,
+  "JN4": 17
  },
- "n_sig": 62
+ "n_sig": 63
 }
