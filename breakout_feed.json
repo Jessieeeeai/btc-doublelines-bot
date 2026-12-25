@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-25 15:45 UTC",
+  "updated_at": "2026-12-25 16:00 UTC",
   "next_event_id": 420,
   "events": [
     {
@@ -9448,6 +9448,18 @@
       "sl": 57.82264800000001,
       "tp": 67.83470399999997,
       "notional_usd": 733.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "SOLUSDT",
+      "signal_no": 90,
+      "pos_id": "AMD-090",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 60.95,
+      "sl": 62.668794999999996,
+      "tp": null,
+      "notional_usd": 1418.0
     },
     {
       "strategy": "N-H1",
