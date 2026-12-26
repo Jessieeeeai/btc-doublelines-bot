@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-26 11:15 UTC",
-  "next_event_id": 19,
+  "updated_at": "2026-12-26 11:30 UTC",
+  "next_event_id": 20,
   "events": [
     {
       "ts": 1795826700,
@@ -363,9 +363,40 @@
       "pnl_usd": 38.15,
       "pnl_pct": 7.63,
       "event_id": 18
+    },
+    {
+      "ts": 1798283700,
+      "time": "2026-12-26 11:30 UTC",
+      "strategy": "N-G2",
+      "symbol": "ETHUSDT",
+      "signal_no": 113,
+      "pos_id": "N-G2-113",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1572.266,
+      "sl": 1553.296,
+      "tp": 1610.206,
+      "notional_usd": 1658,
+      "risk_usd": 20.0,
+      "dedup": "N-G2-113:open",
+      "event_id": 19
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "N-G2",
+      "symbol": "ETHUSDT",
+      "signal_no": 113,
+      "pos_id": "N-G2-113",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1572.266,
+      "sl": 1553.296,
+      "tp": 1610.206,
+      "notional_usd": 1658
+    }
+  ],
   "strategy": "N-G2",
   "symbol": "ETHUSDT"
 }
