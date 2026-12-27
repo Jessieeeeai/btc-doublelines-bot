@@ -3767,9 +3767,27 @@
       "notional_usd": 2032.0,
       "risk_usd": 40.0,
       "dedup": "JN2-026:open"
+    },
+    {
+      "event_id": 192,
+      "ts": 1798394400,
+      "time": "2026-12-27 18:00 UTC",
+      "strategy": "JN1",
+      "symbol": "ETHUSDT",
+      "signal_no": 25,
+      "pos_id": "JN1-025",
+      "paper": true,
+      "action": "move_stop",
+      "direction": "long",
+      "entry_price": 1579.8,
+      "sl": 1588.1449,
+      "tp": null,
+      "notional_usd": 2100.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-025:stop:1588.1449"
     }
   ],
-  "next_event_id": 192,
+  "next_event_id": 193,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -3779,7 +3797,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 1579.8,
-      "sl": 1549.714946,
+      "sl": 1588.1449460000001,
       "tp": null,
       "notional_usd": 2100.0
     },
@@ -3820,5 +3838,5 @@
       "notional_usd": 2032.0
     }
   ],
-  "updated_at": "2026-12-27 18:00 UTC"
+  "updated_at": "2026-12-27 18:15 UTC"
 }
