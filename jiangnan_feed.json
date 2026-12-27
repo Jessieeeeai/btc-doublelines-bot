@@ -3695,9 +3695,45 @@
       "exit_price": 1560.24,
       "pnl_usd": 14.9,
       "pnl_pct": 1.49
+    },
+    {
+      "event_id": 188,
+      "ts": 1798336800,
+      "time": "2026-12-27 02:00 UTC",
+      "strategy": "JN1",
+      "symbol": "ETHUSDT",
+      "signal_no": 25,
+      "pos_id": "JN1-025",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1579.8,
+      "sl": 1549.7149,
+      "tp": null,
+      "notional_usd": 2100.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-025:open"
+    },
+    {
+      "event_id": 189,
+      "ts": 1798336800,
+      "time": "2026-12-27 02:00 UTC",
+      "strategy": "JN2",
+      "symbol": "ETHUSDT",
+      "signal_no": 25,
+      "pos_id": "JN2-025",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 1579.8,
+      "sl": 1549.7149,
+      "tp": 1670.0552,
+      "notional_usd": 2100.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-025:open"
     }
   ],
-  "next_event_id": 188,
+  "next_event_id": 190,
   "open_positions": [],
-  "updated_at": "2026-12-27 01:55 UTC"
+  "updated_at": "2026-12-27 02:00 UTC"
 }
