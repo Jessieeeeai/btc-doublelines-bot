@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-27 19:45 UTC",
+  "updated_at": "2026-12-27 20:00 UTC",
   "next_event_id": 427,
   "events": [
     {
@@ -9565,6 +9565,18 @@
   "open_positions": [
     {
       "strategy": "AMD",
+      "symbol": "BTCUSDT",
+      "signal_no": 97,
+      "pos_id": "AMD-097",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 50175.6,
+      "sl": 50455.132,
+      "tp": null,
+      "notional_usd": 7180.0
+    },
+    {
+      "strategy": "AMD",
       "symbol": "SOLUSDT",
       "signal_no": 90,
       "pos_id": "AMD-090",
@@ -9586,6 +9598,18 @@
       "sl": 61.34839899999999,
       "tp": 57.09320200000001,
       "notional_usd": 1690.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "BNBUSDT",
+      "signal_no": 98,
+      "pos_id": "AMD-098",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 471.52,
+      "sl": 472.93183700000003,
+      "tp": null,
+      "notional_usd": 13359.0
     },
     {
       "strategy": "AMD",
@@ -9622,6 +9646,18 @@
       "sl": 0.12406277,
       "tp": null,
       "notional_usd": 2163.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "HYPEUSDT",
+      "signal_no": 99,
+      "pos_id": "AMD-099",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 70.308,
+      "sl": 70.67819709999999,
+      "tp": null,
+      "notional_usd": 7597.0
     }
   ]
 }
