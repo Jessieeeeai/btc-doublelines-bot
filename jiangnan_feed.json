@@ -3734,6 +3734,31 @@
     }
   ],
   "next_event_id": 190,
-  "open_positions": [],
-  "updated_at": "2026-12-27 02:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN1",
+      "symbol": "ETHUSDT",
+      "signal_no": 25,
+      "pos_id": "JN1-025",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1579.8,
+      "sl": 1549.714946,
+      "tp": null,
+      "notional_usd": 2100.0
+    },
+    {
+      "strategy": "JN2",
+      "symbol": "ETHUSDT",
+      "signal_no": 25,
+      "pos_id": "JN2-025",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 1579.8,
+      "sl": 1549.714946,
+      "tp": 1670.0552,
+      "notional_usd": 2100.0
+    }
+  ],
+  "updated_at": "2026-12-27 02:15 UTC"
 }
