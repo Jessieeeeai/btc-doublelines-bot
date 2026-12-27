@@ -3731,9 +3731,45 @@
       "notional_usd": 2100.0,
       "risk_usd": 40.0,
       "dedup": "JN2-025:open"
+    },
+    {
+      "event_id": 190,
+      "ts": 1798344000,
+      "time": "2026-12-27 04:00 UTC",
+      "strategy": "JN1",
+      "symbol": "BNBUSDT",
+      "signal_no": 26,
+      "pos_id": "JN1-026",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 467.23,
+      "sl": 458.03255,
+      "tp": null,
+      "notional_usd": 2032.0,
+      "risk_usd": 40.0,
+      "dedup": "JN1-026:open"
+    },
+    {
+      "event_id": 191,
+      "ts": 1798344000,
+      "time": "2026-12-27 04:00 UTC",
+      "strategy": "JN2",
+      "symbol": "BNBUSDT",
+      "signal_no": 26,
+      "pos_id": "JN2-026",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 467.23,
+      "sl": 458.03255,
+      "tp": 494.82235,
+      "notional_usd": 2032.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-026:open"
     }
   ],
-  "next_event_id": 190,
+  "next_event_id": 192,
   "open_positions": [
     {
       "strategy": "JN1",
@@ -3760,5 +3796,5 @@
       "notional_usd": 2100.0
     }
   ],
-  "updated_at": "2026-12-27 03:45 UTC"
+  "updated_at": "2026-12-27 04:00 UTC"
 }
