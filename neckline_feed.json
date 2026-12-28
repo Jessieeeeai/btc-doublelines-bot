@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-28 10:45 UTC",
+  "updated_at": "2026-12-28 11:00 UTC",
   "next_event_id": 2396,
   "events": [
     {
@@ -20246,7 +20246,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 48246.23,
-      "sl": 47928.68,
+      "sl": 48025.65,
       "tp": null,
       "L": 211.7,
       "neck_lo": 47981.6,
@@ -20274,7 +20274,7 @@
       "paper": true,
       "direction": "long",
       "entry_price": 48246.23,
-      "sl": 47928.68,
+      "sl": 48025.65,
       "tp": null,
       "L": 211.7,
       "neck_lo": 47981.6,
