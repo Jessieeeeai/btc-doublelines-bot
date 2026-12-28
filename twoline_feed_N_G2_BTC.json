@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-28 23:30 UTC",
-  "next_event_id": 36,
+  "updated_at": "2026-12-28 23:45 UTC",
+  "next_event_id": 37,
   "events": [
     {
       "ts": 1795836900,
@@ -701,22 +701,31 @@
       "risk_usd": 20.0,
       "dedup": "N-G2-119:open",
       "event_id": 35
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1798500600,
+      "time": "2026-12-28 23:45 UTC",
       "strategy": "N-G2",
       "symbol": "BTCUSDT",
       "signal_no": 119,
       "pos_id": "N-G2-119",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 48562.4,
       "sl": 48340.4,
       "tp": 49006.4,
-      "notional_usd": 4375
+      "notional_usd": 4375,
+      "risk_usd": 20.0,
+      "dedup": "N-G2-119:close",
+      "reason": "tp",
+      "exit_price": 49006.4,
+      "pnl_usd": 38.09,
+      "pnl_pct": 7.62,
+      "event_id": 36
     }
   ],
+  "open_positions": [],
   "strategy": "N-G2",
   "symbol": "BTCUSDT"
 }
