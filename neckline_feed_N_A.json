@@ -2,8 +2,8 @@
   "schema": 1,
   "paper": true,
   "strategy": "N-A",
-  "next_event_id": 909,
-  "updated_at": "2026-12-28 12:45 UTC",
+  "next_event_id": 910,
+  "updated_at": "2026-12-28 13:00 UTC",
   "events": [
     {
       "ts": 1787040000,
@@ -15803,22 +15803,30 @@
       "dedup": "N-A-294:open",
       "event_id": 908,
       "master_event_id": 2393
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1798459200,
+      "time": "2026-12-28 13:00 UTC",
       "strategy": "N-A",
       "signal_no": 294,
       "pos_id": "N-A-294",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 48246.23,
-      "sl": 48122.55,
+      "sl": null,
       "tp": null,
       "L": 211.7,
       "neck_lo": 47981.6,
       "neck_hi": 48193.3,
-      "notional_usd": 6077.0
+      "notional_usd": 6077.0,
+      "reason": "trail",
+      "exit_price": 48122.55,
+      "pnl_usd": -15.58,
+      "dedup": "N-A-294:close",
+      "event_id": 909,
+      "master_event_id": 2396
     }
-  ]
+  ],
+  "open_positions": []
 }
