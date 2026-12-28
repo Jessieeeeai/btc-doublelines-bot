@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1798443600,
-   "hour_done_ts": 1798437600,
+   "last_5m_ts": 1798444500,
+   "hour_done_ts": 1798441200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -53,14 +53,14 @@
      "side": 1,
      "lo": 48610.8,
      "hi": 50440.0,
-     "ext": 48400.0,
+     "ext": 47650.0,
      "i_ts": 1798416000
     }
    }
   },
   "ETH": {
-   "last_5m_ts": 1798443600,
-   "hour_done_ts": 1798437600,
+   "last_5m_ts": 1798444500,
+   "hour_done_ts": 1798441200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -106,12 +106,18 @@
    "pend5": null,
    "amd": {
     "next_ts": 1798416000,
-    "setup": null
+    "setup": {
+     "side": 1,
+     "lo": 1550.18,
+     "hi": 1618.23,
+     "ext": 1520.7,
+     "i_ts": 1798430400
+    }
    }
   },
   "SOL": {
-   "last_5m_ts": 1798443600,
-   "hour_done_ts": 1798437600,
+   "last_5m_ts": 1798444500,
+   "hour_done_ts": 1798441200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -163,19 +169,25 @@
      "n": 1690.0,
      "ts": 1798257600,
      "x_ts": 1798516800,
-     "pk": 58.03,
+     "pk": 58.0,
      "ch": null
     }
    },
    "pend5": null,
    "amd": {
     "next_ts": 1798430400,
-    "setup": null
+    "setup": {
+     "side": 1,
+     "lo": 58.94,
+     "hi": 61.32,
+     "ext": 58.0,
+     "i_ts": 1798430400
+    }
    }
   },
   "BNB": {
-   "last_5m_ts": 1798443600,
-   "hour_done_ts": 1798437600,
+   "last_5m_ts": 1798444500,
+   "hour_done_ts": 1798441200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -221,12 +233,18 @@
    "pend5": null,
    "amd": {
     "next_ts": 1798401600,
-    "setup": null
+    "setup": {
+     "side": 1,
+     "lo": 458.17,
+     "hi": 472.79,
+     "ext": 451.22,
+     "i_ts": 1798430400
+    }
    }
   },
   "XRP": {
-   "last_5m_ts": 1798443600,
-   "hour_done_ts": 1798437600,
+   "last_5m_ts": 1798444500,
+   "hour_done_ts": 1798441200,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -236,14 +254,14 @@
      "side": 1,
      "lo": 0.7925,
      "hi": 0.8239,
-     "ext": 0.7781,
+     "ext": 0.7632,
      "i_ts": 1798401600
     }
    }
   },
   "DOGE": {
-   "last_5m_ts": 1798443600,
-   "hour_done_ts": 1798437600,
+   "last_5m_ts": 1798444500,
+   "hour_done_ts": 1798441200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -282,12 +300,18 @@
    "pend5": null,
    "amd": {
     "next_ts": 1798430400,
-    "setup": null
+    "setup": {
+     "side": 1,
+     "lo": 0.04738,
+     "hi": 0.04953,
+     "ext": 0.04666,
+     "i_ts": 1798430400
+    }
    }
   },
   "ADA": {
-   "last_5m_ts": 1798443600,
-   "hour_done_ts": 1798437600,
+   "last_5m_ts": 1798444500,
+   "hour_done_ts": 1798441200,
    "pend": null,
    "pos": {},
    "pend5": null,
@@ -297,14 +321,14 @@
      "side": 1,
      "lo": 0.1241,
      "hi": 0.1312,
-     "ext": 0.1222,
+     "ext": 0.1214,
      "i_ts": 1798401600
     }
    }
   },
   "HYPE": {
-   "last_5m_ts": 1798443600,
-   "hour_done_ts": 1798437600,
+   "last_5m_ts": 1798444500,
+   "hour_done_ts": 1798441200,
    "pend": null,
    "pos": {
     "AMD": {
@@ -350,7 +374,13 @@
    "pend5": null,
    "amd": {
     "next_ts": 1798401600,
-    "setup": null
+    "setup": {
+     "side": 1,
+     "lo": 68.5,
+     "hi": 70.657,
+     "ext": 67.18,
+     "i_ts": 1798430400
+    }
    }
   }
  },
