@@ -3851,22 +3851,31 @@
       "exit_price": 458.03255,
       "pnl_usd": -41.43,
       "pnl_pct": -4.14
-    }
-  ],
-  "next_event_id": 196,
-  "open_positions": [
+    },
     {
+      "event_id": 196,
+      "ts": 1798440000,
+      "time": "2026-12-28 06:40 UTC",
       "strategy": "JN2",
       "symbol": "ETHUSDT",
       "signal_no": 25,
       "pos_id": "JN2-025",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 1579.8,
-      "sl": 1549.714946,
+      "sl": 1549.7149,
       "tp": 1670.0552,
-      "notional_usd": 2100.0
+      "notional_usd": 2100.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-025:close",
+      "reason": "sl",
+      "exit_price": 1549.7149,
+      "pnl_usd": -41.58,
+      "pnl_pct": -4.16
     }
   ],
-  "updated_at": "2026-12-28 06:30 UTC"
+  "next_event_id": 197,
+  "open_positions": [],
+  "updated_at": "2026-12-28 06:45 UTC"
 }
