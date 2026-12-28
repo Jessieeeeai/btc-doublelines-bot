@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-27 23:55 UTC",
+  "updated_at": "2026-12-28 00:00 UTC",
   "next_event_id": 427,
   "events": [
     {
@@ -9574,6 +9574,18 @@
       "sl": 50231.5064,
       "tp": null,
       "notional_usd": 7180.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "ETHUSDT",
+      "signal_no": 100,
+      "pos_id": "AMD-100",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 1577.99,
+      "sl": 1618.715469,
+      "tp": null,
+      "notional_usd": 1550.0
     },
     {
       "strategy": "AMD",
