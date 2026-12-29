@@ -129,9 +129,28 @@
       "pnl_usd": 69.74,
       "pnl_pct": 6.97,
       "master_event_id": 159
+    },
+    {
+      "event_id": 7,
+      "ts": 1798516800,
+      "time": "2026-12-29 04:00 UTC",
+      "strategy": "JN2",
+      "symbol": "BTCUSDT",
+      "signal_no": 27,
+      "pos_id": "JN2-027",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 49125.8,
+      "sl": 47635.705,
+      "tp": 53596.085,
+      "notional_usd": 1319.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-027:open",
+      "master_event_id": 198
     }
   ],
-  "next_event_id": 7,
+  "next_event_id": 8,
   "open_positions": [],
-  "updated_at": "2026-12-29 03:45 UTC"
+  "updated_at": "2026-12-29 04:00 UTC"
 }
