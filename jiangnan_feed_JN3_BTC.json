@@ -147,6 +147,19 @@
     }
   ],
   "next_event_id": 8,
-  "open_positions": [],
-  "updated_at": "2026-12-29 04:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN3",
+      "symbol": "BTCUSDT",
+      "signal_no": 18,
+      "pos_id": "JN3-018",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 49125.8,
+      "sl": 47635.705,
+      "tp": null,
+      "notional_usd": 1319.0
+    }
+  ],
+  "updated_at": "2026-12-29 04:15 UTC"
 }

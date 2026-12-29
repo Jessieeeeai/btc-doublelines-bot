@@ -128,6 +128,19 @@
     }
   ],
   "next_event_id": 7,
-  "open_positions": [],
-  "updated_at": "2026-12-29 04:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN3",
+      "symbol": "SOLUSDT",
+      "signal_no": 20,
+      "pos_id": "JN3-020",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 60.26,
+      "sl": 57.982600000000005,
+      "tp": null,
+      "notional_usd": 1058.0
+    }
+  ],
+  "updated_at": "2026-12-29 04:15 UTC"
 }
