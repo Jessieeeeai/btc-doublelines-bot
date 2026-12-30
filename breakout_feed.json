@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-30 19:45 UTC",
+  "updated_at": "2026-12-30 20:00 UTC",
   "next_event_id": 428,
   "events": [
     {
@@ -9632,6 +9632,18 @@
       "sl": 471.8023674,
       "tp": null,
       "notional_usd": 13359.0
+    },
+    {
+      "strategy": "AMD",
+      "symbol": "XRPUSDT",
+      "signal_no": 106,
+      "pos_id": "AMD-106",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.7445,
+      "sl": 0.73857836,
+      "tp": null,
+      "notional_usd": 5029.0
     },
     {
       "strategy": "AMD",
