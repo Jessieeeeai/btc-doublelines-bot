@@ -2,8 +2,8 @@
   "schema": 1,
   "paper": true,
   "strategy": "N-D",
-  "next_event_id": 1123,
-  "updated_at": "2026-12-30 14:45 UTC",
+  "next_event_id": 1124,
+  "updated_at": "2026-12-30 15:00 UTC",
   "events": [
     {
       "ts": 1787040000,
@@ -20461,22 +20461,30 @@
       "dedup": "N-D-380:open",
       "event_id": 1122,
       "master_event_id": 2446
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1798639200,
+      "time": "2026-12-30 15:00 UTC",
       "strategy": "N-D",
       "signal_no": 380,
       "pos_id": "N-D-380",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 48616.12,
-      "sl": 48757.55,
+      "sl": null,
       "tp": null,
       "L": 158.3,
       "neck_lo": 48655.7,
       "neck_hi": 48814.0,
-      "notional_usd": 8190.0
+      "notional_usd": 8190.0,
+      "reason": "trail",
+      "exit_price": 48757.55,
+      "pnl_usd": -23.83,
+      "dedup": "N-D-380:close",
+      "event_id": 1123,
+      "master_event_id": 2449
     }
-  ]
+  ],
+  "open_positions": []
 }
