@@ -129,9 +129,28 @@
       "pnl_usd": -40.57,
       "pnl_pct": -4.06,
       "master_event_id": 175
+    },
+    {
+      "event_id": 7,
+      "ts": 1798686000,
+      "time": "2026-12-31 03:00 UTC",
+      "strategy": "JN2",
+      "symbol": "DOGEUSDT",
+      "signal_no": 31,
+      "pos_id": "JN2-031",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 0.0479,
+      "sl": 0.045316401,
+      "tp": 0.055650797,
+      "notional_usd": 742.0,
+      "risk_usd": 40.0,
+      "dedup": "JN2-031:open",
+      "master_event_id": 230
     }
   ],
-  "next_event_id": 7,
+  "next_event_id": 8,
   "open_positions": [],
-  "updated_at": "2026-12-31 02:58 UTC"
+  "updated_at": "2026-12-31 03:00 UTC"
 }
