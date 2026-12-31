@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-31 15:45 UTC",
+  "updated_at": "2026-12-31 16:00 UTC",
   "next_event_id": 36,
   "events": [
     {
@@ -1003,7 +1003,20 @@
       "master_event_id": 315
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "AMD",
+      "symbol": "ADAUSDT",
+      "signal_no": 110,
+      "pos_id": "AMD-110",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 0.1261,
+      "sl": 0.13163948,
+      "tp": null,
+      "notional_usd": 911.0
+    }
+  ],
   "strategy": "AMD",
   "symbol": "ADAUSDT"
 }
