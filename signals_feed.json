@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31 00:30 UTC",
-  "next_event_id": 416,
+  "updated_at": "2026-12-31 00:45 UTC",
+  "next_event_id": 417,
   "events": [
     {
       "ts": 1782982800,
@@ -7865,22 +7865,28 @@
       "notional_usd": 10000,
       "dedup": "A-092:open",
       "event_id": 415
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1798675200,
+      "time": "2026-12-31 00:45 UTC",
       "strategy": "A",
       "signal_no": 92,
       "pos_id": "A-092",
+      "action": "close",
       "direction": "long",
       "entry_price": 48578.9,
       "sl": 47383.88,
       "tp": 50968.94,
       "size_mult": 1.0,
       "r_dollar": 1195.02,
-      "stair_2r_locked": false,
-      "pyramid_entered": false,
-      "notional_usd": 10000
+      "notional_usd": 10000,
+      "reason": "tp",
+      "exit_price": 50968.94,
+      "result_r": 2.0,
+      "dollar_pl": 491.99,
+      "dedup": "A-092:close",
+      "event_id": 416
     }
-  ]
+  ],
+  "open_positions": []
 }
