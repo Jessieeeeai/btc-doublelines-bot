@@ -129,9 +129,28 @@
       "pnl_usd": 21.56,
       "pnl_pct": 2.16,
       "master_event_id": 216
+    },
+    {
+      "event_id": 7,
+      "ts": 1798689600,
+      "time": "2026-12-31 04:00 UTC",
+      "strategy": "JN4",
+      "symbol": "BTCUSDT",
+      "signal_no": 23,
+      "pos_id": "JN4-023",
+      "paper": true,
+      "action": "open_long",
+      "direction": "long",
+      "entry_price": 51105.8,
+      "sl": 47646.002,
+      "tp": 61485.194,
+      "notional_usd": 591.0,
+      "risk_usd": 40.0,
+      "dedup": "JN4-023:open",
+      "master_event_id": 236
     }
   ],
-  "next_event_id": 7,
+  "next_event_id": 8,
   "open_positions": [],
-  "updated_at": "2026-12-31 03:45 UTC"
+  "updated_at": "2026-12-31 04:00 UTC"
 }
