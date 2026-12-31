@@ -67,6 +67,19 @@
     }
   ],
   "next_event_id": 4,
-  "open_positions": [],
-  "updated_at": "2026-12-31 03:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN3",
+      "symbol": "DOGEUSDT",
+      "signal_no": 22,
+      "pos_id": "JN3-022",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 0.0479,
+      "sl": 0.045316401000000006,
+      "tp": null,
+      "notional_usd": 742.0
+    }
+  ],
+  "updated_at": "2026-12-31 03:15 UTC"
 }
