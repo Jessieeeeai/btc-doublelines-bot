@@ -151,6 +151,19 @@
     }
   ],
   "next_event_id": 8,
-  "open_positions": [],
-  "updated_at": "2026-12-31 04:00 UTC"
+  "open_positions": [
+    {
+      "strategy": "JN4",
+      "symbol": "BTCUSDT",
+      "signal_no": 23,
+      "pos_id": "JN4-023",
+      "paper": true,
+      "direction": "long",
+      "entry_price": 51105.8,
+      "sl": 47646.001910000006,
+      "tp": 61485.194,
+      "notional_usd": 591.0
+    }
+  ],
+  "updated_at": "2026-12-31 04:15 UTC"
 }
