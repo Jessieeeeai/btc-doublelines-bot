@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2026-12-31 00:30 UTC",
+  "updated_at": "2026-12-31 00:45 UTC",
   "next_event_id": 428,
   "events": [
     {
@@ -9585,18 +9585,6 @@
     }
   ],
   "open_positions": [
-    {
-      "strategy": "AMD",
-      "symbol": "SOLUSDT",
-      "signal_no": 90,
-      "pos_id": "AMD-090",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 60.95,
-      "sl": 61.293759,
-      "tp": null,
-      "notional_usd": 1418.0
-    },
     {
       "strategy": "AMD",
       "symbol": "BNBUSDT",
