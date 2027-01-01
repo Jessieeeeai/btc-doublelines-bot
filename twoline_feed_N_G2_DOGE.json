@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2027-01-01 09:45 UTC",
-  "next_event_id": 48,
+  "updated_at": "2027-01-01 10:00 UTC",
+  "next_event_id": 49,
   "events": [
     {
       "ts": 1795838100,
@@ -941,22 +941,31 @@
       "risk_usd": 20.0,
       "dedup": "N-G2-124:open",
       "event_id": 47
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1798796700,
+      "time": "2027-01-01 10:00 UTC",
       "strategy": "N-G2",
       "symbol": "DOGEUSDT",
       "signal_no": 124,
       "pos_id": "N-G2-124",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 0.04612,
       "sl": 0.04655,
       "tp": 0.04526,
-      "notional_usd": 2145
+      "notional_usd": 2145,
+      "risk_usd": 20.0,
+      "dedup": "N-G2-124:close",
+      "reason": "sl",
+      "exit_price": 0.04655,
+      "pnl_usd": -21.09,
+      "pnl_pct": -4.22,
+      "event_id": 48
     }
   ],
+  "open_positions": [],
   "strategy": "N-G2",
   "symbol": "DOGEUSDT"
 }
