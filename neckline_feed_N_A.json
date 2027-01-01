@@ -2,8 +2,8 @@
   "schema": 1,
   "paper": true,
   "strategy": "N-A",
-  "next_event_id": 937,
-  "updated_at": "2027-01-01 04:45 UTC",
+  "next_event_id": 938,
+  "updated_at": "2027-01-01 05:00 UTC",
   "events": [
     {
       "ts": 1787040000,
@@ -16399,7 +16399,42 @@
       "dedup": "N-A-305:close",
       "event_id": 936,
       "master_event_id": 2473
+    },
+    {
+      "ts": 1798776000,
+      "time": "2027-01-01 05:00 UTC",
+      "strategy": "N-A",
+      "signal_no": 306,
+      "pos_id": "N-A-306",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 49177.53,
+      "sl": 49342.38,
+      "tp": null,
+      "L": 109.9,
+      "neck_lo": 49205.0,
+      "neck_hi": 49314.9,
+      "notional_usd": 11933.0,
+      "dedup": "N-A-306:open",
+      "event_id": 937,
+      "master_event_id": 2475
     }
   ],
-  "open_positions": []
+  "open_positions": [
+    {
+      "strategy": "N-A",
+      "signal_no": 306,
+      "pos_id": "N-A-306",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 49177.53,
+      "sl": 49342.38,
+      "tp": null,
+      "L": 109.9,
+      "neck_lo": 49205.0,
+      "neck_hi": 49314.9,
+      "notional_usd": 11933.0
+    }
+  ]
 }
