@@ -148,22 +148,32 @@
       "risk_usd": 40.0,
       "dedup": "JN4-023:open",
       "master_event_id": 236
-    }
-  ],
-  "next_event_id": 8,
-  "open_positions": [
+    },
     {
+      "event_id": 8,
+      "ts": 1798839600,
+      "time": "2027-01-01 21:40 UTC",
       "strategy": "JN4",
       "symbol": "BTCUSDT",
       "signal_no": 23,
       "pos_id": "JN4-023",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 51105.8,
-      "sl": 47646.001910000006,
+      "sl": 47646.002,
       "tp": 61485.194,
-      "notional_usd": 591.0
+      "notional_usd": 591.0,
+      "risk_usd": 40.0,
+      "dedup": "JN4-023:close",
+      "reason": "sl",
+      "exit_price": 47646.002,
+      "pnl_usd": -40.55,
+      "pnl_pct": -4.05,
+      "master_event_id": 244
     }
   ],
-  "updated_at": "2027-01-01 21:30 UTC"
+  "next_event_id": 9,
+  "open_positions": [],
+  "updated_at": "2027-01-01 21:45 UTC"
 }
