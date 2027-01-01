@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2027-01-01 22:45 UTC",
-  "next_event_id": 9,
+  "updated_at": "2027-01-01 23:00 UTC",
+  "next_event_id": 10,
   "events": [
     {
       "ts": 1794672000,
@@ -171,9 +171,41 @@
       "pnl_pct": 2.98,
       "event_id": 8,
       "master_event_id": 420
+    },
+    {
+      "ts": 1798844400,
+      "time": "2027-01-01 23:00 UTC",
+      "strategy": "N-H1",
+      "symbol": "BTCUSDT",
+      "signal_no": 57,
+      "pos_id": "N-H1-057",
+      "paper": true,
+      "action": "open_short",
+      "direction": "short",
+      "entry_price": 47552.3,
+      "sl": 48851.851,
+      "tp": 44953.198,
+      "notional_usd": 1464.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-057:open",
+      "event_id": 9,
+      "master_event_id": 442
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "strategy": "N-H1",
+      "symbol": "BTCUSDT",
+      "signal_no": 57,
+      "pos_id": "N-H1-057",
+      "paper": true,
+      "direction": "short",
+      "entry_price": 47552.3,
+      "sl": 48851.85116,
+      "tp": 44953.19768000001,
+      "notional_usd": 1464.0
+    }
+  ],
   "strategy": "N-H1",
   "symbol": "BTCUSDT"
 }
