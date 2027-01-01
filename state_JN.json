@@ -2,8 +2,8 @@
  "started": true,
  "syms": {
   "BTC": {
-   "last_5m_ts": 1798782000,
-   "hour_done_ts": 1798776000,
+   "last_5m_ts": 1798782900,
+   "hour_done_ts": 1798779600,
    "pend": null,
    "pos": {
     "JN1": {
@@ -69,32 +69,53 @@
    }
   },
   "ETH": {
-   "last_5m_ts": 1798782000,
-   "hour_done_ts": 1798776000,
+   "last_5m_ts": 1798782900,
+   "hour_done_ts": 1798779600,
    "pend": null,
    "pos": {}
   },
   "SOL": {
-   "last_5m_ts": 1798782000,
-   "hour_done_ts": 1798776000,
+   "last_5m_ts": 1798782900,
+   "hour_done_ts": 1798779600,
    "pend": null,
    "pos": {}
   },
   "BNB": {
-   "last_5m_ts": 1798782000,
-   "hour_done_ts": 1798776000,
-   "pend": null,
+   "last_5m_ts": 1798782900,
+   "hour_done_ts": 1798779600,
+   "pend": {
+    "side": -1,
+    "sl": 478.86361600000004,
+    "x_ts": 1798934100,
+    "sma": 452.1285000000001,
+    "k1": 465.58,
+    "k2": 478.72,
+    "eq": 468.725,
+    "k3ext": 465.9,
+    "lvl": 462.15,
+    "run_ts": 1798768800,
+    "from_ts": 1798783200,
+    "btc": 1,
+    "horses": [],
+    "seqs": {},
+    "skipped0": {
+     "JN1": "逆日线20均",
+     "JN2": "逆日线20均",
+     "JN3": "逆日线20均",
+     "JN4": "逆日线20均"
+    }
+   },
    "pos": {}
   },
   "XRP": {
-   "last_5m_ts": 1798782000,
-   "hour_done_ts": 1798776000,
+   "last_5m_ts": 1798782900,
+   "hour_done_ts": 1798779600,
    "pend": null,
    "pos": {}
   },
   "DOGE": {
-   "last_5m_ts": 1798782000,
-   "hour_done_ts": 1798776000,
+   "last_5m_ts": 1798782900,
+   "hour_done_ts": 1798779600,
    "pend": null,
    "pos": {
     "JN1": {
@@ -160,8 +181,8 @@
    }
   },
   "ADA": {
-   "last_5m_ts": 1798782000,
-   "hour_done_ts": 1798776000,
+   "last_5m_ts": 1798782900,
+   "hour_done_ts": 1798779600,
    "pend": null,
    "pos": {}
   }
@@ -2426,5 +2447,5 @@
   "JN3": 23,
   "JN4": 23
  },
- "n_sig": 84
+ "n_sig": 85
 }
