@@ -64,22 +64,32 @@
       "risk_usd": 40.0,
       "dedup": "JN3-022:open",
       "master_event_id": 231
-    }
-  ],
-  "next_event_id": 4,
-  "open_positions": [
+    },
     {
+      "event_id": 4,
+      "ts": 1798837500,
+      "time": "2027-01-01 21:05 UTC",
       "strategy": "JN3",
       "symbol": "DOGEUSDT",
       "signal_no": 22,
       "pos_id": "JN3-022",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 0.0479,
-      "sl": 0.045316401000000006,
+      "sl": 0.045316401,
       "tp": null,
-      "notional_usd": 742.0
+      "notional_usd": 742.0,
+      "risk_usd": 40.0,
+      "dedup": "JN3-022:close",
+      "reason": "sl",
+      "exit_price": 0.045316401,
+      "pnl_usd": -40.71,
+      "pnl_pct": -4.07,
+      "master_event_id": 239
     }
   ],
-  "updated_at": "2027-01-01 21:00 UTC"
+  "next_event_id": 5,
+  "open_positions": [],
+  "updated_at": "2027-01-01 21:15 UTC"
 }
