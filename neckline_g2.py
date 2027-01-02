@@ -12,6 +12,9 @@
 两匹马 (同一信号, 只有进场不同):
   N-G1 突破马: 形态后 3 根内, 价格突破两线最高点 (看跌: 最低点) → 按突破价进
   N-G2 回踩马: 形态后 3 根内突破颈线 (两根实体最高点), 之后 2 根内回踩到 颈线-0.2L 挂限价进; 没回踩放弃
+2027-01 加第三匹:
+  N-G3 趋势突破马: 规则同 N-G1, 只多一道过滤 — 形态收盘时 BTC 1h 收盘在 BTC 200 小时均线之上只做多, 之下只做空 (7 个币都看 BTC)。
+       N-G1 照旧不过滤, 当对照组。依据见项目文档《第26轮》。
 止损: 较长那根 (含影线) 的极值外 0.2L (L = 两根实体重叠高度)        止盈: 2 倍风险, 不跟踪
 仓位: 每单打到止损亏 $20, 名义封顶 $12,500, 本金 $500/单; 每匹马每个币同时 1 单; 出场当小时不开新单
 币种: BTC ETH SOL BNB XRP DOGE ADA (OKX 永续 5 分钟 K 线, 1h 由 5m 聚合; 按 5m 真实路径判成交)
@@ -19,7 +22,7 @@
 同一根 5m 里先进场又到止损 → 按止损算; 同一根里止损和止盈都碰到 → 按止损算
 
 独立文件 / 独立 state (state_N_G_v2.json) / 独立 workflow, 不碰其它马。消息格式按《赛马机器人_消息SOP》。
-TokenBeep 订阅文件: twoline_feed_{N_G1,N_G2}_{币}.json (schema 1, 与 breakout_feed 同规范), 每次运行更新。
+TokenBeep 订阅文件: twoline_feed_{N_G1,N_G2,N_G3}_{币}.json (schema 1, 与 breakout_feed 同规范), 每次运行更新。
 """
 import os, sys, json, time, io
 import urllib.request
@@ -38,21 +41,23 @@ STATE_FILE = "state_N_G_v2.json"
 H = 3600
 SYMS = ["BTC", "ETH", "SOL", "BNB", "XRP", "DOGE", "ADA"]
 HORSES = [{"code": "N-G1", "name": "两线反转·突破马", "entry": "brk"},
-          {"code": "N-G2", "name": "两线反转·回踩马", "entry": "pb"}]
+          {"code": "N-G2", "name": "两线反转·回踩马", "entry": "pb"},
+          {"code": "N-G3", "name": "两线反转·趋势突破马", "entry": "brk", "trend": True}]
 HMAP = {h["code"]: h for h in HORSES}
 
 # ===== 策略参数 (与第22轮回测一致, 不要调) =====
 BODY, PB, SB, WAIT, BREAK, TP_R = 0.5, 0.2, 0.2, 2, 3, 2.0
 RISK_USD, NOTIONAL_CAP, PRINCIPAL_USD = 20.0, 12500.0, 500.0
 ACCOUNT_USD = PRINCIPAL_USD * len(SYMS)
+TREND_MA, TREND_KEEP = 200, 400          # N-G3: BTC 200 小时均线; state 里留 400 根 BTC 1h 收盘
 SLIP_BASE, SLIP_CONS, STOP_SLIP_CONS, FUND_8H = 0.0004, 0.0008, 0.0005, 0.0001
 PAPER_MARK = "\n🧪 <i>纸面验证 · 实盘记账口径 — 非实盘指令</i>"
 
 
 # ===== 数据 =====
 
-def _okx_page(sym, after_ms=None):
-    url = f"https://www.okx.com/api/v5/market/candles?instId={sym}-USDT-SWAP&bar=5m&limit=300"
+def _okx_page(sym, after_ms=None, bar="5m"):
+    url = f"https://www.okx.com/api/v5/market/candles?instId={sym}-USDT-SWAP&bar={bar}&limit=300"
     if after_ms:
         url += f"&after={after_ms}"
     req = urllib.request.Request(url, headers={"accept": "application/json", "User-Agent": "twoline-g/2.0"})
@@ -95,6 +100,32 @@ def hours_of(m5):
         else:
             x["high"] = max(x["high"], b["high"]); x["low"] = min(x["low"], b["low"]); x["close"] = b["close"]; x["n"] += 1
     return {k: v for k, v in tmp.items() if v["n"] == 12 and v["first"] == k}
+
+
+def update_btc_1h(st, m5_btc=None):
+    """把 BTC 1h 收盘合进 state["btc_1h"] ({小时ts字符串: 收盘}), 只留最近 TREND_KEEP 根。
+    已有收盘不覆盖。m5_btc 给了就用它聚合补最新几小时; 没给就去 OKX 取 1h。"""
+    c = st.setdefault("btc_1h", {})
+    if m5_btc is None:
+        bars = _okx_page("BTC", bar="1H")
+        if bars and len(c) < TREND_KEEP:
+            bars += _okx_page("BTC", min(b["ts"] for b in bars) * 1000, bar="1H")
+    else:
+        bars = hours_of(m5_btc).values()
+    for b in bars:
+        c.setdefault(str(b["ts"]), b["close"])
+    for k in sorted(c, key=int)[:-TREND_KEEP]:
+        del c[k]
+
+
+def btc_trend(st, hr):
+    """hr 这个小时收盘时的 BTC 大势: 1 = 在 200 小时均线之上, -1 = 之下, 0 = 正好相等, None = 数据不全。"""
+    c = st.get("btc_1h") or {}
+    xs = [c.get(str(hr - i * H)) for i in range(TREND_MA)]
+    if None in xs:
+        return None
+    ma = sum(xs) / TREND_MA
+    return (xs[0] > ma) - (xs[0] < ma)
 
 
 def tstr(ts):
@@ -154,7 +185,15 @@ def load_state():
         return {"version": 2, "started": False, "syms": {}, "horses": {h["code"]: {"seq": 0, "trades": []} for h in HORSES},
                 "n_pat": 0, "notices": []}
     with open(STATE_FILE) as f:
-        return json.load(f)
+        st = json.load(f)
+    for h in HORSES:                        # 后加的马: 补空账本和空仓位, 从现在开始, 不回补
+        if h["code"] not in st["horses"]:
+            st["horses"][h["code"]] = {"seq": 0, "trades": []}
+            if st["started"]:
+                st.setdefault("new_horses", []).append(h["code"])
+        for ss in st["syms"].values():
+            ss["slots"].setdefault(h["code"], blank_slot())
+    return st
 
 
 def save_state(st):
@@ -265,6 +304,14 @@ def advance(st, sym, m5, msgs):
                 if s:
                     st["n_pat"] += 1
                     for h in HORSES:
+                        if h.get("trend"):
+                            tr = btc_trend(st, hr)
+                            k = "miss" if tr is None else ("with" if tr == s["side"] else "against")
+                            cnt = st.setdefault("trend_pat", {"with": 0, "against": 0, "miss": 0}); cnt[k] += 1
+                            if k == "miss":
+                                print(f"  [{h['code']}] ⚠️ {sym} {tstr(hr)} 形态: BTC 均线数据不全, 不做")
+                            if k != "with":
+                                continue
                         slot = ss["slots"][h["code"]]
                         if slot["pos"] is None and slot["pend"] is None:
                             slot["active"].append(dict(s))
@@ -392,11 +439,12 @@ def send(code, text):
 def fmt_entry(st, code, p):
     name = HMAP[code]["name"]; n = p["n"]; d = p["d"]
     cb, cc, _ = costs(n, 6 * H, True)
+    filt = f"大势: BTC 在 200 小时均线{'上方, 只做多' if d == 1 else '下方, 只做空'}\n" if HMAP[code].get("trend") else ""
     how = ("突破两线" + ("最高点" if d == 1 else "最低点")) if HMAP[code]["entry"] == "brk" else "突破颈线后回踩 颈线∓0.2L 限价成交"
     return (f"✅ <b>两线反转单 #{p['seq']:03d} 已入场 — {name}</b>\n━━━━━━━━━━━━━━━\n"
             f"币种: <b>{p['sym']}</b>\n"
             f"方向: {'📈 做多' if d == 1 else '📉 做空'}\n"
-            f"形态: 两线反转 {tstr(p['sig_ts'] - H)}~{tstr(p['sig_ts'])} UTC (两线区间 {px(p['lo'])}~{px(p['hi'])})\n"
+            f"形态: 两线反转 {tstr(p['sig_ts'] - H)}~{tstr(p['sig_ts'])} UTC (两线区间 {px(p['lo'])}~{px(p['hi'])})\n{filt}"
             f"入场: <code>{px(p['e'])}</code> ({tstr(p['ts'])} UTC · {how})\n"
             f"🛑 止损: <code>{px(p['sl'])}</code> · 距离 {p['D0']/p['e']*100:.2f}% · 输约 <b>${-RISK_USD:,.0f}</b> ({-RISK_USD/PRINCIPAL_USD*100:.1f}%)\n"
             f"🎯 止盈: <code>{px(p['tp'])}</code> · 2 倍风险 · 赚约 <b>${RISK_USD*TP_R:+,.0f}</b> ({RISK_USD*TP_R/PRINCIPAL_USD*100:+.1f}%)\n"
@@ -471,12 +519,18 @@ def main():
     st = load_state()
     first = not st["started"]
     msgs, hrs_by_sym, prices = [], {}, {}
+    try:
+        update_btc_1h(st)
+    except Exception as e:
+        print(f"[BTC 1h] 取数失败, 先用已存的: {e}")
     for sym in SYMS:
         try:
             m5 = fetch_5m(sym, (st["syms"].get(sym) or {}).get("last_5m_ts", 0))
             if len(m5) < 40:
                 print(f"[{sym}] K线不足 {len(m5)}"); continue
             hrs_by_sym[sym] = hours_of(m5); prices[sym] = m5[-1]["close"]
+            if sym == "BTC":                # SYMS 里 BTC 排第一, 别的币用到时已是最新
+                update_btc_1h(st, m5)
             advance(st, sym, m5, msgs)
             print(f"[{sym}] ok 最新 {tstr(m5[-1]['ts'])} close={m5[-1]['close']}")
         except Exception as e:
@@ -485,6 +539,7 @@ def main():
         if not prices:
             print("首次运行没拿到任何行情, 不启动"); sys.exit(1)
         st["started"] = True
+    new_horses = [] if first else st.pop("new_horses", [])
     n_feed = write_feeds(st)
     if n_feed:
         print(f"[feed] 新增 {n_feed} 条事件")
@@ -503,7 +558,18 @@ def main():
                              f"旧版马G (11-09~11-27, 旧形态定义, 只做 BTC) 已封存: 25 笔 8 胜 17 败 · 净 $-84.34 (-16.9%) · 保守口径 $-138.83; 这里从 0 开始\n"
                              f"<i>等待形态...</i>" + PAPER_MARK))
         return
-    for kind, code, p in msgs[-16:]:
+    for code in new_horses:
+        try:
+            send(code, (f"🤖 <b>{HMAP[code]['name']} 已启动</b>\n━━━━━━━━━━━━━━━\n"
+                        f"形态、进场、止损、止盈都和 [N-G1] 突破马一样, 只多一道过滤:\n"
+                        f"BTC 1 小时收盘在 200 小时均线上方, 7 个币都只做多; 在下方都只做空\n"
+                        f"[N-G1] 照旧跑, 两匹对比看过滤有没有用\n"
+                        f"币种: {' '.join(SYMS)}\n"
+                        f"仓位: 每单本金 ${PRINCIPAL_USD:,.0f} · 风险 ${RISK_USD:,.0f} ({RISK_USD/PRINCIPAL_USD*100:.0f}%) · 账户 ${ACCOUNT_USD:,.0f}\n"
+                        f"<i>从 0 开始记账, 等待形态...</i>" + PAPER_MARK))
+        except Exception as e:
+            print(f"启动消息失败 {code}: {e}")
+    for kind, code, p in msgs[-24:]:
         try:
             if kind == "entry":
                 send(code, fmt_entry(st, code, p))
