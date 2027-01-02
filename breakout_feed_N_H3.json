@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2027-01-02 15:30 UTC",
+  "updated_at": "2027-01-02 15:45 UTC",
   "next_event_id": 43,
   "events": [
     {
@@ -888,7 +888,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.04375,
-      "sl": 0.04489714285714286,
+      "sl": 0.044817142857142854,
       "tp": null,
       "notional_usd": 840.0
     }

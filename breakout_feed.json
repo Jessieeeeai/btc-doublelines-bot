@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2027-01-02 15:30 UTC",
-  "next_event_id": 452,
+  "updated_at": "2027-01-02 15:45 UTC",
+  "next_event_id": 453,
   "events": [
     {
       "ts": 1794542400,
@@ -10042,6 +10042,28 @@
       "risk_usd": 40.0,
       "dedup": "N-H4-044:stop:1551.7914",
       "event_id": 451
+    },
+    {
+      "ts": 1798904100,
+      "time": "2027-01-02 15:45 UTC",
+      "strategy": "N-H1",
+      "symbol": "ETHUSDT",
+      "signal_no": 58,
+      "pos_id": "N-H1-058",
+      "paper": true,
+      "action": "close",
+      "direction": "short",
+      "entry_price": 1562.24,
+      "sl": 1605.1714,
+      "tp": 1476.3772,
+      "notional_usd": 1456.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-058:close",
+      "reason": "tp",
+      "exit_price": 1476.3772,
+      "pnl_usd": 79.14,
+      "pnl_pct": 7.91,
+      "event_id": 452
     }
   ],
   "open_positions": [
@@ -10065,21 +10087,9 @@
       "paper": true,
       "direction": "short",
       "entry_price": 47552.3,
-      "sl": 47892.57142857142,
+      "sl": 47824.37142857142,
       "tp": null,
       "notional_usd": 1464.0
-    },
-    {
-      "strategy": "N-H1",
-      "symbol": "ETHUSDT",
-      "signal_no": 58,
-      "pos_id": "N-H1-058",
-      "paper": true,
-      "direction": "short",
-      "entry_price": 1562.24,
-      "sl": 1605.171407,
-      "tp": 1476.377186,
-      "notional_usd": 1456.0
     },
     {
       "strategy": "N-H4",
@@ -10089,7 +10099,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1562.24,
-      "sl": 1546.4614285714288,
+      "sl": 1533.0514285714287,
       "tp": null,
       "notional_usd": 1456.0
     },
@@ -10137,7 +10147,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 450.7,
-      "sl": 453.4442857142857,
+      "sl": 453.09428571428566,
       "tp": null,
       "notional_usd": 1519.0
     },
@@ -10161,7 +10171,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.04375,
-      "sl": 0.04489714285714286,
+      "sl": 0.044817142857142854,
       "tp": null,
       "notional_usd": 840.0
     },
@@ -10173,7 +10183,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.04375,
-      "sl": 0.04489714285714286,
+      "sl": 0.044817142857142854,
       "tp": null,
       "notional_usd": 840.0
     },

@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2027-01-02 15:30 UTC",
-  "next_event_id": 22,
+  "updated_at": "2027-01-02 15:45 UTC",
+  "next_event_id": 23,
   "events": [
     {
       "ts": 1794546000,
@@ -442,22 +442,32 @@
       "dedup": "N-H1-058:open",
       "event_id": 21,
       "master_event_id": 444
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1798904100,
+      "time": "2027-01-02 15:45 UTC",
       "strategy": "N-H1",
       "symbol": "ETHUSDT",
       "signal_no": 58,
       "pos_id": "N-H1-058",
       "paper": true,
+      "action": "close",
       "direction": "short",
       "entry_price": 1562.24,
-      "sl": 1605.171407,
-      "tp": 1476.377186,
-      "notional_usd": 1456.0
+      "sl": 1605.1714,
+      "tp": 1476.3772,
+      "notional_usd": 1456.0,
+      "risk_usd": 40.0,
+      "dedup": "N-H1-058:close",
+      "reason": "tp",
+      "exit_price": 1476.3772,
+      "pnl_usd": 79.14,
+      "pnl_pct": 7.91,
+      "event_id": 22,
+      "master_event_id": 452
     }
   ],
+  "open_positions": [],
   "strategy": "N-H1",
   "symbol": "ETHUSDT"
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2027-01-02 15:30 UTC",
+  "updated_at": "2027-01-02 15:45 UTC",
   "next_event_id": 101,
   "events": [
     {
@@ -2082,7 +2082,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 47552.3,
-      "sl": 47892.57142857142,
+      "sl": 47824.37142857142,
       "tp": null,
       "notional_usd": 1464.0
     },
@@ -2094,7 +2094,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 1562.24,
-      "sl": 1546.4614285714288,
+      "sl": 1533.0514285714287,
       "tp": null,
       "notional_usd": 1456.0
     },
@@ -2106,7 +2106,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 450.7,
-      "sl": 453.4442857142857,
+      "sl": 453.09428571428566,
       "tp": null,
       "notional_usd": 1519.0
     },
@@ -2118,7 +2118,7 @@
       "paper": true,
       "direction": "short",
       "entry_price": 0.04375,
-      "sl": 0.04489714285714286,
+      "sl": 0.044817142857142854,
       "tp": null,
       "notional_usd": 840.0
     }
