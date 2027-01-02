@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "paper": true,
-  "updated_at": "2027-01-02 15:15 UTC",
-  "next_event_id": 30,
+  "updated_at": "2027-01-02 15:30 UTC",
+  "next_event_id": 31,
   "events": [
     {
       "ts": 1795842300,
@@ -581,22 +581,31 @@
       "risk_usd": 20.0,
       "dedup": "N-G1-111:open",
       "event_id": 29
-    }
-  ],
-  "open_positions": [
+    },
     {
+      "ts": 1798903200,
+      "time": "2027-01-02 15:30 UTC",
       "strategy": "N-G1",
       "symbol": "BTCUSDT",
       "signal_no": 111,
       "pos_id": "N-G1-111",
       "paper": true,
+      "action": "close",
       "direction": "long",
       "entry_price": 47355.1,
       "sl": 46292.68,
       "tp": 49479.94,
-      "notional_usd": 891
+      "notional_usd": 891,
+      "risk_usd": 20.0,
+      "dedup": "N-G1-111:close",
+      "reason": "sl",
+      "exit_price": 46292.68,
+      "pnl_usd": -20.49,
+      "pnl_pct": -4.1,
+      "event_id": 30
     }
   ],
+  "open_positions": [],
   "strategy": "N-G1",
   "symbol": "BTCUSDT"
 }
