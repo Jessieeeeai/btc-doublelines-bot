@@ -3,16 +3,18 @@
 ⚠️ **纸面验证阶段**：所有事件带 `"paper": true`，仅供订阅展示与对账，**不是实盘指令**。
 格式与 `breakout_feed` 相同（schema 1），字段说明见 `breakout_feed.README.md`。
 
-## 两匹马
+## 三匹马
 - **N-G1 两线反转·突破马**：1h 两线反转形态出现后 3 根内，价格突破两线最高点（看跌：最低点）进场。
 - **N-G2 两线反转·回踩马**：形态后 3 根内突破颈线，之后 2 根内回踩到 颈线∓0.2L 限价进场。
-- 两匹共用：止损 = 较长那根（含影线）极值外 0.2L；止盈 = 2 倍风险，不跟踪。所以 `action` 只有 `open_long` / `open_short` / `close`，没有 `move_stop`、`partial_close`。
+- **N-G3 两线反转·趋势突破马**（2027-01 起）：规则同 N-G1，只多一道过滤：形态收盘时 BTC 1h 收盘在 BTC 200 小时均线之上只做多，之下只做空。
+- 三匹共用：止损 = 较长那根（含影线）极值外 0.2L；止盈 = 2 倍风险，不跟踪。所以 `action` 只有 `open_long` / `open_short` / `close`，没有 `move_stop`、`partial_close`。
 - 形态定义：两根颜色相反；第一根典型价越过前一根的最低/最高点；两根实体都大于全长 50%；两根典型价互相落在对方高低范围内。
 
 ## 订阅链接（每马每币一个文件，文件内 event_id 从 1 连续递增）
 ```
 https://raw.githubusercontent.com/Jessieeeeai/btc-doublelines-bot/main/twoline_feed_N_G1_{BTC|ETH|SOL|BNB|XRP|DOGE|ADA}.json
 https://raw.githubusercontent.com/Jessieeeeai/btc-doublelines-bot/main/twoline_feed_N_G2_{BTC|ETH|SOL|BNB|XRP|DOGE|ADA}.json
+https://raw.githubusercontent.com/Jessieeeeai/btc-doublelines-bot/main/twoline_feed_N_G3_{BTC|ETH|SOL|BNB|XRP|DOGE|ADA}.json
 ```
 
 ## 口径
